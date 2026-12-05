@@ -1,0 +1,32 @@
+name: Coletar notícias do PagoMeia
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pagomeia-noticias
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v6
+      - name: Buscar e filtrar matérias recentes
+        run: python3 coletar.py
+      - name: Atualizar o arquivo da fila
+        run: |
+          git add dados/noticias.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Atualiza a fila de notícias'
+          git push

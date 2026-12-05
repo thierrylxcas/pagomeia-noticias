@@ -1,0 +1,214 @@
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+import html
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
+import xml.etree.ElementTree as XML
+
+from curadoria import classificar, normalizar, tema_da_materia
+
+
+FONTES = [
+    ("Omelete", "omelete.com.br", "https://www.omelete.com.br/sitemap-news.xml", "sitemap"),
+    ("CinePOP", "cinepop.com.br", "https://cinepop.com.br/feed/", "rss"),
+    ("O Vício", "ovicio.com.br", "https://www.ovicio.com.br/feed/", "rss"),
+    ("Deadline", "deadline.com", "https://deadline.com/v/film/feed/", "rss"),
+    ("Deadline", "deadline.com", "https://deadline.com/v/tv/feed/", "rss"),
+    ("Variety", "variety.com", "https://variety.com/v/film/feed/", "rss"),
+    ("Variety", "variety.com", "https://variety.com/v/tv/feed/", "rss"),
+]
+JANELA = timedelta(hours=72)
+AGENTE = "PagoMeiaEditorial/1.0"
+
+
+def baixar(url, limite=1_600_000, tempo=8):
+    with urlopen(Request(url, headers={"User-Agent": AGENTE}), timeout=tempo) as resposta:
+        dados = resposta.read(limite + 1)
+        if len(dados) > limite:
+            raise ValueError("resposta acima do limite")
+        return dados
+
+
+def limpar(valor):
+    return " ".join(html.unescape(re.sub(r"<[^>]*>", " ", valor or "")).split())
+
+
+def dominio(url):
+    return (urlsplit(url).hostname or "").removeprefix("www.")
+
+
+def url_https(url):
+    try:
+        partes = urlsplit(url)
+        if partes.scheme == "https" and partes.hostname and not (partes.username or partes.password or partes.port) and len(url) <= 1800:
+            return partes._replace(fragment="").geturl()
+    except ValueError:
+        pass
+    return ""
+
+
+def data(valor):
+    try:
+        return datetime.fromisoformat(valor.replace("Z", "+00:00")).astimezone(timezone.utc)
+    except (ValueError, AttributeError):
+        try:
+            return parsedate_to_datetime(valor).astimezone(timezone.utc)
+        except (ValueError, TypeError):
+            return None
+
+
+class Pagina(HTMLParser):
+    def __init__(self, texto):
+        super().__init__()
+        self.meta = {}
+        self.feed(texto)
+
+    def handle_starttag(self, tag, pares):
+        attrs = dict(pares)
+        if tag == "meta" and attrs.get("content"):
+            chave = attrs.get("property") or attrs.get("name") or attrs.get("itemprop")
+            if chave:
+                self.meta.setdefault(chave.lower(), attrs["content"])
+
+
+def ler_materia(url):
+    texto = baixar(url).decode("utf-8", errors="replace")
+    cabecalho = re.split(r"</head\s*>", texto, maxsplit=1, flags=re.I)[0]
+    meta = Pagina(cabecalho).meta
+    publicada = meta.get("article:published_time") or meta.get("datepublished")
+    if not publicada:
+        publicada = (re.search(r'"datePublished"\s*:\s*"([^"]+)"', texto) or [None, ""])[1]
+    imagem = meta.get("og:image:secure_url") or meta.get("og:image") or meta.get("twitter:image")
+    return {
+        "title": limpar(meta.get("og:title") or meta.get("twitter:title")),
+        "summary": limpar(meta.get("og:description") or meta.get("description")),
+        "publishedAt": publicada,
+        "imageUrl": url_https(urljoin(url, imagem)) if imagem else "",
+    }
+
+
+def rss(conteudo, host):
+    canal = XML.fromstring(conteudo).find("channel")
+    if canal is None:
+        raise ValueError("feed sem canal RSS")
+    for item in canal.findall("item")[:65]:
+        url = url_https(item.findtext("link", "").strip())
+        if not url or dominio(url) != host:
+            continue
+        imagem = ""
+        for midia in item:
+            tag = midia.tag.rsplit("}", 1)[-1]
+            if tag in {"thumbnail", "content", "enclosure"}:
+                tipo = midia.get("type", "")
+                if midia.get("url") and (not tipo or tipo.startswith("image/")):
+                    imagem = url_https(urljoin(url, midia.attrib["url"]))
+                    if imagem:
+                        break
+        yield {
+            "url": url, "title": limpar(item.findtext("title")),
+            "summary": limpar(item.findtext("description")),
+            "publishedAt": item.findtext("pubDate", ""), "imageUrl": imagem,
+        }
+
+
+def sitemap(conteudo, host):
+    raiz = XML.fromstring(conteudo)
+    if raiz.tag.rsplit("}", 1)[-1] != "urlset":
+        raise ValueError("sitemap inválido")
+    for entrada in raiz:
+        url = url_https(entrada.findtext("{*}loc", "").strip())
+        noticia = entrada.find("{*}news")
+        if not url or dominio(url) != host or noticia is None:
+            continue
+        yield {"url": url, "title": limpar(noticia.findtext("{*}title")), "summary": "",
+               "publishedAt": noticia.findtext("{*}publication_date"), "imageUrl": ""}
+
+
+def enriquecer(item):
+    try:
+        dados = ler_materia(item["url"])
+        item = {**item, **{chave: dados[chave] for chave in ("summary", "imageUrl") if dados[chave]}}
+    except (OSError, ValueError):
+        pass
+    return {**item, "articleChecked": True}
+
+
+def coletar_fonte(fonte, agora):
+    nome, host, url, tipo = fonte
+    status = {"source": nome, "url": url}
+    try:
+        conteudo = baixar(url)
+        materias = list(rss(conteudo, host) if tipo == "rss" else sitemap(conteudo, host))
+    except (OSError, ValueError, XML.ParseError) as erro:
+        return {**status, "ok": False, "error": str(erro)}, []
+    recentes = []
+    for item in materias:
+        publicada = data(item["publishedAt"])
+        if publicada and agora - JANELA <= publicada <= agora + timedelta(minutes=30):
+            recentes.append({**item, "source": nome, "publishedAt": publicada.isoformat()})
+    candidatos = [item for item in recentes if tema_da_materia(item["title"])]
+    if tipo == "sitemap":
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            candidatos = list(pool.map(enriquecer, candidatos[:24]))
+    selecionadas = []
+    for item in candidatos:
+        editorial = classificar(item["title"], item["summary"])
+        if editorial:
+            tema, categoria = editorial
+            selecionadas.append({**item, "topic": tema, "category": categoria})
+    return {**status, "ok": True, "read": len(materias), "recent": len(recentes),
+            "selected": len(selecionadas)}, selecionadas
+
+
+def montar_fila(resultados, agora):
+    prioridade = {nome: indice for indice, nome in enumerate(dict.fromkeys(fonte[0] for fonte in FONTES))}
+    selecionadas = sorted((item for _, itens in resultados for item in itens),
+                          key=lambda item: (prioridade[item["source"]], -data(item["publishedAt"]).timestamp()))
+    fila = []
+    for item in selecionadas:
+        grupo = "Trailer" if item["category"] == "Primeiras cenas" else item["category"]
+        chave = (item["topic"], grupo)
+        publicada = data(item["publishedAt"])
+        if any(chave == anterior and abs(publicada - data(materia["publishedAt"])) < timedelta(hours=36)
+               for anterior, materia in fila):
+            continue
+        dia_br = (publicada - timedelta(hours=3)).date()
+        fila.append((chave, {**item, "key": f"{normalizar(chave[0])}:{chave[1]}:{dia_br}"}))
+    itens = sorted((item for _, item in fila), key=lambda item: item["publishedAt"], reverse=True)[:12]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        itens = list(pool.map(lambda item: item if item.get("articleChecked") else enriquecer(item), itens))
+    for item in itens:
+        item.pop("summary", None)
+        item.pop("articleChecked", None)
+    fontes = [status for status, _ in resultados]
+    return {"updatedAt": agora.isoformat(), "availableSources": len({s["source"] for s in fontes if s["ok"]}),
+            "sources": fontes, "items": itens}
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--saida", type=Path, default=Path("dados/noticias.json"))
+    args = parser.parse_args()
+    agora = datetime.now(timezone.utc)
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        resultados = list(pool.map(lambda fonte: coletar_fonte(fonte, agora), FONTES))
+    fila = montar_fila(resultados, agora)
+    for status in fila["sources"]:
+        print(json.dumps(status, ensure_ascii=False))
+    if not fila["availableSources"]:
+        raise SystemExit("Nenhuma fonte respondeu. A fila anterior foi preservada.")
+    args.saida.parent.mkdir(parents=True, exist_ok=True)
+    temporario = args.saida.with_suffix(".tmp")
+    temporario.write_text(json.dumps(fila, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporario.replace(args.saida)
+    print(f"{len(fila['items'])} pautas na fila, {sum(bool(i['imageUrl']) for i in fila['items'])} com URL de capa.")
+
+
+if __name__ == "__main__":
+    main()
