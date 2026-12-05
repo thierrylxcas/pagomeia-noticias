@@ -1,0 +1,92 @@
+{
+  "updatedAt": "2026-12-05T19:15:24.989000+00:00",
+  "availableSources": 4,
+  "sources": [
+    {
+      "source": "Omelete",
+      "url": "https://www.omelete.com.br/sitemap-news.xml",
+      "ok": true,
+      "read": 1000,
+      "recent": 156,
+      "selected": 6
+    },
+    {
+      "source": "CinePOP",
+      "url": "https://cinepop.com.br/feed/",
+      "ok": true,
+      "read": 40,
+      "recent": 40,
+      "selected": 1
+    },
+    {
+      "source": "O Vício",
+      "url": "https://www.ovicio.com.br/feed/",
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
+    },
+    {
+      "source": "Deadline",
+      "url": "https://deadline.com/v/film/feed/",
+      "ok": true,
+      "read": 12,
+      "recent": 12,
+      "selected": 1
+    },
+    {
+      "source": "Deadline",
+      "url": "https://deadline.com/v/tv/feed/",
+      "ok": true,
+      "read": 12,
+      "recent": 12,
+      "selected": 0
+    },
+    {
+      "source": "Variety",
+      "url": "https://variety.com/v/film/feed/",
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 0
+    },
+    {
+      "source": "Variety",
+      "url": "https://variety.com/v/tv/feed/",
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 0
+    }
+  ],
+  "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nova-previa-mostra-magneto-em-acao-e-mais",
+      "title": "Vingadores: Doutor Destino | Nova prévia mostra Magento em ação e mais; veja",
+      "publishedAt": "2026-12-04T23:32:43+00:00",
+      "imageUrl": "https://cdn.ome.lt/46IEuGIrJ70Omtvs60gQTHmMawA=/1200x630/smart/filters:format(webp)/extras/conteudos/Imagem_do_iOS_1_LBpoDR1.jpg",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Primeiras cenas",
+      "key": "vingadores:Trailer:2026-12-04"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-veja-previa-do-novo-trailer-do-filme",
+      "title": "Homem-Aranha: Além do Aranhaverso | Veja prévia do novo trailer do filme",
+      "publishedAt": "2026-12-04T22:59:41+00:00",
+      "imageUrl": "https://cdn.ome.lt/xjLFXU2qO6DLnKS79jNAWbbzMuQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images76.webp",
+      "source": "Omelete",
+      "topic": "Aranhaverso 3",
+      "category": "Primeiras cenas",
+      "key": "aranhaverso 3:Trailer:2026-12-04"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/a-odisseia-lidera-indicacoes-critics-choice-awards-19-mencoes",
+      "title": "A Odisseia lidera indicações ao Critics Choice Awards com 19 menções",
+      "publishedAt": "2026-12-04T21:17:05+00:00",
+      "imageUrl": "https://cdn.ome.lt/Cm_uNbnmKnyXhVsreVvKq67Bdck=/1200x630/smart/filters:format(webp)/extras/conteudos/image_48a493.webp",
+      "source": "Omelete",
+      "topic": "Critics Choice Awards",
+      "category": "Premiação",
+      "key": "critics choice awards:Premiação:2026-12-04"
+    }
+  ]
+}
