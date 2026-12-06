@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T13:45:40.719020+00:00",
-  "availableSources": 5,
+  "updatedAt": "2026-12-06T21:22:27.927936+00:00",
+  "availableSources": 4,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 211,
-      "selected": 10
+      "recent": 235,
+      "selected": 7
     },
     {
       "source": "CinePOP",
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 2
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Deadline",
@@ -32,7 +30,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -60,6 +58,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-novela-trailer-teaser-carminha-nina",
+      "title": "NOVO TEASER DE AVENIDA BRASIL 2 FOCA EM CONFLITO ENTRE CARMINHA E NINA; ASSISTA",
+      "summary": "A continuação da novela de João Emanuel Carneiro estreia em 25 de janeiro",
+      "publishedAt": "2026-12-06T19:02:34+00:00",
+      "imageUrl": "https://cdn.ome.lt/6uxrE6gTEArqbGvAh2q74sHXYd0=/1200x630/smart/filters:format(webp)/extras/conteudos/carminh.webp",
+      "source": "Omelete",
+      "topic": "Avenida Brasil",
+      "category": "Trailer",
+      "key": "avenida brasil:Trailer:2026-12-06",
+      "language": "pt-BR"
+    },
     {
       "url": "https://www.omelete.com.br/series-tv/heated-rivalry-rivalidade-ardente-gravacoes-2-3-temporadas-finalizadas-rachel-reid",
       "title": "HEATED RIVALRY | GRAVAÇÕES DE 2ª E 3ª TEMPORADAS DE RIVALIDADE ARDENTE JÁ FORAM FINALIZADAS, DIZ RACHEL REID",
