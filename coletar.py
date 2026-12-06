@@ -88,11 +88,16 @@ def ler_materia(url):
     publicada = meta.get("article:published_time") or meta.get("datepublished")
     if not publicada:
         publicada = (re.search(r'"datePublished"\s*:\s*"([^"]+)"', texto) or [None, ""])[1]
+    subtitulo = re.search(
+        r"""<h2\b[^>]*\bclass=["'][^"']*\bsubtitle\b[^"']*["'][^>]*>(.*?)</h2\s*>""",
+        texto, flags=re.I | re.S,
+    )
     imagem = meta.get("og:image:secure_url") or meta.get("og:image") or meta.get("twitter:image")
     return {
         "title": limpar(meta.get("og:title") or meta.get("twitter:title")),
         "summary": limpar(meta.get("og:description") or meta.get("description")),
         "description": limpar(meta.get("description")),
+        "subtitle": limpar(subtitulo[1]) if subtitulo else "",
         "publishedAt": publicada,
         "imageUrl": url_https(urljoin(url, imagem)) if imagem else "",
     }
@@ -140,7 +145,7 @@ def enriquecer(item):
         dados = ler_materia(item["url"])
         if dados["imageUrl"]:
             item = {**item, "imageUrl": dados["imageUrl"]}
-        item = {**item, "articleSummaries": [dados["summary"], dados["description"]]}
+        item = {**item, "articleSummaries": [dados["subtitle"], dados["summary"], dados["description"]]}
     except (OSError, ValueError):
         pass
     return {**item, "articleChecked": True}
@@ -204,7 +209,7 @@ def localizar(itens, anteriores):
         resumo = resumo_da_materia(item)
         campos_traducao = {}
         if item["source"] in FONTES_EM_INGLES:
-            chave = hashlib.sha256(f"en-pt-1\0{titulo}\0{resumo}".encode()).hexdigest()
+            chave = hashlib.sha256(f"en-pt-2\0{titulo}\0{resumo}".encode()).hexdigest()
             campos_traducao = {"originalTitle": titulo, "translationKey": chave}
             if chave in cache:
                 titulo, resumo = cache[chave]["title"], cache[chave].get("summary", "")
@@ -214,7 +219,7 @@ def localizar(itens, anteriores):
                 try:
                     if tradutor is None:
                         tradutor = Tradutor()
-                    traduzido = tradutor.traduzir(titulo)
+                    traduzido = tradutor.traduzir(titulo, manchete=True)
                     if not traduzido or normalizar(traduzido) == normalizar(titulo):
                         continue
                     if resumo:
