@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T10:21:53.219949+00:00",
-  "availableSources": 5,
+  "updatedAt": "2026-12-06T13:19:31.415694+00:00",
+  "availableSources": 4,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 168,
+      "recent": 161,
       "selected": 7
     },
     {
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Deadline",
@@ -62,73 +60,89 @@
   "items": [
     {
       "url": "https://cinepop.com.br/vought-rising-nova-serie-derivada-de-the-boys-ganha-data-de-estreia-778598/",
-      "title": "‘Vought Rising’: Nova série derivada de ‘The Boys’ ganha data de estreia",
+      "title": "‘VOUGHT RISING’: NOVA SÉRIE DERIVADA DE ‘THE BOYS’ GANHA DATA DE ESTREIA",
+      "summary": "O universo de 'The Boys' continua em franca expansão no Prime Video - e, muito em breve, um novo spin-off chegará ao catálogo do Prime…",
       "publishedAt": "2026-12-06T00:02:43+00:00",
       "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/05/Vought-rising-soldier-boy.webp",
       "source": "CinePOP",
       "topic": "The Boys",
       "category": "Estreia",
-      "key": "the boys:Estreia:2026-12-05"
+      "key": "the boys:Estreia:2026-12-05",
+      "language": "pt-BR"
     },
     {
-      "url": "https://ovicio.com.br/vought-a-origem-ganha-trailer-oficial-e-data-de-estreia/",
-      "title": "Vought: A Origem ganha trailer oficial e data de estreia",
-      "publishedAt": "2026-12-05T22:50:19+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261205-vought-a-origem-soldier-boy-ovicio.webp",
-      "source": "O Vício",
+      "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
+      "title": "TRAILER ‘VOUGHT RISING’: ‘THE BOYS’ SÉRIE PREQUEL TEASES SUPES’ ORIGEM NEFASTA — CCXP BRASIL",
+      "summary": "Enquanto os fãs de 'The Boys' choram o fim da corrida de cinco temporadas do show, um novo olhar para 'Vought Rising' leva a franquia de volta ao início.",
+      "publishedAt": "2026-12-05T22:49:00+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.41.02-PM.png?w=1024",
+      "source": "Deadline",
       "topic": "The Boys",
       "category": "Trailer",
-      "key": "the boys:Trailer:2026-12-05"
+      "key": "the boys:Trailer:2026-12-05",
+      "originalTitle": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
+      "translationKey": "58f0cb051c478cd2940fa74046533f4fa32dfd57728b4e0d32f2475903a9bd2f",
+      "language": "pt-BR"
     },
     {
       "url": "https://www.omelete.com.br/games/novo-teaser-resident-evil-veronica-the-game-awards",
-      "title": "Resident Evil: Veronica | Novo teaser será divulgado durante o The Game Awards 2026",
+      "title": "RESIDENT EVIL: VERONICA | NOVO TEASER SERÁ DIVULGADO DURANTE O THE GAME AWARDS 2026",
+      "summary": "Novo teaser de Resident Evil: Veronica será divulgado durante o The Game Awards 2026; veja",
       "publishedAt": "2026-12-05T20:10:36+00:00",
       "imageUrl": "https://cdn.ome.lt/hRFp-dfGlkOGj56ia-6gXgIxm7I=/1200x630/smart/filters:format(webp)/extras/conteudos/veronica.webp",
       "source": "Omelete",
       "topic": "Resident Evil",
       "category": "Trailer",
-      "key": "resident evil:Trailer:2026-12-05"
+      "key": "resident evil:Trailer:2026-12-05",
+      "language": "pt-BR"
     },
     {
       "url": "https://www.omelete.com.br/filmes/duna-parte-3-villeneuve-data-estreia-vingadores-doutor-destino",
-      "title": "Duna: Parte 3 | Villeneuve cogitou mudar data de estreia para não competir com Vingadores: Doutor Destino",
+      "title": "DUNA: PARTE 3 | VILLENEUVE COGITOU MUDAR DATA DE ESTREIA PARA NÃO COMPETIR COM VINGADORES: DOUTOR DESTINO",
+      "summary": "",
       "publishedAt": "2026-12-05T19:33:20+00:00",
       "imageUrl": "https://cdn.ome.lt/BW-rZZyEsgxQL2kLNXzIoGT1ung=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-05_162532.png",
       "source": "Omelete",
       "topic": "Vingadores",
       "category": "Estreia",
-      "key": "vingadores:Estreia:2026-12-05"
+      "key": "vingadores:Estreia:2026-12-05",
+      "language": "pt-BR"
     },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nova-previa-mostra-magneto-em-acao-e-mais",
-      "title": "Vingadores: Doutor Destino | Nova prévia mostra Magento em ação e mais; veja",
+      "title": "VINGADORES: DOUTOR DESTINO | NOVA PRÉVIA MOSTRA MAGENTO EM AÇÃO E MAIS; VEJA",
+      "summary": "",
       "publishedAt": "2026-12-04T23:32:43+00:00",
       "imageUrl": "https://cdn.ome.lt/46IEuGIrJ70Omtvs60gQTHmMawA=/1200x630/smart/filters:format(webp)/extras/conteudos/Imagem_do_iOS_1_LBpoDR1.jpg",
       "source": "Omelete",
       "topic": "Vingadores",
       "category": "Primeiras cenas",
-      "key": "vingadores:Trailer:2026-12-04"
+      "key": "vingadores:Trailer:2026-12-04",
+      "language": "pt-BR"
     },
     {
       "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-veja-previa-do-novo-trailer-do-filme",
-      "title": "Homem-Aranha: Além do Aranhaverso | Veja prévia do novo trailer do filme",
+      "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO | VEJA PRÉVIA DO NOVO TRAILER DO FILME",
+      "summary": "",
       "publishedAt": "2026-12-04T22:59:41+00:00",
       "imageUrl": "https://cdn.ome.lt/xjLFXU2qO6DLnKS79jNAWbbzMuQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images76.webp",
       "source": "Omelete",
       "topic": "Aranhaverso 3",
       "category": "Primeiras cenas",
-      "key": "aranhaverso 3:Trailer:2026-12-04"
+      "key": "aranhaverso 3:Trailer:2026-12-04",
+      "language": "pt-BR"
     },
     {
       "url": "https://www.omelete.com.br/filmes/a-odisseia-lidera-indicacoes-critics-choice-awards-19-mencoes",
-      "title": "A Odisseia lidera indicações ao Critics Choice Awards com 19 menções",
+      "title": "A ODISSEIA LIDERA INDICAÇÕES AO CRITICS CHOICE AWARDS COM 19 MENÇÕES",
+      "summary": "",
       "publishedAt": "2026-12-04T21:17:05+00:00",
       "imageUrl": "https://cdn.ome.lt/Cm_uNbnmKnyXhVsreVvKq67Bdck=/1200x630/smart/filters:format(webp)/extras/conteudos/image_48a493.webp",
       "source": "Omelete",
       "topic": "Critics Choice Awards",
       "category": "Premiação",
-      "key": "critics choice awards:Premiação:2026-12-04"
+      "key": "critics choice awards:Premiação:2026-12-04",
+      "language": "pt-BR"
     }
   ]
 }
