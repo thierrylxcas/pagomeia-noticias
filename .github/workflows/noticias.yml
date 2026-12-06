@@ -5,8 +5,12 @@ on:
   push:
     paths:
       - ".github/workflows/noticias.yml"
+      - "coletar.py"
+      - "curadoria.py"
+      - "traducao.py"
+      - "requisitos-traducao.txt"
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "2-57/5 * * * *"
 
 permissions:
   contents: write
@@ -18,11 +22,34 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v6
-      - name: Buscar e filtrar matérias recentes
-        run: python3 coletar.py
+      - uses: actions/setup-python@v6
+        id: python
+        with:
+          python-version: "3.12"
+      - uses: actions/cache/restore@v5
+        id: traducao
+        with:
+          path: .traducao
+          key: traducao-${{ runner.os }}-${{ runner.arch }}-${{ steps.python.outputs.python-version }}-${{ hashFiles('traducao.py', 'requisitos-traducao.txt') }}
+      - name: Preparar tradução local
+        id: preparar
+        if: steps.traducao.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: |
+          python -m pip install --target .traducao/bibliotecas -r requisitos-traducao.txt
+          python traducao.py
+      - name: Buscar, filtrar e traduzir matérias recentes
+        env:
+          PYTHONPATH: .traducao/bibliotecas
+        run: python coletar.py
+      - uses: actions/cache/save@v5
+        if: steps.preparar.outcome == 'success'
+        with:
+          path: .traducao
+          key: ${{ steps.traducao.outputs.cache-primary-key }}
       - name: Atualizar o arquivo da fila
         run: |
           git add dados/noticias.json

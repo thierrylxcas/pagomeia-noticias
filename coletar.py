@@ -2,16 +2,19 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+import hashlib
 import html
 from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import sys
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as XML
 
 from curadoria import classificar, normalizar, tema_da_materia
+from traducao import Tradutor
 
 
 FONTES = [
@@ -23,6 +26,7 @@ FONTES = [
     ("Variety", "variety.com", "https://variety.com/v/film/feed/", "rss"),
     ("Variety", "variety.com", "https://variety.com/v/tv/feed/", "rss"),
 ]
+FONTES_EM_INGLES = {"Deadline", "Variety"}
 JANELA = timedelta(hours=72)
 AGENTE = "PagoMeiaEditorial/1.0"
 
@@ -88,6 +92,7 @@ def ler_materia(url):
     return {
         "title": limpar(meta.get("og:title") or meta.get("twitter:title")),
         "summary": limpar(meta.get("og:description") or meta.get("description")),
+        "description": limpar(meta.get("description")),
         "publishedAt": publicada,
         "imageUrl": url_https(urljoin(url, imagem)) if imagem else "",
     }
@@ -133,7 +138,9 @@ def sitemap(conteudo, host):
 def enriquecer(item):
     try:
         dados = ler_materia(item["url"])
-        item = {**item, **{chave: dados[chave] for chave in ("summary", "imageUrl") if dados[chave]}}
+        if dados["imageUrl"]:
+            item = {**item, "imageUrl": dados["imageUrl"]}
+        item = {**item, "articleSummaries": [dados["summary"], dados["description"]]}
     except (OSError, ValueError):
         pass
     return {**item, "articleChecked": True}
@@ -158,7 +165,8 @@ def coletar_fonte(fonte, agora):
             candidatos = list(pool.map(enriquecer, candidatos[:24]))
     selecionadas = []
     for item in candidatos:
-        editorial = classificar(item["title"], item["summary"])
+        editorial = classificar(item["title"], item["summary"] or next(
+            (resumo for resumo in item.get("articleSummaries", []) if resumo), ""))
         if editorial:
             tema, categoria = editorial
             selecionadas.append({**item, "topic": tema, "category": categoria})
@@ -166,7 +174,65 @@ def coletar_fonte(fonte, agora):
             "selected": len(selecionadas)}, selecionadas
 
 
-def montar_fila(resultados, agora):
+def resumo_da_materia(item):
+    titulo = re.findall(r"\w+", normalizar(item["title"]))
+    for resumo in [*item.get("articleSummaries", []), item["summary"]]:
+        palavras = re.findall(r"\w+", normalizar(resumo))
+        if len(palavras) < 5 or palavras == titulo:
+            continue
+        if palavras[:len(titulo)] == titulo:
+            cortes = list(re.finditer(r"\S+", resumo))
+            if len(cortes) <= len(titulo):
+                continue
+            resumo = resumo[cortes[len(titulo)].start():].lstrip(" |—–:.-")
+        primeira_frase = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ú])", resumo, maxsplit=1)[0]
+        palavras_texto = primeira_frase.split()
+        if len(palavras_texto) < 5:
+            continue
+        if len(palavras_texto) > 25:
+            return " ".join(palavras_texto[:25]).rstrip(",;:") + "…"
+        return primeira_frase
+    return ""
+
+
+def localizar(itens, anteriores):
+    cache = {item.get("translationKey"): item for item in anteriores if item.get("language") == "pt-BR"}
+    tradutor = None
+    modelo_indisponivel = False
+    for item in itens:
+        titulo = item["title"]
+        resumo = resumo_da_materia(item)
+        campos_traducao = {}
+        if item["source"] in FONTES_EM_INGLES:
+            chave = hashlib.sha256(f"en-pt-1\0{titulo}\0{resumo}".encode()).hexdigest()
+            campos_traducao = {"originalTitle": titulo, "translationKey": chave}
+            if chave in cache:
+                titulo, resumo = cache[chave]["title"], cache[chave].get("summary", "")
+            else:
+                if modelo_indisponivel:
+                    continue
+                try:
+                    if tradutor is None:
+                        tradutor = Tradutor()
+                    traduzido = tradutor.traduzir(titulo)
+                    if not traduzido or normalizar(traduzido) == normalizar(titulo):
+                        continue
+                    if resumo:
+                        legenda = tradutor.traduzir(resumo)
+                        resumo = legenda if normalizar(legenda) != normalizar(resumo) else ""
+                    titulo = traduzido
+                except (ImportError, OSError, RuntimeError, ValueError) as erro:
+                    print(f"Tradução indisponível nesta coleta: {erro}", file=sys.stderr)
+                    modelo_indisponivel = True
+                    continue
+        if normalizar(resumo) == normalizar(titulo):
+            resumo = ""
+        campos_internos = {"articleSummaries", "articleChecked"}
+        noticia = {chave: valor for chave, valor in item.items() if chave not in campos_internos}
+        yield {**noticia, **campos_traducao, "title": titulo.upper(), "summary": resumo, "language": "pt-BR"}
+
+
+def montar_fila(resultados, agora, anteriores=()):
     prioridade = {nome: indice for indice, nome in enumerate(dict.fromkeys(fonte[0] for fonte in FONTES))}
     selecionadas = sorted((item for _, itens in resultados for item in itens),
                           key=lambda item: (prioridade[item["source"]], -data(item["publishedAt"]).timestamp()))
@@ -183,9 +249,7 @@ def montar_fila(resultados, agora):
     itens = sorted((item for _, item in fila), key=lambda item: item["publishedAt"], reverse=True)[:12]
     with ThreadPoolExecutor(max_workers=6) as pool:
         itens = list(pool.map(lambda item: item if item.get("articleChecked") else enriquecer(item), itens))
-    for item in itens:
-        item.pop("summary", None)
-        item.pop("articleChecked", None)
+    itens = list(localizar(itens, anteriores))
     fontes = [status for status, _ in resultados]
     return {"updatedAt": agora.isoformat(), "availableSources": len({s["source"] for s in fontes if s["ok"]}),
             "sources": fontes, "items": itens}
@@ -198,7 +262,8 @@ def main():
     agora = datetime.now(timezone.utc)
     with ThreadPoolExecutor(max_workers=5) as pool:
         resultados = list(pool.map(lambda fonte: coletar_fonte(fonte, agora), FONTES))
-    fila = montar_fila(resultados, agora)
+    anteriores = json.loads(args.saida.read_text(encoding="utf-8")).get("items", []) if args.saida.exists() else []
+    fila = montar_fila(resultados, agora, anteriores)
     for status in fila["sources"]:
         print(json.dumps(status, ensure_ascii=False))
     if not fila["availableSources"]:
