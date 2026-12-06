@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T13:19:31.415694+00:00",
-  "availableSources": 4,
+  "updatedAt": "2026-12-06T13:22:36.181414+00:00",
+  "availableSources": 5,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 161,
+      "recent": 160,
       "selected": 7
     },
     {
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -71,23 +73,21 @@
       "language": "pt-BR"
     },
     {
-      "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
-      "title": "TRAILER ‘VOUGHT RISING’: ‘THE BOYS’ SÉRIE PREQUEL TEASES SUPES’ ORIGEM NEFASTA — CCXP BRASIL",
-      "summary": "Enquanto os fãs de 'The Boys' choram o fim da corrida de cinco temporadas do show, um novo olhar para 'Vought Rising' leva a franquia de volta ao início.",
-      "publishedAt": "2026-12-05T22:49:00+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.41.02-PM.png?w=1024",
-      "source": "Deadline",
+      "url": "https://ovicio.com.br/vought-a-origem-ganha-trailer-oficial-e-data-de-estreia/",
+      "title": "VOUGHT: A ORIGEM GANHA TRAILER OFICIAL E DATA DE ESTREIA",
+      "summary": "Durante painel na CCXP26, o Prime Video divulgou o trailer oficial de Vought: A Origem, anunciando a data de estreia para 3 de março de…",
+      "publishedAt": "2026-12-05T22:50:19+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261205-vought-a-origem-soldier-boy-ovicio.webp",
+      "source": "O Vício",
       "topic": "The Boys",
       "category": "Trailer",
       "key": "the boys:Trailer:2026-12-05",
-      "originalTitle": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
-      "translationKey": "58f0cb051c478cd2940fa74046533f4fa32dfd57728b4e0d32f2475903a9bd2f",
       "language": "pt-BR"
     },
     {
       "url": "https://www.omelete.com.br/games/novo-teaser-resident-evil-veronica-the-game-awards",
       "title": "RESIDENT EVIL: VERONICA | NOVO TEASER SERÁ DIVULGADO DURANTE O THE GAME AWARDS 2026",
-      "summary": "Novo teaser de Resident Evil: Veronica será divulgado durante o The Game Awards 2026; veja",
+      "summary": "O jogo chega em 2027 nas lojas digitais",
       "publishedAt": "2026-12-05T20:10:36+00:00",
       "imageUrl": "https://cdn.ome.lt/hRFp-dfGlkOGj56ia-6gXgIxm7I=/1200x630/smart/filters:format(webp)/extras/conteudos/veronica.webp",
       "source": "Omelete",
@@ -99,7 +99,7 @@
     {
       "url": "https://www.omelete.com.br/filmes/duna-parte-3-villeneuve-data-estreia-vingadores-doutor-destino",
       "title": "DUNA: PARTE 3 | VILLENEUVE COGITOU MUDAR DATA DE ESTREIA PARA NÃO COMPETIR COM VINGADORES: DOUTOR DESTINO",
-      "summary": "",
+      "summary": "Os filmes chegam ao cinema em 16 de dezembro",
       "publishedAt": "2026-12-05T19:33:20+00:00",
       "imageUrl": "https://cdn.ome.lt/BW-rZZyEsgxQL2kLNXzIoGT1ung=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-05_162532.png",
       "source": "Omelete",
@@ -111,7 +111,7 @@
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nova-previa-mostra-magneto-em-acao-e-mais",
       "title": "VINGADORES: DOUTOR DESTINO | NOVA PRÉVIA MOSTRA MAGENTO EM AÇÃO E MAIS; VEJA",
-      "summary": "",
+      "summary": "Prévia mostra Magneto levitando enquanto está em combate",
       "publishedAt": "2026-12-04T23:32:43+00:00",
       "imageUrl": "https://cdn.ome.lt/46IEuGIrJ70Omtvs60gQTHmMawA=/1200x630/smart/filters:format(webp)/extras/conteudos/Imagem_do_iOS_1_LBpoDR1.jpg",
       "source": "Omelete",
@@ -123,7 +123,7 @@
     {
       "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-veja-previa-do-novo-trailer-do-filme",
       "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO | VEJA PRÉVIA DO NOVO TRAILER DO FILME",
-      "summary": "",
+      "summary": "Prévia foi mostrada durante as sessões de Homem-Aranha: Um Novo Dia",
       "publishedAt": "2026-12-04T22:59:41+00:00",
       "imageUrl": "https://cdn.ome.lt/xjLFXU2qO6DLnKS79jNAWbbzMuQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images76.webp",
       "source": "Omelete",
@@ -135,7 +135,7 @@
     {
       "url": "https://www.omelete.com.br/filmes/a-odisseia-lidera-indicacoes-critics-choice-awards-19-mencoes",
       "title": "A ODISSEIA LIDERA INDICAÇÕES AO CRITICS CHOICE AWARDS COM 19 MENÇÕES",
-      "summary": "",
+      "summary": "Épico de Christopher Nolan domina as categorias técnicas da premiação, com 11 menções nas shortlists",
       "publishedAt": "2026-12-04T21:17:05+00:00",
       "imageUrl": "https://cdn.ome.lt/Cm_uNbnmKnyXhVsreVvKq67Bdck=/1200x630/smart/filters:format(webp)/extras/conteudos/image_48a493.webp",
       "source": "Omelete",
