@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:22:36.181414+00:00",
+  "updatedAt": "2026-12-06T13:45:40.719020+00:00",
   "availableSources": 5,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 160,
-      "selected": 7
+      "recent": 211,
+      "selected": 10
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 2
+      "selected": 4
     },
     {
       "source": "O Vício",
@@ -24,7 +24,7 @@
       "ok": true,
       "read": 14,
       "recent": 14,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Deadline",
@@ -32,7 +32,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -61,6 +61,30 @@
   ],
   "items": [
     {
+      "url": "https://www.omelete.com.br/series-tv/heated-rivalry-rivalidade-ardente-gravacoes-2-3-temporadas-finalizadas-rachel-reid",
+      "title": "HEATED RIVALRY | GRAVAÇÕES DE 2ª E 3ª TEMPORADAS DE RIVALIDADE ARDENTE JÁ FORAM FINALIZADAS, DIZ RACHEL REID",
+      "summary": "Os novos episódios da série estreiam na primavera norte-americana",
+      "publishedAt": "2026-12-06T13:23:46+00:00",
+      "imageUrl": "https://cdn.ome.lt/VmtT2qmYy9-rkRlCN4gleuiXxjg=/1200x630/smart/filters:format(webp)/extras/conteudos/heatedrivalry_0l2wOX8.webp",
+      "source": "Omelete",
+      "topic": "Heated Rivalry",
+      "category": "Filmagens",
+      "key": "heated rivalry:Filmagens:2026-12-06",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://cinepop.com.br/da-magia-a-seducao-2-sequencia-com-sandra-bullock-e-nicole-kidman-ganha-data-de-estreia-no-streaming-778613/",
+      "title": "‘DA MAGIA À SEDUÇÃO 2’: SEQUÊNCIA COM SANDRA BULLOCK E NICOLE KIDMAN GANHA DATA DE ESTREIA NO STREAMING!",
+      "summary": "A sequência 'Da Magia à Sedução: Feitiço de Amor' teve uma exibição relativamente passageira nos cinemas - e, agora, o longa está prestes a chegar…",
+      "publishedAt": "2026-12-06T10:46:05+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/09/da-magia-a-seducao-2.jpg",
+      "source": "CinePOP",
+      "topic": "Da Magia à Sedução",
+      "category": "Estreia",
+      "key": "da magia a seducao:Estreia:2026-12-06",
+      "language": "pt-BR"
+    },
+    {
       "url": "https://cinepop.com.br/vought-rising-nova-serie-derivada-de-the-boys-ganha-data-de-estreia-778598/",
       "title": "‘VOUGHT RISING’: NOVA SÉRIE DERIVADA DE ‘THE BOYS’ GANHA DATA DE ESTREIA",
       "summary": "O universo de 'The Boys' continua em franca expansão no Prime Video - e, muito em breve, um novo spin-off chegará ao catálogo do Prime…",
@@ -82,6 +106,30 @@
       "topic": "The Boys",
       "category": "Trailer",
       "key": "the boys:Trailer:2026-12-05",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/ccxp/matador-de-aluguel-2-jake-gyllenhaal-data-trailer-ccxp26",
+      "title": "MATADOR DE ALUGUEL 2 GANHA DATA E TRAILER COM JAKE GYLLENHAAL NA CCXP26",
+      "summary": "Filme estreia em (mês) no Prime Video",
+      "publishedAt": "2026-12-05T22:33:33+00:00",
+      "imageUrl": "https://cdn.ome.lt/p9tfg-pztyCJ-Rkb3YnDCBreomI=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-11-26T084719.512.webp",
+      "source": "Omelete",
+      "topic": "Matador de Aluguel",
+      "category": "Trailer",
+      "key": "matador de aluguel:Trailer:2026-12-05",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/matador-de-aluguel-2-data-de-estreia-prime",
+      "title": "MATADOR DE ALUGUEL 2 REVELA DATA DE ESTREIA NA CCXP26; SAIBA QUANDO",
+      "summary": "Painel no Palco Thunder contou com a presença do astro Jake Gyllenhaal",
+      "publishedAt": "2026-12-05T22:09:47+00:00",
+      "imageUrl": "https://cdn.ome.lt/2gSSIaDyjE1AnnX_8p1RDeX8fGI=/1200x630/smart/filters:format(webp)/extras/conteudos/matador.jfif",
+      "source": "Omelete",
+      "topic": "Matador de Aluguel",
+      "category": "Estreia",
+      "key": "matador de aluguel:Estreia:2026-12-05",
       "language": "pt-BR"
     },
     {
@@ -109,6 +157,42 @@
       "language": "pt-BR"
     },
     {
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeira-imagem-familia-tufao-completa",
+      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRA IMAGEM DA FAMÍLIA DE TUFÃO COMPLETA; VEJA",
+      "summary": "A sequência estreia em 25 de janeiro de 2027",
+      "publishedAt": "2026-12-05T14:12:26+00:00",
+      "imageUrl": "https://cdn.ome.lt/CuoTRggePZaSAeuQODFpNaF9llA=/1200x630/smart/filters:format(webp)/extras/conteudos/avenida-brasil-2.webp",
+      "source": "Omelete",
+      "topic": "Avenida Brasil",
+      "category": "Primeiras imagens",
+      "key": "avenida brasil:Primeiras imagens:2026-12-05",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-teaser-trailer",
+      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRO TRAILER COM CARMINHA, NINA E TUFÃO; ASSISTA",
+      "summary": "Continuação da novela João Emanuel Carneiro vai estrear em 2027",
+      "publishedAt": "2026-12-05T01:37:10+00:00",
+      "imageUrl": "https://cdn.ome.lt/H6NsFR2e9o_tH3-uL_291vgRetU=/1200x630/smart/filters:format(webp)/extras/conteudos/i.s3.glbimg.png",
+      "source": "Omelete",
+      "topic": "Avenida Brasil",
+      "category": "Trailer",
+      "key": "avenida brasil:Trailer:2026-12-04",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/marvels-iron-man-retirado-do-the-game-awards-trailer-vazado",
+      "title": "MARVEL'S IRON MAN FOI RETIRADO DO THE GAME AWARDS APÓS TRAILER VAZAR; ENTENDA",
+      "summary": "Trailer seria mostrado no The Game Awards, mas acabou vazando",
+      "publishedAt": "2026-12-05T00:16:00+00:00",
+      "imageUrl": "https://cdn.ome.lt/nLmQ2T_rvuiitc6m1oCS2YRGDnU=/1200x630/smart/filters:format(webp)/extras/conteudos/marvels-iron-man-official-reveal.webp",
+      "source": "Omelete",
+      "topic": "Marvel",
+      "category": "Trailer",
+      "key": "marvel:Trailer:2026-12-04",
+      "language": "pt-BR"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nova-previa-mostra-magneto-em-acao-e-mais",
       "title": "VINGADORES: DOUTOR DESTINO | NOVA PRÉVIA MOSTRA MAGENTO EM AÇÃO E MAIS; VEJA",
       "summary": "Prévia mostra Magneto levitando enquanto está em combate",
@@ -133,12 +217,12 @@
       "language": "pt-BR"
     },
     {
-      "url": "https://www.omelete.com.br/filmes/a-odisseia-lidera-indicacoes-critics-choice-awards-19-mencoes",
-      "title": "A ODISSEIA LIDERA INDICAÇÕES AO CRITICS CHOICE AWARDS COM 19 MENÇÕES",
-      "summary": "Épico de Christopher Nolan domina as categorias técnicas da premiação, com 11 menções nas shortlists",
-      "publishedAt": "2026-12-04T21:17:05+00:00",
-      "imageUrl": "https://cdn.ome.lt/Cm_uNbnmKnyXhVsreVvKq67Bdck=/1200x630/smart/filters:format(webp)/extras/conteudos/image_48a493.webp",
-      "source": "Omelete",
+      "url": "https://cinepop.com.br/critics-choice-awards-2027-a-odisseia-a-bola-preta-e-mais-na-lista-de-indicados-a-premiacao-778478/",
+      "title": "CRITICS CHOICE AWARDS 2027 | ‘A ODISSEIA’, ‘A BOLA PRETA’ E MAIS NA LISTA DE INDICADOS À PREMIAÇÃO!",
+      "summary": "Foram revelados hoje (4) os indicados à 32ª edição do Critics Choice Awards, um dos principais eventos da temporada de premiações.",
+      "publishedAt": "2026-12-04T17:51:50+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/labolanegra2.jpg",
+      "source": "CinePOP",
       "topic": "Critics Choice Awards",
       "category": "Premiação",
       "key": "critics choice awards:Premiação:2026-12-04",
