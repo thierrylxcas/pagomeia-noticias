@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T01:41:26.763409+00:00",
-  "availableSources": 4,
+  "updatedAt": "2026-12-06T10:21:53.219949+00:00",
+  "availableSources": 5,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 169,
+      "recent": 168,
       "selected": 7
     },
     {
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -69,11 +71,11 @@
       "key": "the boys:Estreia:2026-12-05"
     },
     {
-      "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
-      "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
-      "publishedAt": "2026-12-05T22:49:00+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.41.02-PM.png?w=1024",
-      "source": "Deadline",
+      "url": "https://ovicio.com.br/vought-a-origem-ganha-trailer-oficial-e-data-de-estreia/",
+      "title": "Vought: A Origem ganha trailer oficial e data de estreia",
+      "publishedAt": "2026-12-05T22:50:19+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261205-vought-a-origem-soldier-boy-ovicio.webp",
+      "source": "O Vício",
       "topic": "The Boys",
       "category": "Trailer",
       "key": "the boys:Trailer:2026-12-05"
