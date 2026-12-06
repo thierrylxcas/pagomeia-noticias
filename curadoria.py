@@ -25,12 +25,26 @@ TEMAS = [
     ("Stranger Things", r"stranger things"),
     ("Percy Jackson", r"percy jackson"),
     ("Pânico", r"scream [78]|panico [78]"),
+    ("Matador de Aluguel", r"matador de aluguel|\broad house\b"),
+    ("Da Magia à Sedução", r"da magia a seducao|practical magic"),
+    ("The Morning Show", r"the morning show"),
+    ("Heated Rivalry", r"heated rivalry|rivalidade ardente"),
+    ("Euphoria", r"\beuphoria\b"),
+    ("The Witcher", r"the witcher"),
+    ("Avenida Brasil", r"avenida brasil"),
+    ("Emily em Paris", r"emily (?:em|in) paris"),
+    ("Marvel", r"mcu|marvel studios|iron man|homem de ferro"),
+    ("DC", r"dc studios|superman|supergirl|mulher.maravilha|wonder woman"),
+    ("Avatar", r"avatar:|avatar [3-5]\b"),
+    ("Fallout", r"\bfallout\b"),
+    ("Ruptura", r"\bruptura\b|\bseverance\b"),
+    ("A Casa do Dragão", r"a casa do dragao|house of the dragon"),
     ("Oscar", r"\boscars?\b|academy awards"),
     ("Emmy", r"\bemmys?\b"),
 ]
 
 COMERCIO_E_AGENDA = re.compile(
-    r"onde assistir|como assistir|rumou?r|vazamento|ending explained|"
+    r"onde assistir|como assistir|rumou?r|vazamento|vazou|teoriza|ending explained|"
     r"how to watch|where to watch|lancamentos da semana|pre.order|steelbook|"
     r"programacao|horarios?|agenda|comprar|abre vendas?|explicad[oa]|"
     r"marca (?:painel|presenca)|confirma (?:painel|presenca)|vai (?:ao|a) (?:painel|ccxp)|"
@@ -47,10 +61,14 @@ EVENTOS = [
     ("Cancelamento", r"cancelad[oa]s?|cancelou|cancelled|canceled"),
     ("Primeiras cenas", r"primeiras? cenas?|first (?:look|footage)|trecho inedito|(?:nova|veja|confira) (?:a )?previa"),
     ("Trailer", r"trailer|\bteaser\b"),
+    ("Primeiras imagens", r"primeiras? (?:imagem|imagens|fotos?)|poster (?:oficial|revelado)|first (?:images|photos)"),
+    ("Primeiras reações", r"primeiras? reacoes|novas reacoes .*criticos|first reactions"),
     ("Estreia", r"data de estreia|data de lancamento|sets .*release date|"
                 r"sets .*premiere|estreia em .*\d|release date announced"),
     ("Elenco", r"confirmad[oa] no elenco|entra para o elenco|reforca o elenco|"
+               r"confirma participacao no filme|confirmad[oa] como (?:vilao|vil[aã])|"
                r"\bjoins\b.*\bcast\b|\bcasts\b|\bcast as\b"),
+    ("Filmagens", r"inicia filmagens|comecam as filmagens|encerra filmagens|gravacoes .*finalizadas|starts filming|begins filming"),
     ("Anúncio", r"sequencia confirmada|novo filme confirmado|ganha (?:um )?novo filme|"
                 r"ganha (?:uma )?sequencia|greenlit|gets a sequel|producao confirmada"),
 ]
@@ -61,7 +79,7 @@ PREMIOS = [
 ]
 RESULTADOS = re.compile(r"shortlist|indicad[oa]s|indicacoes|nominees?|nominations? revealed|winners?|vencedores|venceu")
 TRAILER_FUTURO = re.compile(
-    r"data (?:para|d[oae]) .*trailer|trailer chega|trailer sai|"
+    r"data (?:para|d[oae]) .*trailer|trailer chega|trailer sai|deve ganhar trailer|"
     r"trailer (?:amanha|segunda|coming|date|tomorrow)|"
     r"trailer (?:sera|vai ser) (?:divulgado|lancado|exibido)|expects? .*trailer"
 )

@@ -27,7 +27,8 @@ FONTES = [
     ("Variety", "variety.com", "https://variety.com/v/tv/feed/", "rss"),
 ]
 FONTES_EM_INGLES = {"Deadline", "Variety"}
-JANELA = timedelta(hours=72)
+DIAS_ANTERIORES = 4
+LIMITE_DA_FILA = 40
 AGENTE = "PagoMeiaEditorial/1.0"
 
 
@@ -136,8 +137,10 @@ def sitemap(conteudo, host):
         noticia = entrada.find("{*}news")
         if not url or dominio(url) != host or noticia is None:
             continue
+        imagem = entrada.find("{*}image")
+        capa = imagem.findtext("{*}loc", "").strip() if imagem is not None else ""
         yield {"url": url, "title": limpar(noticia.findtext("{*}title")), "summary": "",
-               "publishedAt": noticia.findtext("{*}publication_date"), "imageUrl": ""}
+               "publishedAt": noticia.findtext("{*}publication_date"), "imageUrl": url_https(capa)}
 
 
 def enriquecer(item):
@@ -151,6 +154,12 @@ def enriquecer(item):
     return {**item, "articleChecked": True}
 
 
+def inicio_da_janela(agora):
+    fuso_br = timezone(timedelta(hours=-3))
+    dia_br = agora.astimezone(fuso_br).date() - timedelta(days=DIAS_ANTERIORES)
+    return datetime.combine(dia_br, datetime.min.time(), tzinfo=fuso_br)
+
+
 def coletar_fonte(fonte, agora):
     nome, host, url, tipo = fonte
     status = {"source": nome, "url": url}
@@ -160,9 +169,10 @@ def coletar_fonte(fonte, agora):
     except (OSError, ValueError, XML.ParseError) as erro:
         return {**status, "ok": False, "error": str(erro)}, []
     recentes = []
+    desde = inicio_da_janela(agora)
     for item in materias:
         publicada = data(item["publishedAt"])
-        if publicada and agora - JANELA <= publicada <= agora + timedelta(minutes=30):
+        if publicada and desde <= publicada <= agora + timedelta(minutes=30):
             recentes.append({**item, "source": nome, "publishedAt": publicada.isoformat()})
     candidatos = [item for item in recentes if tema_da_materia(item["title"])]
     if tipo == "sitemap":
@@ -246,15 +256,33 @@ def montar_fila(resultados, agora, anteriores=()):
         grupo = "Trailer" if item["category"] == "Primeiras cenas" else item["category"]
         chave = (item["topic"], grupo)
         publicada = data(item["publishedAt"])
-        if any(chave == anterior and abs(publicada - data(materia["publishedAt"])) < timedelta(hours=36)
+        if any(chave == anterior and abs(publicada - data(materia["publishedAt"])) < timedelta(hours=24)
                for anterior, materia in fila):
             continue
         dia_br = (publicada - timedelta(hours=3)).date()
         fila.append((chave, {**item, "key": f"{normalizar(chave[0])}:{chave[1]}:{dia_br}"}))
-    itens = sorted((item for _, item in fila), key=lambda item: item["publishedAt"], reverse=True)[:12]
+    itens = sorted((item for _, item in fila), key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
     with ThreadPoolExecutor(max_workers=6) as pool:
         itens = list(pool.map(lambda item: item if item.get("articleChecked") else enriquecer(item), itens))
     itens = list(localizar(itens, anteriores))
+    urls_atuais = {item["url"] for item in itens}
+    eventos_atuais = {
+        (item["topic"], "Trailer" if item["category"] == "Primeiras cenas" else item["category"],
+         (data(item["publishedAt"]) - timedelta(hours=3)).date())
+        for item in itens
+    }
+    desde = inicio_da_janela(agora)
+    for item in anteriores:
+        publicada = data(item["publishedAt"])
+        if item.get("language") != "pt-BR" or item["url"] in urls_atuais or not publicada or publicada < desde:
+            continue
+        grupo = "Trailer" if item["category"] == "Primeiras cenas" else item["category"]
+        evento = (item["topic"], grupo, (publicada - timedelta(hours=3)).date())
+        if evento not in eventos_atuais:
+            itens.append(item)
+            eventos_atuais.add(evento)
+    itens.sort(key=lambda item: item["publishedAt"], reverse=True)
+    itens = itens[:LIMITE_DA_FILA]
     fontes = [status for status, _ in resultados]
     return {"updatedAt": agora.isoformat(), "availableSources": len({s["source"] for s in fontes if s["ok"]}),
             "sources": fontes, "items": itens}
