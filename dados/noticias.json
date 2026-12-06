@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:15:24.989000+00:00",
+  "updatedAt": "2026-12-06T01:41:26.763409+00:00",
   "availableSources": 4,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 156,
-      "selected": 6
+      "recent": 169,
+      "selected": 7
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -30,7 +30,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -38,7 +38,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -54,10 +54,50 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/vought-rising-nova-serie-derivada-de-the-boys-ganha-data-de-estreia-778598/",
+      "title": "‘Vought Rising’: Nova série derivada de ‘The Boys’ ganha data de estreia",
+      "publishedAt": "2026-12-06T00:02:43+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/05/Vought-rising-soldier-boy.webp",
+      "source": "CinePOP",
+      "topic": "The Boys",
+      "category": "Estreia",
+      "key": "the boys:Estreia:2026-12-05"
+    },
+    {
+      "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
+      "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
+      "publishedAt": "2026-12-05T22:49:00+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.41.02-PM.png?w=1024",
+      "source": "Deadline",
+      "topic": "The Boys",
+      "category": "Trailer",
+      "key": "the boys:Trailer:2026-12-05"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/novo-teaser-resident-evil-veronica-the-game-awards",
+      "title": "Resident Evil: Veronica | Novo teaser será divulgado durante o The Game Awards 2026",
+      "publishedAt": "2026-12-05T20:10:36+00:00",
+      "imageUrl": "https://cdn.ome.lt/hRFp-dfGlkOGj56ia-6gXgIxm7I=/1200x630/smart/filters:format(webp)/extras/conteudos/veronica.webp",
+      "source": "Omelete",
+      "topic": "Resident Evil",
+      "category": "Trailer",
+      "key": "resident evil:Trailer:2026-12-05"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/duna-parte-3-villeneuve-data-estreia-vingadores-doutor-destino",
+      "title": "Duna: Parte 3 | Villeneuve cogitou mudar data de estreia para não competir com Vingadores: Doutor Destino",
+      "publishedAt": "2026-12-05T19:33:20+00:00",
+      "imageUrl": "https://cdn.ome.lt/BW-rZZyEsgxQL2kLNXzIoGT1ung=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-05_162532.png",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Estreia",
+      "key": "vingadores:Estreia:2026-12-05"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nova-previa-mostra-magneto-em-acao-e-mais",
       "title": "Vingadores: Doutor Destino | Nova prévia mostra Magento em ação e mais; veja",
