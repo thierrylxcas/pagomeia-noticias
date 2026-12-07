@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:22:27.927936+00:00",
+  "updatedAt": "2026-12-07T02:41:48.866644+00:00",
   "availableSources": 4,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "ok": true,
       "read": 1000,
       "recent": 235,
-      "selected": 7
+      "selected": 8
     },
     {
       "source": "CinePOP",
@@ -54,7 +54,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     }
   ],
   "items": [
