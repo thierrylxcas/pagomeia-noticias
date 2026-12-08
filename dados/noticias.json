@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:26:15.221029+00:00",
+  "updatedAt": "2026-12-08T23:41:21.613754+00:00",
   "availableSources": 4,
   "sources": [
     {
@@ -7,16 +7,16 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 170,
-      "selected": 6
+      "recent": 235,
+      "selected": 7
     },
     {
       "source": "CinePOP",
       "url": "https://cinepop.com.br/feed/",
       "ok": true,
-      "read": 40,
-      "recent": 40,
-      "selected": 5
+      "read": 20,
+      "recent": 20,
+      "selected": 4
     },
     {
       "source": "O Vício",
@@ -46,7 +46,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -58,6 +58,78 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-tem-estreia-trailer-mais-vista-historia-das-animacoes",
+      "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO TEM ESTREIA DE TRAILER MAIS VISTA DA HISTÓRIA DAS ANIMAÇÕES",
+      "summary": "Com 272,5 milhões de visualizações em 24 horas, a produção da Sony Pictures se torna a maior estreia de trailer de animação de todos os…",
+      "publishedAt": "2026-12-08T22:13:09+00:00",
+      "imageUrl": "https://cdn.ome.lt/Ux2eSihaacQcOVJepu6osvAvtk0=/1200x630/smart/filters:format(webp)/extras/conteudos/20261207-trailer-de-homem-aranha.webp",
+      "source": "Omelete",
+      "topic": "Aranhaverso 3",
+      "category": "Trailer",
+      "key": "aranhaverso 3:Trailer:2026-12-08",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/magic-the-gathering-e-star-wars-anunciam-parceria-veja-teaser",
+      "title": "MAGIC: THE GATHERING E STAR WARS ANUNCIAM PARCERIA; VEJA TEASER",
+      "summary": "",
+      "publishedAt": "2026-12-08T17:30:49+00:00",
+      "imageUrl": "https://cdn.ome.lt/kL1zHgXu7j2_EXCiuG5OBdnMhyY=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-08_143044435.png",
+      "source": "Omelete",
+      "topic": "Star Wars",
+      "category": "Trailer",
+      "key": "star wars:Trailer:2026-12-08",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/godzilla-kong-supernova-trailer",
+      "title": "GODZILLA E KONG: SUPERNOVA | MONSTRÕES RETORNAM EM TRAILER EMOCIONANTE; VEJA",
+      "summary": "Filme chega em 26 de março de 2027 aos cinemas brasileiros",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "imageUrl": "https://cdn.ome.lt/ytc_l98re8i452NOqTqbyifC9Z8=/1200x630/smart/filters:format(webp)/extras/conteudos/image_9w4i0Hb.png",
+      "source": "Omelete",
+      "topic": "Godzilla",
+      "category": "Trailer",
+      "key": "godzilla:Trailer:2026-12-08",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-trailer-final",
+      "title": "HARRY POTTER | SÉRIE GANHA TRAILER FINAL EMOCIONANTE; ASSISTA",
+      "summary": "Os dois primeiros episódios chegam no Natal!",
+      "publishedAt": "2026-12-08T16:10:43+00:00",
+      "imageUrl": "https://cdn.ome.lt/BWfZybvShzeILDNkDu_7A62UuSQ=/1200x630/smart/filters:format(webp)/extras/conteudos/DAT_102_042826_AM_0221_R.webp",
+      "source": "Omelete",
+      "topic": "Harry Potter",
+      "category": "Trailer",
+      "key": "harry potter:Trailer:2026-12-08",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/fallout-shelter-o-experimento-reality-show-prime-video-trailer",
+      "title": "FALLOUT SHELTER: O EXPERIMENTO | REALITY SHOW DO PRIME VIDEO GANHA TRAILER COMPLETO; ASSISTA",
+      "summary": "30 participantes testam suas habilidades pós-apocalípticas em busca de prêmio milionário",
+      "publishedAt": "2026-12-08T15:21:17+00:00",
+      "imageUrl": "https://cdn.ome.lt/iUpzL1dI4duRHvN9YQ332dMfArU=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-08_122507.png",
+      "source": "Omelete",
+      "topic": "Fallout",
+      "category": "Trailer",
+      "key": "fallout:Trailer:2026-12-08",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-une-todos-os-herois-em-novo-teaser-trailer",
+      "title": "VINGADORES: DOUTOR DESTINO UNE TODOS OS HERÓIS EM NOVO TEASER TRAILER",
+      "summary": "Prévia do filme foi divulgada no Monday Night Football da NFL",
+      "publishedAt": "2026-12-08T13:29:21+00:00",
+      "imageUrl": "https://cdn.ome.lt/Zd6cNXa_TWucDrtDH-1qLp_HyF0=/1200x630/smart/filters:format(webp)/extras/conteudos/image_jkI6H8q.png",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "key": "vingadores:Trailer:2026-12-08",
+      "language": "pt-BR"
+    },
     {
       "url": "https://variety.com/lists/2027-oscars-predictions/",
       "title": "PREDIÇÕES OSCAR: ESTADO DA CORRIDA APÓS OS GLOBOS DE OURO COMO A VOTAÇÃO NA LISTA DE CURTO PRAZO COMEÇA",
