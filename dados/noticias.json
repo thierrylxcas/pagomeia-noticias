@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T12:07:07.887019+00:00",
-  "availableSources": 4,
+  "updatedAt": "2026-12-08T01:52:02.104667+00:00",
+  "availableSources": 5,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 200,
-      "selected": 9
+      "recent": 230,
+      "selected": 6
     },
     {
       "source": "CinePOP",
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 4
+      "selected": 6
     },
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -30,7 +32,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -59,6 +61,68 @@
   ],
   "items": [
     {
+      "url": "https://variety.com/lists/2027-oscars-predictions/",
+      "title": "PREDIÇÕES OSCAR: ESTADO DA CORRIDA APÓS OS GLOBOS DE OURO COMO A VOTAÇÃO NA LISTA DE CURTO PRAZO COMEÇA",
+      "summary": "",
+      "publishedAt": "2026-12-07T21:20:00+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/10/CT-02725_MSGR.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "key": "oscar:Premiação:2026-12-07",
+      "originalTitle": "Oscar Predictions: State of the Race After the Golden Globes as Shortlist Voting Begins",
+      "translationKey": "1064c5636ec46e41109e480582efb1169518a1c959620af04b5db1ab669e8931",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-comecou-as-filmagens-estreia-em-2027-kevin-feige",
+      "title": "VINGADORES: GUERRAS SECRETAS COMEÇOU AS FILMAGENS E MANTERÁ ESTREIA EM 2027, DIZ KEVIN FEIGE",
+      "summary": "Chefe do MCU confirmou que as gravações do longa já começaram",
+      "publishedAt": "2026-12-07T19:57:57+00:00",
+      "imageUrl": "https://cdn.ome.lt/rrJTCvK67TJDHSA7MUIdGEPjoS4=/1200x630/smart/filters:format(webp)/extras/conteudos/kevin-feige-teases-avengers-secr.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Estreia",
+      "key": "vingadores:Estreia:2026-12-07",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://cinepop.com.br/teaser-de-godzilla-e-kong-supernova-promete-nova-ameaca-de-outro-mundo-confira-778733/",
+      "title": "TEASER DE ‘GODZILLA E KONG: SUPERNOVA’ PROMETE NOVA AMEAÇA DE OUTRO MUNDO; CONFIRA!",
+      "summary": "A Warner Bros. divulgou o primeiro teaser da aguardada sequência 'Godzilla e Kong: Supernova'.",
+      "publishedAt": "2026-12-07T18:11:25+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/godzilla-e-kong.jpg",
+      "source": "CinePOP",
+      "topic": "Godzilla",
+      "category": "Trailer",
+      "key": "godzilla:Trailer:2026-12-07",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/os-simpsons-contra-o-futuro-o-filme-ganha-trailer-zoando-os-vingadores",
+      "title": "OS SIMPSONS CONTRA O FUTURO - O FILME | NOVO FILME DOS SIMPSONS GANHA TRAILER ZOANDO OS VINGADORES; VEJA",
+      "summary": "Filme também confirma o retorno do Porco-Aranha para a sequência",
+      "publishedAt": "2026-12-07T17:51:58+00:00",
+      "imageUrl": "https://cdn.ome.lt/z8T4lSc6eJPJB6oNchxs4NQJSDk=/1200x630/smart/filters:format(webp)/extras/conteudos/The_Simpsons_will_Return_to_Theaters___September_2027_-_0-0-36.png",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "key": "vingadores:Trailer:2026-12-07",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/ccxp/matador-de-aluguel-2-jake-gyllenhaal-data-trailer-ccxp26",
+      "title": "MATADOR DE ALUGUEL 2 GANHA DATA E TRAILER COM JAKE GYLLENHAAL NA CCXP26",
+      "summary": "Filme estreia em (mês) no Prime Video",
+      "publishedAt": "2026-12-07T14:53:06+00:00",
+      "imageUrl": "https://cdn.ome.lt/-DCJFO6DJKkkR9EcQGFgSA37Fnw=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_Tela_2026-12-07_at_11.55.32.png",
+      "source": "Omelete",
+      "topic": "Matador de Aluguel",
+      "category": "Trailer",
+      "key": "matador de aluguel:Trailer:2026-12-07",
+      "language": "pt-BR"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-trailer-oficial",
       "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO GANHA NOVO TRAILER; ASSISTA",
       "summary": "Filme chega aos cinemas em 2027",
@@ -80,6 +144,18 @@
       "topic": "Avenida Brasil",
       "category": "Trailer",
       "key": "avenida brasil:Trailer:2026-12-06",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://cinepop.com.br/primeira-mao-assistimos-aos-oito-primeiros-minutos-de-matador-de-aluguel-2-sequencia-com-jake-gyllenhaal-778628/",
+      "title": "PRIMEIRA MÃO: ASSISTIMOS AOS OITO PRIMEIROS MINUTOS DE ‘MATADOR DE ALUGUEL 2’, SEQUÊNCIA COM JAKE GYLLENHAAL",
+      "summary": "A aguardada sequência de 'Matador de Aluguel' (Road House), estrelada por Jake Gyllenhaal, recebeu novidades animadoras durante a noite de ontem (5) na CCXP 2026.",
+      "publishedAt": "2026-12-06T17:01:15+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2024/03/matador-de-aluguel-2.jpg",
+      "source": "CinePOP",
+      "topic": "Matador de Aluguel",
+      "category": "Estreia",
+      "key": "matador de aluguel:Estreia:2026-12-06",
       "language": "pt-BR"
     },
     {
@@ -128,18 +204,6 @@
       "topic": "The Boys",
       "category": "Trailer",
       "key": "the boys:Trailer:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/ccxp/matador-de-aluguel-2-jake-gyllenhaal-data-trailer-ccxp26",
-      "title": "MATADOR DE ALUGUEL 2 GANHA DATA E TRAILER COM JAKE GYLLENHAAL NA CCXP26",
-      "summary": "Filme estreia em (mês) no Prime Video",
-      "publishedAt": "2026-12-05T22:33:33+00:00",
-      "imageUrl": "https://cdn.ome.lt/p9tfg-pztyCJ-Rkb3YnDCBreomI=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-11-26T084719.512.webp",
-      "source": "Omelete",
-      "topic": "Matador de Aluguel",
-      "category": "Trailer",
-      "key": "matador de aluguel:Trailer:2026-12-05",
       "language": "pt-BR"
     },
     {
