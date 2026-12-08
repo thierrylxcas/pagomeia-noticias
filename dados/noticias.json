@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T01:52:02.104667+00:00",
-  "availableSources": 5,
+  "updatedAt": "2026-12-08T12:26:15.221029+00:00",
+  "availableSources": 4,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 230,
+      "recent": 170,
       "selected": 6
     },
     {
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 6
+      "selected": 5
     },
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Deadline",
