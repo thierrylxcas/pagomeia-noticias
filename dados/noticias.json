@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T23:41:21.613754+00:00",
-  "availableSources": 4,
+  "updatedAt": "2026-12-09T07:56:40.231461+00:00",
+  "availableSources": 5,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 235,
-      "selected": 7
+      "recent": 186,
+      "selected": 6
     },
     {
       "source": "CinePOP",
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 20,
       "recent": 20,
-      "selected": 4
+      "selected": 5
     },
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -46,7 +48,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -58,6 +60,32 @@
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/isabel-may-tem-retorno-confirmado-em-panico-8-778873/",
+      "title": "ISABEL MAY TEM RETORNO CONFIRMADO EM ‘PÂNICO 8’",
+      "summary": "De acordo com o Variety, Isabel May ('A Vida por um Sonho') foi confirmada no elenco da aguardada sequência 'Pânico 8'.",
+      "publishedAt": "2026-12-09T00:22:04+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/07/isabel-may-love-love.jpg",
+      "source": "CinePOP",
+      "topic": "Pânico",
+      "category": "Elenco",
+      "key": "panico:Elenco:2026-12-08",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
+      "title": "WARNER BROS. DEFINE NEGÓCIO DE PRIMEIRA APARÊNCIA COM O ‘BATMAN’ CINEASTA MATT REEVES E SEU 6O & IDAHO BANNER",
+      "summary": "Como \"The Batman Part II\" acelera em direção à sua data de lançamento 2028, Warner Bros.",
+      "publishedAt": "2026-12-08T23:24:31+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/1393906904.jpg?crop=269px%2C149px%2C1327px%2C744px&resize=1000%2C563",
+      "source": "Variety",
+      "topic": "Batman",
+      "category": "Renovação",
+      "key": "batman:Renovação:2026-12-08",
+      "originalTitle": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
+      "translationKey": "ffd47681101b33ed95ecfada0fffb035d6525cf0f48bc767d162070da51fc857",
+      "language": "pt-BR"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-tem-estreia-trailer-mais-vista-historia-das-animacoes",
       "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO TEM ESTREIA DE TRAILER MAIS VISTA DA HISTÓRIA DAS ANIMAÇÕES",
@@ -322,66 +350,6 @@
       "topic": "Avenida Brasil",
       "category": "Primeiras imagens",
       "key": "avenida brasil:Primeiras imagens:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-teaser-trailer",
-      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRO TRAILER COM CARMINHA, NINA E TUFÃO; ASSISTA",
-      "summary": "Continuação da novela João Emanuel Carneiro vai estrear em 2027",
-      "publishedAt": "2026-12-05T01:37:10+00:00",
-      "imageUrl": "https://cdn.ome.lt/H6NsFR2e9o_tH3-uL_291vgRetU=/1200x630/smart/filters:format(webp)/extras/conteudos/i.s3.glbimg.png",
-      "source": "Omelete",
-      "topic": "Avenida Brasil",
-      "category": "Trailer",
-      "key": "avenida brasil:Trailer:2026-12-04",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/marvels-iron-man-retirado-do-the-game-awards-trailer-vazado",
-      "title": "MARVEL'S IRON MAN FOI RETIRADO DO THE GAME AWARDS APÓS TRAILER VAZAR; ENTENDA",
-      "summary": "Trailer seria mostrado no The Game Awards, mas acabou vazando",
-      "publishedAt": "2026-12-05T00:16:00+00:00",
-      "imageUrl": "https://cdn.ome.lt/nLmQ2T_rvuiitc6m1oCS2YRGDnU=/1200x630/smart/filters:format(webp)/extras/conteudos/marvels-iron-man-official-reveal.webp",
-      "source": "Omelete",
-      "topic": "Marvel",
-      "category": "Trailer",
-      "key": "marvel:Trailer:2026-12-04",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nova-previa-mostra-magneto-em-acao-e-mais",
-      "title": "VINGADORES: DOUTOR DESTINO | NOVA PRÉVIA MOSTRA MAGENTO EM AÇÃO E MAIS; VEJA",
-      "summary": "Prévia mostra Magneto levitando enquanto está em combate",
-      "publishedAt": "2026-12-04T23:32:43+00:00",
-      "imageUrl": "https://cdn.ome.lt/46IEuGIrJ70Omtvs60gQTHmMawA=/1200x630/smart/filters:format(webp)/extras/conteudos/Imagem_do_iOS_1_LBpoDR1.jpg",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Primeiras cenas",
-      "key": "vingadores:Trailer:2026-12-04",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-veja-previa-do-novo-trailer-do-filme",
-      "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO | VEJA PRÉVIA DO NOVO TRAILER DO FILME",
-      "summary": "Prévia foi mostrada durante as sessões de Homem-Aranha: Um Novo Dia",
-      "publishedAt": "2026-12-04T22:59:41+00:00",
-      "imageUrl": "https://cdn.ome.lt/xjLFXU2qO6DLnKS79jNAWbbzMuQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images76.webp",
-      "source": "Omelete",
-      "topic": "Aranhaverso 3",
-      "category": "Primeiras cenas",
-      "key": "aranhaverso 3:Trailer:2026-12-04",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://cinepop.com.br/critics-choice-awards-2027-a-odisseia-a-bola-preta-e-mais-na-lista-de-indicados-a-premiacao-778478/",
-      "title": "CRITICS CHOICE AWARDS 2027 | ‘A ODISSEIA’, ‘A BOLA PRETA’ E MAIS NA LISTA DE INDICADOS À PREMIAÇÃO!",
-      "summary": "Foram revelados hoje (4) os indicados à 32ª edição do Critics Choice Awards, um dos principais eventos da temporada de premiações.",
-      "publishedAt": "2026-12-04T17:51:50+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/labolanegra2.jpg",
-      "source": "CinePOP",
-      "topic": "Critics Choice Awards",
-      "category": "Premiação",
-      "key": "critics choice awards:Premiação:2026-12-04",
       "language": "pt-BR"
     }
   ]
