@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T07:56:40.231461+00:00",
-  "availableSources": 5,
+  "updatedAt": "2026-12-09T22:59:03.726705+00:00",
+  "availableSources": 4,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 186,
-      "selected": 6
+      "recent": 233,
+      "selected": 8
     },
     {
       "source": "CinePOP",
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 20,
       "recent": 20,
-      "selected": 5
+      "selected": 4
     },
     {
       "source": "O Vício",
       "url": "https://www.ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Deadline",
@@ -60,6 +58,54 @@
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/com-carinho-kitty-conquista-seis-indicacoes-ao-childrens-emmy-awards-778944/",
+      "title": "‘COM CARINHO, KITTY’ CONQUISTA SEIS INDICAÇÕES AO CHILDREN’S EMMY AWARDS",
+      "summary": "A 3ª temporada de 'Com Carinho, Kitty', adorada série derivada da franquia 'Para Todos os Garotos', marcou presença na lista de indicados à próxima edição…",
+      "publishedAt": "2026-12-09T16:36:26+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/03/com-carinho-kitty.jpg",
+      "source": "CinePOP",
+      "topic": "Emmy",
+      "category": "Premiação",
+      "key": "emmy:Premiação:2026-12-09",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeira-imagem-de-mel-maia-como-jussiele-confira",
+      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRA IMAGEM DE MEL MAIA COMO JUSSIELE, CONFIRA",
+      "summary": "Novela estreia em janeiro na Globo",
+      "publishedAt": "2026-12-09T15:47:15+00:00",
+      "imageUrl": "https://cdn.ome.lt/UW8Aqe4w_pduXoX_GSIADsGKLf8=/1200x630/smart/filters:format(webp)/extras/conteudos/avenida-brasil-2.png",
+      "source": "Omelete",
+      "topic": "Avenida Brasil",
+      "category": "Primeiras imagens",
+      "key": "avenida brasil:Primeiras imagens:2026-12-09",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-trailer-lista-herois",
+      "title": "VINGADORES: DOUTOR DESTINO GANHA NOVO TRAILER LISTANDO HERÓIS REUNIDOS NO FILME; VEJA",
+      "summary": "Filme estreia em 16 de dezembro nos cinemas brasileiros",
+      "publishedAt": "2026-12-09T13:41:52+00:00",
+      "imageUrl": "https://cdn.ome.lt/AkoISnHyzsNHAOTI-y-leJsQ6EQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-09T104304.326.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "key": "vingadores:Trailer:2026-12-09",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/sos-tem-um-louco-solto-no-espaco-2-ganha-trailer-com-parodias-de-duna-avatar-e-mais",
+      "title": "S.O.S. TEM UM LOUCO SOLTO NO ESPAÇO 2 GANHA TRAILER COM PARÓDIAS DE DUNA, AVATAR E MAIS",
+      "summary": "Sequência será lançada em abril nos cinemas",
+      "publishedAt": "2026-12-09T13:39:33+00:00",
+      "imageUrl": "https://cdn.ome.lt/g118kS-vgvoD_sPq3o4AgAKGfQQ=/1200x630/smart/filters:format(webp)/extras/conteudos/spaceballs-2.jpg",
+      "source": "Omelete",
+      "topic": "Duna",
+      "category": "Trailer",
+      "key": "duna:Trailer:2026-12-09",
+      "language": "pt-BR"
+    },
     {
       "url": "https://cinepop.com.br/isabel-may-tem-retorno-confirmado-em-panico-8-778873/",
       "title": "ISABEL MAY TEM RETORNO CONFIRMADO EM ‘PÂNICO 8’",
