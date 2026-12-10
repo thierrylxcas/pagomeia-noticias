@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:59:03.726705+00:00",
+  "updatedAt": "2026-12-10T11:07:05.358956+00:00",
   "availableSources": 4,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 233,
-      "selected": 8
+      "recent": 193,
+      "selected": 6
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 20,
       "recent": 20,
-      "selected": 4
+      "selected": 0
     },
     {
       "source": "O Vício",
@@ -58,6 +58,20 @@
     }
   ],
   "items": [
+    {
+      "url": "https://variety.com/feature/2027-oscars-best-sound-predictions-1236878519/",
+      "title": "PREDIÇÕES OSCAR: MELHOR SOM — MÚSICA, GUERRA E ESPETÁCULOS DE BIG-SCREEN VIE FOR SHORTLIST SPOTS",
+      "summary": "2027 Oscars Melhores Predições Sonoras incluem \"Dune: Parte Três\", \"The Odyssey\", \"Projeto Ave Maria\", \"Behemoth!\", \"Michael\" e muito mais.",
+      "publishedAt": "2026-12-10T00:45:00+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/04/Rocky-Project-Hail-Mary.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "key": "oscar:Premiação:2026-12-09",
+      "originalTitle": "Oscar Predictions: Best Sound — Music, War and Big-Screen Spectacles Vie for Shortlist Spots",
+      "translationKey": "46fa869845898e7062043861dfe4b7e9b523018e668ed06e2d573750944d7d1e",
+      "language": "pt-BR"
+    },
     {
       "url": "https://cinepop.com.br/com-carinho-kitty-conquista-seis-indicacoes-ao-childrens-emmy-awards-778944/",
       "title": "‘COM CARINHO, KITTY’ CONQUISTA SEIS INDICAÇÕES AO CHILDREN’S EMMY AWARDS",
@@ -324,78 +338,6 @@
       "topic": "Da Magia à Sedução",
       "category": "Estreia",
       "key": "da magia a seducao:Estreia:2026-12-06",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://cinepop.com.br/vought-rising-nova-serie-derivada-de-the-boys-ganha-data-de-estreia-778598/",
-      "title": "‘VOUGHT RISING’: NOVA SÉRIE DERIVADA DE ‘THE BOYS’ GANHA DATA DE ESTREIA",
-      "summary": "O universo de 'The Boys' continua em franca expansão no Prime Video - e, muito em breve, um novo spin-off chegará ao catálogo do Prime…",
-      "publishedAt": "2026-12-06T00:02:43+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/05/Vought-rising-soldier-boy.webp",
-      "source": "CinePOP",
-      "topic": "The Boys",
-      "category": "Estreia",
-      "key": "the boys:Estreia:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://ovicio.com.br/vought-a-origem-ganha-trailer-oficial-e-data-de-estreia/",
-      "title": "VOUGHT: A ORIGEM GANHA TRAILER OFICIAL E DATA DE ESTREIA",
-      "summary": "Durante painel na CCXP26, o Prime Video divulgou o trailer oficial de Vought: A Origem, anunciando a data de estreia para 3 de março de…",
-      "publishedAt": "2026-12-05T22:50:19+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261205-vought-a-origem-soldier-boy-ovicio.webp",
-      "source": "O Vício",
-      "topic": "The Boys",
-      "category": "Trailer",
-      "key": "the boys:Trailer:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/matador-de-aluguel-2-data-de-estreia-prime",
-      "title": "MATADOR DE ALUGUEL 2 REVELA DATA DE ESTREIA NA CCXP26; SAIBA QUANDO",
-      "summary": "Painel no Palco Thunder contou com a presença do astro Jake Gyllenhaal",
-      "publishedAt": "2026-12-05T22:09:47+00:00",
-      "imageUrl": "https://cdn.ome.lt/2gSSIaDyjE1AnnX_8p1RDeX8fGI=/1200x630/smart/filters:format(webp)/extras/conteudos/matador.jfif",
-      "source": "Omelete",
-      "topic": "Matador de Aluguel",
-      "category": "Estreia",
-      "key": "matador de aluguel:Estreia:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/novo-teaser-resident-evil-veronica-the-game-awards",
-      "title": "RESIDENT EVIL: VERONICA | NOVO TEASER SERÁ DIVULGADO DURANTE O THE GAME AWARDS 2026",
-      "summary": "O jogo chega em 2027 nas lojas digitais",
-      "publishedAt": "2026-12-05T20:10:36+00:00",
-      "imageUrl": "https://cdn.ome.lt/hRFp-dfGlkOGj56ia-6gXgIxm7I=/1200x630/smart/filters:format(webp)/extras/conteudos/veronica.webp",
-      "source": "Omelete",
-      "topic": "Resident Evil",
-      "category": "Trailer",
-      "key": "resident evil:Trailer:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/duna-parte-3-villeneuve-data-estreia-vingadores-doutor-destino",
-      "title": "DUNA: PARTE 3 | VILLENEUVE COGITOU MUDAR DATA DE ESTREIA PARA NÃO COMPETIR COM VINGADORES: DOUTOR DESTINO",
-      "summary": "Os filmes chegam ao cinema em 16 de dezembro",
-      "publishedAt": "2026-12-05T19:33:20+00:00",
-      "imageUrl": "https://cdn.ome.lt/BW-rZZyEsgxQL2kLNXzIoGT1ung=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-05_162532.png",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Estreia",
-      "key": "vingadores:Estreia:2026-12-05",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeira-imagem-familia-tufao-completa",
-      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRA IMAGEM DA FAMÍLIA DE TUFÃO COMPLETA; VEJA",
-      "summary": "A sequência estreia em 25 de janeiro de 2027",
-      "publishedAt": "2026-12-05T14:12:26+00:00",
-      "imageUrl": "https://cdn.ome.lt/CuoTRggePZaSAeuQODFpNaF9llA=/1200x630/smart/filters:format(webp)/extras/conteudos/avenida-brasil-2.webp",
-      "source": "Omelete",
-      "topic": "Avenida Brasil",
-      "category": "Primeiras imagens",
-      "key": "avenida brasil:Primeiras imagens:2026-12-05",
       "language": "pt-BR"
     }
   ]
