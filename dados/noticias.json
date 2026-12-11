@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T14:34:30.884104+00:00",
-  "availableSources": 9,
+  "updatedAt": "2026-12-11T21:04:30.783702+00:00",
+  "availableSources": 8,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 277,
-      "selected": 4
+      "recent": 307,
+      "selected": 7
     },
     {
       "source": "CinePOP",
@@ -21,17 +21,15 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
-      "read": 41,
-      "recent": 5,
+      "read": 40,
+      "recent": 6,
       "selected": 4
     },
     {
@@ -40,7 +38,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "Café com Nerd",
@@ -64,7 +62,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -93,6 +91,66 @@
   ],
   "items": [
     {
+      "url": "https://www.omelete.com.br/series-tv/harry-potter-jk-rowling-nao-vai-participar-do-lancamento-da-serie-em-londres",
+      "title": "HARRY POTTER | J.K. ROWLING NÃO VAI PARTICIPAR DO LANÇAMENTO DA SÉRIE EM LONDRES",
+      "summary": "Produção estreia em 25 de dezembro na HBO Max",
+      "publishedAt": "2026-12-11T17:58:36+00:00",
+      "imageUrl": "https://cdn.ome.lt/CcWpmg8_FdxY3q5HJiFAlXOqAsA=/1200x630/smart/filters:format(webp)/extras/conteudos/harry-potter-hbo-2.webp",
+      "source": "Omelete",
+      "topic": "Harry Potter",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "harry potter:Estreia:2026-12-11"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-musica-mf-doom",
+      "title": "VINGADORES: DOUTOR DESTINO GANHA NOVO TEASER COM MÚSICA DE MF DOOM",
+      "summary": "Rapper, que construiu sua persona inspirada em Doutor Destino, ganha homenagem no filme",
+      "publishedAt": "2026-12-11T17:42:09+00:00",
+      "imageUrl": "https://cdn.ome.lt/ncMjnzK3oaGNwfKLQqXtzO7Hk-Q=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-11T144000.341_mpXo6cj.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/batman-parte-2-sebastian-stan-filme-esta-sendo-rodado-ordem-cronologica",
+      "title": "BATMAN: PARTE 2 | SEBASTIAN STAN REVELA QUE FILME ESTÁ SENDO RODADO EM ORDEM CRONOLÓGICA",
+      "summary": "Filme estreia em 2028 nos cinemas",
+      "publishedAt": "2026-12-11T16:48:21+00:00",
+      "imageUrl": "https://cdn.ome.lt/zMfk5xh9tdQ5OGZJvl2lmgeX8Zk=/1200x630/smart/filters:format(webp)/extras/conteudos/sebastian-stan-voltara-como-o-soldado-invernal-em-capitao-america-admiravel-mundo-novo-quarto-filme-do-heroi-foto-divulgacaomarvel-studios.webp",
+      "source": "Omelete",
+      "topic": "Batman",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "batman:Estreia:2026-12-11"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/keanu-reeves-volta-a-cyberpunk-em-nova-serie-da-netflix-veja-o-trailer.html",
+      "title": "KEANU REEVES VOLTA A CYBERPUNK EM NOVA SÉRIE DA NETFLIX; VEJA O TRAILER",
+      "summary": "Johnny Silverhand volta aos palcos antes dos eventos do jogo",
+      "publishedAt": "2026-12-11T15:02:45+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_BRl9d40AxzC6-e1797000255901.png.webp",
+      "source": "Legião dos Heróis",
+      "topic": "Cyberpunk",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "cyberpunk:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cinepop.com.br/narnia-o-sobrinho-do-mago-video-dos-bastidores-com-cenas-ineditas-mostra-a-paixao-de-greta-gerwig-pela-saga-779162/",
+      "title": "‘NÁRNIA: O SOBRINHO DO MAGO’: VÍDEO DOS BASTIDORES COM CENAS INÉDITAS MOSTRA A PAIXÃO DE GRETA GERWIG PELA SAGA",
+      "summary": "Muito em breve, os escritos de C.S.",
+      "publishedAt": "2026-12-11T14:50:43+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2024/12/imagem_2024-12-11_085239123.jpg",
+      "source": "CinePOP",
+      "topic": "Nárnia",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "narnia:Primeiras cenas:2026-12-11"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/narnia-filme-trailer-bastidores-greta-gerwig-apresentacao",
       "title": "NÁRNIA | FILME DA NETFLIX GANHA TRAILER DE BASTIDORES COM GRETA GERWIG",
       "summary": "“Sou a maior fã dessa história que você pode imaginar e me preparei para esse filme a vida toda”, afirma a diretora em vídeo sobre…",
@@ -114,7 +172,7 @@
       "topic": "Nárnia",
       "category": "Primeiras cenas",
       "language": "pt-BR",
-      "key": "narnia:Primeiras cenas:2026-12-11"
+      "key": "narnia:Primeiras cenas:2026-12-11|https://ovicio.com.br/narnia-o-sobrinho-do-mago-ganha-trailer-de-bastidores-com-cenas-ineditas-assista/"
     },
     {
       "url": "https://cafecomnerd.com.br/fallout-terceira-temporada-teaser-liberty-prime/",
@@ -162,7 +220,7 @@
       "topic": "Vingadores",
       "category": "Trailer",
       "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-11"
+      "key": "vingadores:Trailer:2026-12-11|https://www.omelete.com.br/filmes/vingadores-doutor-destino-trailer-internacional-assistir"
     },
     {
       "url": "https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano",
@@ -222,7 +280,7 @@
       "topic": "Cyberpunk",
       "category": "Trailer",
       "language": "pt-BR",
-      "key": "cyberpunk:Trailer:2026-12-11"
+      "key": "cyberpunk:Trailer:2026-12-11|https://www.omelete.com.br/games/cyberpunk-night-city-stories-antologia-de-historias-de-cyberpunk-2077-para-a-netflix-ganha-trailer-assista"
     },
     {
       "url": "https://www.legiaodosherois.com.br/2026/god-of-war-laufey-mostra-faye-contra-gigantes-em-novo-trailer.html",
