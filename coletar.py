@@ -13,7 +13,7 @@ from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as XML
 
-from curadoria import classificar, normalizar, tema_da_materia
+from curadoria import CATEGORIAS_DE_VIDEO, classificar, normalizar, tema_da_materia
 from traducao import Tradutor
 
 
@@ -278,20 +278,32 @@ def sem_repeticoes(itens):
         yield item
 
 
+def priorizar_cards(itens):
+    recentes = sorted(itens, key=lambda item: item["publishedAt"], reverse=True)
+    cards = [item for item in recentes if item["category"] not in CATEGORIAS_DE_VIDEO]
+    videos = [item for item in recentes if item["category"] in CATEGORIAS_DE_VIDEO]
+    return [*cards, *videos[:12]][:LIMITE_DA_FILA]
+
+
 def montar_fila(resultados, agora, anteriores=()):
     prioridade = {nome: indice for indice, nome in enumerate(dict.fromkeys(fonte[0] for fonte in FONTES))}
     selecionadas = sorted((item for _, itens in resultados for item in itens),
                           key=lambda item: (prioridade[item["source"]], -data(item["publishedAt"]).timestamp()))
-    itens = sorted(sem_repeticoes(selecionadas), key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
+    itens = priorizar_cards(sem_repeticoes(selecionadas))
     with ThreadPoolExecutor(max_workers=8) as pool:
         itens = list(pool.map(lambda item: item if item.get("articleChecked") else enriquecer(item), itens))
     itens = list(localizar(itens, anteriores))
     desde = inicio_da_janela(agora)
-    anteriores_validas = [item for item in anteriores if item.get("language") == "pt-BR"
-                         and desde <= (data(item["publishedAt"]) or datetime.min.replace(tzinfo=timezone.utc))
-                         and tema_da_materia(item.get("originalTitle") or item["title"] + " " + item.get("summary", ""))]
-    itens = sorted(sem_repeticoes([*itens, *anteriores_validas]),
-                   key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
+    anteriores_validas = []
+    for item in anteriores:
+        publicada = data(item["publishedAt"])
+        if item.get("language") != "pt-BR" or not publicada or publicada < desde:
+            continue
+        editorial = classificar(item.get("originalTitle") or item["title"], item.get("summary", ""))
+        if editorial:
+            tema, categoria = editorial
+            anteriores_validas.append({**item, "topic": tema, "category": categoria})
+    itens = priorizar_cards(sem_repeticoes([*itens, *anteriores_validas]))
     chaves = set()
     for item in itens:
         dia_br = (data(item["publishedAt"]) - timedelta(hours=3)).date()

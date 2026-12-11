@@ -83,24 +83,22 @@ EXCEPCIONAL = re.compile(
     r"maior (?:fracasso|estreia|bilheteria) (?:de todos os tempos|da historia)|"
     r"pior (?:estreia|bilheteria) (?:de todos os tempos|da historia)"
 )
-EVENTOS = [
-    ("Renovação", r"renovad[oa]s?|renovou|renewed|volta(?:ra)? para (?:a|uma) .*temporada"),
+EVENTOS_PARA_CARD = [
+    ("Elenco", r"confirmad[oa] no elenco|entra (?:para|no) o? ?elenco|reforca o elenco|se junta ao elenco|escala(?:d[oa]|r| )|sera (?:o|a) [^.?!;]{2,50} em |vai interpretar|interpretara|retorna (?:como|ao papel)|volta (?:como|ao papel)|\bjoins\b.*\bcast\b|\bcasts\b|\bcast as\b|\bto play\b|\bto star (?:in|as)\b"),
+    ("Renovação", r"renovad[oa]s?|renovou|ganha (?:uma |a )?nova temporada|renewed|volta(?:ra)? para (?:a|uma) .*temporada"),
     ("Cancelamento", r"cancelad[oa]s?|cancelou|cancelled|canceled"),
-    ("Primeiras cenas", r"primeiras? cenas?|first (?:look|footage)|cenas? ineditas?|trecho inedito|ganha (?:uma )?(?:nova )?previa|(?:nova|veja|confira) (?:a )?previa"),
-    ("Trailer", r"\btrailer\b|\bteaser\b"),
-    ("Primeiras imagens", r"primeiras? (?:imagem|imagens|fotos?)|poster (?:oficial|revelado)|first (?:images|photos)"),
-    ("Primeiras reações", r"primeiras? reacoes|novas reacoes .*criticos|first reactions"),
-    ("Estreia", r"data de estreia|data de lancamento|sets .*release date|"
-                r"sets .*premiere|estreia em .*\d|release date announced|adiad[oa]s?|\bdelayed\b"),
-    ("Elenco", r"confirmad[oa] no elenco|entra para o elenco|reforca o elenco|"
-               r"confirma participacao no filme|confirmad[oa] como (?:vilao|vil[aã])|"
-               r"\bjoins\b.*\bcast\b|\bcasts\b|\bcast as\b"),
-    ("Filmagens", r"inicia filmagens|comecam as filmagens|encerra filmagens|gravacoes .*finalizadas|starts filming|begins filming"),
-    ("Anúncio", r"sequencia confirmada|novo filme confirmado|ganha (?:um )?novo filme|"
-                r"ganha (?:uma )?sequencia|greenlit|gets a sequel|producao confirmada|"
-                r"(?:anuncia|confirma) .{0,45}(?:remake|remaster|spin.off|novo filme|nova serie|nova temporada)|"
-                r"(?:remake|remaster|spin.off|nova temporada) .{0,25}(?:confirmad[oa]|anunciad[oa])"),
+    ("Pôster", r"(?:ganha|recebe|revela|divulga|libera|lanca|mostra|novo|novos|oficial) .{0,35}?\b(?:poster(?:es)?|cartaz(?:es)?)\b|\b(?:poster|cartaz) (?:oficial|inedito|revelado|novo)\b|official poster|key art"),
+    ("Primeiras imagens", r"primeiras? (?:imagem|imagens|fotos?)|imagens? oficiais|fotos? oficiais|first (?:images|photos)|official stills"),
+    ("Filmagens", r"inicia (?:as )?filmagens|comecam (?:as )?filmagens|encerra (?:as )?filmagens|filmagens (?:comecam|terminam|encerradas|finalizadas)|gravacoes .*finalizadas|sendo rodad[oa]|starts filming|begins filming|wraps filming|production wraps"),
+    ("Estreia", r"data (?:de|da|para) (?:a )?estreia|data de lancamento|sets .*release date|sets .*premiere|estreia em (?:\d|janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)|chega (?:aos cinemas|ao streaming) (?:em|no dia)|release date announced|adiad[oa]s?|\bdelayed\b"),
+    ("Anúncio", r"sequencia confirmada|novo filme confirmado|ganha (?:um )?novo filme|ganha (?:uma )?sequencia|ganha (?:um )?(?:jogo|filme|serie) propri[oa]|greenlit|gets a sequel|producao confirmada|(?:anuncia|confirma) .{0,45}(?:remake|remaster|spin.off|novo filme|nova serie|nova temporada)|(?:remake|remaster|spin.off|nova temporada) .{0,25}(?:confirmad[oa]|anunciad[oa])"),
 ]
+EVENTOS_DE_VIDEO = [
+    ("Bastidores", r"(?:video|teaser|trailer|previa|making.of)\b.{0,36}\bbastidores\b|\bbastidores\b.{0,32}\b(?:video|teaser|trailer|previa)\b|behind.the.scenes (?:video|featurette)|\bfeaturette\b"),
+    ("Trailer", r"\btrailer\b|\bteaser\b"),
+    ("Primeiras cenas", r"primeiras? cenas?|first footage|cenas? ineditas?|trecho inedito|(?:ganha|revela|recebe|divulga|confira|veja) (?:uma? |a )?(?:nova )?previa"),
+]
+CATEGORIAS_DE_VIDEO = {categoria for categoria, _ in EVENTOS_DE_VIDEO}
 PREMIOS = [
     ("The Game Awards", r"the game awards|\btga\s*20\d{2}\b"),
     ("Globo de Ouro", r"golden globes?|globo de ouro"),
@@ -109,11 +107,11 @@ PREMIOS = [
     ("Emmy", r"\bemmys?\b"),
     ("Critics Choice Awards", r"critics.choice awards"),
 ]
-RESULTADOS = re.compile(r"shortlist|indicad[oa]s|indicacoes|nominees?|nominations? revealed|winners?|vencedores|venceu|vence .*premio|\bganhou\b|\bganham\b")
+RESULTADOS = re.compile(r"shortlist|indicad[oa]s|indicacoes|nominees?|nominations? revealed|winners?|vencedores|venceu|\bvence\b|\bleva (?:o|a) (?:premio|trofeu)\b|\bganhou\b|\bganham\b")
 TRAILER_FUTURO = re.compile(
     r"data (?:para|d[oae]) .*trailer|trailer (?:chega|sai) (?:em|na|no|dia|hoje|amanha)|deve ganhar trailer|"
     r"trailer (?:amanha|segunda|coming|date|tomorrow)|"
-    r"trailer (?:sera|vai ser) (?:divulgado|lancado|exibido)|expects? .*trailer"
+    r"trailer (?:sera|vai ser) (?:divulgado|lancado|exibido)|expects? .*trailer|amanha (?:sai|chega) (?:o |um )?(?:trailer|teaser)"
 )
 
 
@@ -133,9 +131,10 @@ def classificar(titulo, resumo=""):
     if COMERCIO_E_AGENDA.search(titulo):
         return None
     tema = tema_da_materia(titulo)
+    categorias = EVENTOS_PARA_CARD + EVENTOS_DE_VIDEO
     if not tema:
         # Manchetes referem-se às vezes ao elenco ou à temporada sem repetir o nome da obra.
-        if any(re.search(padrao, titulo) for _, padrao in EVENTOS):
+        if any(re.search(padrao, titulo) for _, padrao in categorias):
             tema = tema_da_materia(resumo)
     if not tema:
         return None
@@ -143,10 +142,13 @@ def classificar(titulo, resumo=""):
         return (tema, "Premiação") if RESULTADOS.search(titulo) else None
     if BILHETERIA.search(titulo):
         return (tema, "Bilheteria") if EXCEPCIONAL.search(titulo) else None
-    if TRAILER_FUTURO.search(titulo):
-        return None
-    for parte in (titulo, resumo):
-        for categoria, padrao in EVENTOS:
-            if re.search(padrao, parte):
-                return tema, categoria
+    for categoria, padrao in EVENTOS_PARA_CARD:
+        if re.search(padrao, titulo):
+            return tema, categoria
+    for categoria, padrao in EVENTOS_DE_VIDEO:
+        if re.search(padrao, titulo):
+            return None if TRAILER_FUTURO.search(titulo) else (tema, categoria)
+    for categoria, padrao in EVENTOS_PARA_CARD:
+        if re.search(padrao, resumo):
+            return tema, categoria
     return None
