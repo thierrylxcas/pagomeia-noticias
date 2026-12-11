@@ -20,7 +20,11 @@ from traducao import Tradutor
 FONTES = [
     ("Omelete", "omelete.com.br", "https://www.omelete.com.br/sitemap-news.xml", "sitemap"),
     ("CinePOP", "cinepop.com.br", "https://cinepop.com.br/feed/", "rss"),
-    ("O Vício", "ovicio.com.br", "https://www.ovicio.com.br/feed/", "rss"),
+    ("O Vício", "ovicio.com.br", "https://ovicio.com.br/feed/", "rss"),
+    ("Cinema com Rapadura", "cinemacomrapadura.com.br", "https://cinemacomrapadura.com.br/feed/", "rss"),
+    ("Legião dos Heróis", "legiaodosherois.com.br", "https://www.legiaodosherois.com.br/feed", "rss"),
+    ("Café com Nerd", "cafecomnerd.com.br", "https://cafecomnerd.com.br/feed/", "rss"),
+    ("GameVicio", "gamevicio.com", "https://www.gamevicio.com/feed/", "rss"),
     ("Deadline", "deadline.com", "https://deadline.com/v/film/feed/", "rss"),
     ("Deadline", "deadline.com", "https://deadline.com/v/tv/feed/", "rss"),
     ("Variety", "variety.com", "https://variety.com/v/film/feed/", "rss"),
@@ -28,7 +32,7 @@ FONTES = [
 ]
 FONTES_EM_INGLES = {"Deadline", "Variety"}
 DIAS_ANTERIORES = 4
-LIMITE_DA_FILA = 40
+LIMITE_DA_FILA = 64
 AGENTE = "PagoMeiaEditorial/1.0"
 
 
@@ -174,7 +178,8 @@ def coletar_fonte(fonte, agora):
         publicada = data(item["publishedAt"])
         if publicada and desde <= publicada <= agora + timedelta(minutes=30):
             recentes.append({**item, "source": nome, "publishedAt": publicada.isoformat()})
-    candidatos = [item for item in recentes if tema_da_materia(item["title"])]
+    candidatos = [item for item in recentes if tema_da_materia(item["title"])
+                  or tema_da_materia(item["summary"][:450])]
     if tipo == "sitemap":
         with ThreadPoolExecutor(max_workers=6) as pool:
             candidatos = list(pool.map(enriquecer, candidatos[:24]))
@@ -247,42 +252,51 @@ def localizar(itens, anteriores):
         yield {**noticia, **campos_traducao, "title": titulo.upper(), "summary": resumo, "language": "pt-BR"}
 
 
+def grupo_da_materia(item):
+    categoria = "Trailer" if item["category"] == "Primeiras cenas" else item["category"]
+    return item["topic"], categoria
+
+
+def mesma_cobertura(primeira, segunda):
+    if abs(data(primeira["publishedAt"]) - data(segunda["publishedAt"])) >= timedelta(hours=24):
+        return False
+    palavras = [set(re.findall(r"[a-z0-9]{3,}", normalizar(item["title"])))
+                for item in (primeira, segunda)]
+    comuns = len(palavras[0] & palavras[1])
+    return palavras[0] == palavras[1] or (comuns >= 4 and comuns / len(palavras[0] | palavras[1]) >= .6)
+
+
+def sem_repeticoes(itens):
+    urls, grupos = set(), {}
+    for item in itens:
+        grupo = grupo_da_materia(item)
+        cobertura = grupos.setdefault(grupo, [])
+        if item["url"] in urls or any(mesma_cobertura(item, outra) for outra in cobertura):
+            continue
+        urls.add(item["url"])
+        cobertura.append(item)
+        yield item
+
+
 def montar_fila(resultados, agora, anteriores=()):
     prioridade = {nome: indice for indice, nome in enumerate(dict.fromkeys(fonte[0] for fonte in FONTES))}
     selecionadas = sorted((item for _, itens in resultados for item in itens),
                           key=lambda item: (prioridade[item["source"]], -data(item["publishedAt"]).timestamp()))
-    fila = []
-    for item in selecionadas:
-        grupo = "Trailer" if item["category"] == "Primeiras cenas" else item["category"]
-        chave = (item["topic"], grupo)
-        publicada = data(item["publishedAt"])
-        if any(chave == anterior and abs(publicada - data(materia["publishedAt"])) < timedelta(hours=24)
-               for anterior, materia in fila):
-            continue
-        dia_br = (publicada - timedelta(hours=3)).date()
-        fila.append((chave, {**item, "key": f"{normalizar(chave[0])}:{chave[1]}:{dia_br}"}))
-    itens = sorted((item for _, item in fila), key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    itens = sorted(sem_repeticoes(selecionadas), key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
+    with ThreadPoolExecutor(max_workers=8) as pool:
         itens = list(pool.map(lambda item: item if item.get("articleChecked") else enriquecer(item), itens))
     itens = list(localizar(itens, anteriores))
-    urls_atuais = {item["url"] for item in itens}
-    eventos_atuais = {
-        (item["topic"], "Trailer" if item["category"] == "Primeiras cenas" else item["category"],
-         (data(item["publishedAt"]) - timedelta(hours=3)).date())
-        for item in itens
-    }
     desde = inicio_da_janela(agora)
-    for item in anteriores:
-        publicada = data(item["publishedAt"])
-        if item.get("language") != "pt-BR" or item["url"] in urls_atuais or not publicada or publicada < desde:
-            continue
-        grupo = "Trailer" if item["category"] == "Primeiras cenas" else item["category"]
-        evento = (item["topic"], grupo, (publicada - timedelta(hours=3)).date())
-        if evento not in eventos_atuais:
-            itens.append(item)
-            eventos_atuais.add(evento)
-    itens.sort(key=lambda item: item["publishedAt"], reverse=True)
-    itens = itens[:LIMITE_DA_FILA]
+    anteriores_validas = [item for item in anteriores if item.get("language") == "pt-BR"
+                         and desde <= (data(item["publishedAt"]) or datetime.min.replace(tzinfo=timezone.utc))]
+    itens = sorted(sem_repeticoes([*itens, *anteriores_validas]),
+                   key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
+    chaves = set()
+    for item in itens:
+        dia_br = (data(item["publishedAt"]) - timedelta(hours=3)).date()
+        chave = f'{normalizar(item["topic"])}:{item["category"]}:{dia_br}'
+        item["key"] = chave if chave not in chaves else f'{chave}|{item["url"]}'
+        chaves.add(chave)
     fontes = [status for status, _ in resultados]
     return {"updatedAt": agora.isoformat(), "availableSources": len({s["source"] for s in fontes if s["ok"]}),
             "sources": fontes, "items": itens}
@@ -293,7 +307,7 @@ def main():
     parser.add_argument("--saida", type=Path, default=Path("dados/noticias.json"))
     args = parser.parse_args()
     agora = datetime.now(timezone.utc)
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=8) as pool:
         resultados = list(pool.map(lambda fonte: coletar_fonte(fonte, agora), FONTES))
     anteriores = json.loads(args.saida.read_text(encoding="utf-8")).get("items", []) if args.saida.exists() else []
     fila = montar_fila(resultados, agora, anteriores)

@@ -39,6 +39,32 @@ TEMAS = [
     ("Fallout", r"\bfallout\b"),
     ("Ruptura", r"\bruptura\b|\bseverance\b"),
     ("A Casa do Dragão", r"a casa do dragao|house of the dragon"),
+    ("Um Cavaleiro dos Sete Reinos", r"(?:um |o )?cavaleiro dos sete reinos|knight of the seven kingdoms|dunk (?:e|and|&) egg"),
+    ("Nárnia", r"\bnarnia\b|sobrinho do mago|magician.s nephew"),
+    ("Neuromancer", r"\bneuromancer\b"),
+    ("Game of Thrones", r"game of thrones"),
+    ("The Last of Us", r"the last of us"),
+    ("Wandinha", r"\bwandinha\b|\bwednesday\b.*(?:netflix|addams|jenna ortega)"),
+    ("John Wick", r"john wick"),
+    ("Invencível", r"\binvencivel\b|\binvincible\b"),
+    ("Quarteto Fantástico", r"quarteto fantastico|fantastic four"),
+    ("X-Men", r"\bx.men\b|wolverine"),
+    ("Sonic", r"\bsonic\b"),
+    ("Super Mario", r"super mario|mario galaxy"),
+    ("Zelda", r"\bzelda\b|ocarina of time"),
+    ("Pokémon", r"\bpokemon\b"),
+    ("GTA", r"\bgta\s*(?:vi|6)\b|grand theft auto"),
+    ("BioShock", r"\bbioshock\b"),
+    ("God of War", r"god of war"),
+    ("Final Fantasy", r"final fantasy"),
+    ("Silent Hill", r"silent hill"),
+    ("Half-Life", r"half.life"),
+    ("Elden Ring", r"elden ring"),
+    ("Tomb Raider", r"tomb raider"),
+    ("Cyberpunk", r"\bcyberpunk\b"),
+    ("Baldur’s Gate", r"baldur.s gate"),
+    ("Assassin’s Creed", r"assassin.s creed"),
+    ("Mortal Kombat", r"mortal kombat"),
     ("Oscar", r"\boscars?\b|academy awards"),
     ("Emmy", r"\bemmys?\b"),
 ]
@@ -48,7 +74,8 @@ COMERCIO_E_AGENDA = re.compile(
     r"how to watch|where to watch|lancamentos da semana|pre.order|steelbook|"
     r"programacao|horarios?|agenda|comprar|abre vendas?|explicad[oa]|"
     r"marca (?:painel|presenca)|confirma (?:painel|presenca)|vai (?:ao|a) (?:painel|ccxp)|"
-    r"revela o que .*assistir|aproveitam sao paulo|se declara ao brasil"
+    r"revela o que .*assistir|aproveitam sao paulo|se declara ao brasil|"
+    r"^critica\b|^review\b|\bteorias?\b|\bquem e\b|\bo que sabemos\b|\bguia\b|\bprevisoes\b|\bpalpites\b"
 )
 BILHETERIA = re.compile(r"bilheteria|box office")
 EXCEPCIONAL = re.compile(
@@ -59,27 +86,32 @@ EXCEPCIONAL = re.compile(
 EVENTOS = [
     ("Renovação", r"renovad[oa]s?|renovou|renewed|volta(?:ra)? para (?:a|uma) .*temporada"),
     ("Cancelamento", r"cancelad[oa]s?|cancelou|cancelled|canceled"),
-    ("Primeiras cenas", r"primeiras? cenas?|first (?:look|footage)|trecho inedito|(?:nova|veja|confira) (?:a )?previa"),
-    ("Trailer", r"trailer|\bteaser\b"),
+    ("Primeiras cenas", r"primeiras? cenas?|first (?:look|footage)|cenas? ineditas?|trecho inedito|ganha (?:uma )?(?:nova )?previa|(?:nova|veja|confira) (?:a )?previa"),
+    ("Trailer", r"\btrailer\b|\bteaser\b"),
     ("Primeiras imagens", r"primeiras? (?:imagem|imagens|fotos?)|poster (?:oficial|revelado)|first (?:images|photos)"),
     ("Primeiras reações", r"primeiras? reacoes|novas reacoes .*criticos|first reactions"),
     ("Estreia", r"data de estreia|data de lancamento|sets .*release date|"
-                r"sets .*premiere|estreia em .*\d|release date announced"),
+                r"sets .*premiere|estreia em .*\d|release date announced|adiad[oa]s?|\bdelayed\b"),
     ("Elenco", r"confirmad[oa] no elenco|entra para o elenco|reforca o elenco|"
                r"confirma participacao no filme|confirmad[oa] como (?:vilao|vil[aã])|"
                r"\bjoins\b.*\bcast\b|\bcasts\b|\bcast as\b"),
     ("Filmagens", r"inicia filmagens|comecam as filmagens|encerra filmagens|gravacoes .*finalizadas|starts filming|begins filming"),
     ("Anúncio", r"sequencia confirmada|novo filme confirmado|ganha (?:um )?novo filme|"
-                r"ganha (?:uma )?sequencia|greenlit|gets a sequel|producao confirmada"),
+                r"ganha (?:uma )?sequencia|greenlit|gets a sequel|producao confirmada|"
+                r"(?:anuncia|confirma) .{0,45}(?:remake|remaster|spin.off|novo filme|nova serie|nova temporada)|"
+                r"(?:remake|remaster|spin.off|nova temporada) .{0,25}(?:confirmad[oa]|anunciad[oa])"),
 ]
 PREMIOS = [
+    ("The Game Awards", r"the game awards|\btga\s*20\d{2}\b"),
+    ("Globo de Ouro", r"golden globes?|globo de ouro"),
+    ("BAFTA", r"\bbaftas?\b"),
     ("Oscar", r"\boscars?\b|academy awards"),
     ("Emmy", r"\bemmys?\b"),
     ("Critics Choice Awards", r"critics.choice awards"),
 ]
-RESULTADOS = re.compile(r"shortlist|indicad[oa]s|indicacoes|nominees?|nominations? revealed|winners?|vencedores|venceu")
+RESULTADOS = re.compile(r"shortlist|indicad[oa]s|indicacoes|nominees?|nominations? revealed|winners?|vencedores|venceu|vence .*premio|\bganhou\b|\bganham\b")
 TRAILER_FUTURO = re.compile(
-    r"data (?:para|d[oae]) .*trailer|trailer chega|trailer sai|deve ganhar trailer|"
+    r"data (?:para|d[oae]) .*trailer|trailer (?:chega|sai) (?:em|na|no|dia|hoje|amanha)|deve ganhar trailer|"
     r"trailer (?:amanha|segunda|coming|date|tomorrow)|"
     r"trailer (?:sera|vai ser) (?:divulgado|lancado|exibido)|expects? .*trailer"
 )
@@ -100,6 +132,10 @@ def classificar(titulo, resumo=""):
     if COMERCIO_E_AGENDA.search(titulo):
         return None
     tema = tema_da_materia(titulo)
+    if not tema:
+        # Manchetes referem-se às vezes ao elenco ou à temporada sem repetir o nome da obra.
+        if any(re.search(padrao, titulo) for _, padrao in EVENTOS):
+            tema = tema_da_materia(resumo)
     if not tema:
         return None
     if tema in {nome for nome, _ in PREMIOS}:
