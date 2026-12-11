@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:43:39.907866+00:00",
+  "updatedAt": "2026-12-11T21:45:06.609781+00:00",
   "availableSources": 8,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "ok": true,
       "read": 1000,
       "recent": 308,
-      "selected": 6
+      "selected": 5
     },
     {
       "source": "CinePOP",
@@ -54,7 +54,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -91,30 +91,6 @@
   ],
   "items": [
     {
-      "url": "https://www.gamevicio.com/noticias/2026/12/the-witcher-4-salto-tecnologico-comparavel-gta-6/",
-      "title": "THE WITCHER 4, “SALTO DE ESCALA E QUALIDADE VISUAL SERÁ COMPARÁVEL AO DE GTA 5 PARA GTA 6” DIZ DIRETOR",
-      "summary": "Diretor de The Witcher 4 compara a evolução do RPG em relação ao antecessor ao salto tecnológico entre GTA 5 e GTA 6.",
-      "publishedAt": "2026-12-11T19:12:43+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/the-witcher-4-salto-escala-fidelidade-gta.jpg",
-      "source": "GameVicio",
-      "topic": "The Witcher",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "the witcher:Elenco:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/harry-potter-jk-rowling-nao-vai-participar-do-lancamento-da-serie-em-londres",
-      "title": "HARRY POTTER | J.K. ROWLING NÃO VAI PARTICIPAR DO LANÇAMENTO DA SÉRIE EM LONDRES",
-      "summary": "Produção estreia em 25 de dezembro na HBO Max",
-      "publishedAt": "2026-12-11T17:58:36+00:00",
-      "imageUrl": "https://cdn.ome.lt/CcWpmg8_FdxY3q5HJiFAlXOqAsA=/1200x630/smart/filters:format(webp)/extras/conteudos/harry-potter-hbo-2.webp",
-      "source": "Omelete",
-      "topic": "Harry Potter",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "harry potter:Estreia:2026-12-11"
-    },
-    {
       "url": "https://www.omelete.com.br/filmes/batman-parte-2-sebastian-stan-filme-esta-sendo-rodado-ordem-cronologica",
       "title": "BATMAN: PARTE 2 | SEBASTIAN STAN REVELA QUE FILME ESTÁ SENDO RODADO EM ORDEM CRONOLÓGICA",
       "summary": "Filme estreia em 2028 nos cinemas",
@@ -136,7 +112,7 @@
       "topic": "The Witcher",
       "category": "Elenco",
       "language": "pt-BR",
-      "key": "the witcher:Elenco:2026-12-11|https://cinepop.com.br/e-ela-lady-gaga-sera-a-sanguinaria-aurelia-em-the-witcher-4-novo-capitulo-da-aclamada-franquia-de-games-779156/"
+      "key": "the witcher:Elenco:2026-12-11"
     },
     {
       "url": "https://www.legiaodosherois.com.br/2026/gta-6-vence-jogo-do-ano-no-the-game-awards-2026.html",
