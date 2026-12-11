@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T14:32:01.008355+00:00",
-  "availableSources": 8,
+  "updatedAt": "2026-12-11T14:34:30.884104+00:00",
+  "availableSources": 9,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 276,
+      "recent": 277,
       "selected": 4
     },
     {
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 5
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -78,7 +80,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -103,6 +105,18 @@
       "key": "narnia:Trailer:2026-12-11"
     },
     {
+      "url": "https://ovicio.com.br/narnia-o-sobrinho-do-mago-ganha-trailer-de-bastidores-com-cenas-ineditas-assista/",
+      "title": "NÁRNIA: O SOBRINHO DO MAGO GANHA TRAILER DE BASTIDORES COM CENAS INÉDITAS; ASSISTA",
+      "summary": "Com participação da diretora Greta Gerwig e cenas inéditas, Nárnia: O Sobrinho do Mago ganha novo trailer de bastidores",
+      "publishedAt": "2026-12-11T14:21:18+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261211-trailer-de-narnia-o-sobrinho-do-mago.jpg",
+      "source": "O Vício",
+      "topic": "Nárnia",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "narnia:Primeiras cenas:2026-12-11"
+    },
+    {
       "url": "https://cafecomnerd.com.br/fallout-terceira-temporada-teaser-liberty-prime/",
       "title": "FALLOUT: TERCEIRA TEMPORADA GANHA TEASER COM LIBERTY PRIME",
       "summary": "Fallout ganha teaser da terceira temporada com Liberty Prime.",
@@ -125,18 +139,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "the witcher:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://cinepop.com.br/uma-nova-competicao-comeca-no-trailer-da-19a-temporada-de-rupauls-drag-race-confira-779142/",
-      "title": "UMA NOVA COMPETIÇÃO COMEÇA NO TRAILER DA 19ª TEMPORADA DE ‘RUPAUL’S DRAG RACE’; CONFIRA!",
-      "summary": "A MTV e a Paramount+ divulgaram o trailer oficial da 19ª temporada do premiado reality de competição 'RuPaul's Drag Race'.",
-      "publishedAt": "2026-12-11T13:16:26+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/rpdr-19.jpg",
-      "source": "CinePOP",
-      "topic": "Duna",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "duna:Trailer:2026-12-11"
     },
     {
       "url": "https://cinepop.com.br/fallout-3a-temporada-da-aclamada-serie-do-prime-video-ganha-teaser-e-previsao-de-estreia-779140/",
