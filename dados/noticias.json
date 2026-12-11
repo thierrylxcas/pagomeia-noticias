@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:07:05.358956+00:00",
+  "updatedAt": "2026-12-11T04:20:39.742941+00:00",
   "availableSources": 4,
   "sources": [
     {
@@ -7,15 +7,15 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 193,
+      "recent": 261,
       "selected": 6
     },
     {
       "source": "CinePOP",
       "url": "https://cinepop.com.br/feed/",
       "ok": true,
-      "read": 20,
-      "recent": 20,
+      "read": 30,
+      "recent": 30,
       "selected": 0
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -38,7 +38,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -46,7 +46,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Variety",
@@ -54,10 +54,98 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/games/remake-de-star-wars-knights-of-the-old-republic-the-game-awards",
+      "title": "REMAKE DE STAR WARS: KNIGHTS OF THE OLD REPUBLIC REVELA NOVIDADES NO THE GAME AWARDS; VEJA",
+      "summary": "Trailer já havia vazado anteriormente",
+      "publishedAt": "2026-12-11T04:04:04+00:00",
+      "imageUrl": "https://cdn.ome.lt/csZaMEeObuQuxplHIp7giZPuaCk=/1200x630/smart/filters:format(webp)/extras/conteudos/Star_Wars_Knights_of_the_Old_Republic_Remake_Reveal_Trailer_-_0-1-53.png",
+      "source": "Omelete",
+      "topic": "Star Wars",
+      "category": "Trailer",
+      "key": "star wars:Trailer:2026-12-11",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/crossfire-novo-jogo-atriz-the-boys-trailer-the-game-awards",
+      "title": "CROSSFIRE | NOVO JOGO COM ATRIZ DE THE BOYS GANHA TRAILER NO THE GAME AWARDS; VEJA",
+      "summary": "Jogo recebeu um novo trailer de história",
+      "publishedAt": "2026-12-11T03:45:06+00:00",
+      "imageUrl": "https://cdn.ome.lt/PPVmzDNo7wbMOhpYw4uGO0NU4H4=/1200x630/smart/filters:format(webp)/extras/conteudos/CROSSFIRE_Trailer_Tha_Game_Awards_2026_-TGA_2026_-_0-1-02.png",
+      "source": "Omelete",
+      "topic": "The Boys",
+      "category": "Trailer",
+      "key": "the boys:Trailer:2026-12-11",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/",
+      "title": "‘O SENHOR DOS ANÉIS: LEGOLAS’ JOGO DE VÍDEO NAS OBRAS DA CRYSTAL DYNAMICS",
+      "summary": "Um novo \"O Senhor dos Anéis\" jogos de vídeo está chegando e este estrela o arqueiro favorito de todos.",
+      "publishedAt": "2026-12-11T02:16:21+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2016/12/orlando-bloom.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "key": "o senhor dos aneis:Trailer:2026-12-10",
+      "originalTitle": "‘The Lord of the Rings: Legolas’ Video Game in the Works From Crystal Dynamics",
+      "translationKey": "3f90c79d2e6a9a888d6fdd2da6ec2a60c8f6e46b2c267a2279872257689a0aa3",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/fallout-terceira-temporada-ganha-trailer-com-liberty-prime-no-the-game-awards-assista",
+      "title": "FALLOUT | TERCEIRA TEMPORADA GANHA TRAILER COM LIBERTY PRIME NO THE GAME AWARDS, ASSISTA",
+      "summary": "Produção retorna ao Prime Video em 2027",
+      "publishedAt": "2026-12-11T01:56:43+00:00",
+      "imageUrl": "https://cdn.ome.lt/OK1nlXhGZwGVD3UQszF9wsn8AKs=/1200x630/smart/filters:format(webp)/extras/conteudos/liberty-prime-fallout.png",
+      "source": "Omelete",
+      "topic": "Fallout",
+      "category": "Trailer",
+      "key": "fallout:Trailer:2026-12-10",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/the-witcher-4-ganha-novo-trailer-durante-o-the-game-awards",
+      "title": "THE WITCHER 4 GANHA NOVO TRAILER DURANTE O THE GAME AWARDS COM LADY GAGA COMO VILÃ; VEJA",
+      "summary": "Jogo segue prometido para 2028",
+      "publishedAt": "2026-12-11T01:26:27+00:00",
+      "imageUrl": "https://cdn.ome.lt/y-v2I-yXJvVpkDYo5lYceSPP0Kk=/1200x630/smart/filters:format(webp)/extras/conteudos/the_witcher_4_izL6N5m.png",
+      "source": "Omelete",
+      "topic": "The Witcher",
+      "category": "Trailer",
+      "key": "the witcher:Trailer:2026-12-10",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://deadline.com/2026/12/danish-short-family-woman-optioned-limited-series-1237246711/",
+      "title": "DINAMARQUÊS SHORT ‘A FAMILY WOMAN’, DO VENCEDOR DO OSCAR KIM MAGNUSSON, OPÇÃO PARA ADAPTAÇÃO DE SÉRIES LIMITADAS",
+      "summary": "EXCLUSIVE: Curta-metragem de ação ao vivo qualificadora de Oscar A Family Woman, da irmã-duo Anna & Linnea Arden, foi optada pelo desenvolvimento como uma série limitada por...",
+      "publishedAt": "2026-12-10T21:41:36+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/A-Family-Woman.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "key": "oscar:Premiação:2026-12-10",
+      "originalTitle": "Danish Short ‘A Family Woman’, From Oscar Winner Kim Magnusson, Optioned For Limited Series Adaptation",
+      "translationKey": "d0bcd5a93bda94549d94016c833e4ec4f6acf08ce1e83ef3b0dfbc6e4ab4de2f",
+      "language": "pt-BR"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/resident-evil-requiem-dlc-trailer-e-data-de-lancamento",
+      "title": "RESIDENT EVIL REQUIEM | DLC GANHA TRAILER E DATA DE LANÇAMENTO",
+      "summary": "Conteúdo extra finalmente foi detalhado durante The Game Awards 2026",
+      "publishedAt": "2026-12-10T02:29:34+00:00",
+      "imageUrl": "https://cdn.ome.lt/1V0Fab2U4rv-4RhD3ZFZ6NnU9SQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-09_162623334.png",
+      "source": "Omelete",
+      "topic": "Resident Evil",
+      "category": "Trailer",
+      "key": "resident evil:Trailer:2026-12-09",
+      "language": "pt-BR"
+    },
     {
       "url": "https://variety.com/feature/2027-oscars-best-sound-predictions-1236878519/",
       "title": "PREDIÇÕES OSCAR: MELHOR SOM — MÚSICA, GUERRA E ESPETÁCULOS DE BIG-SCREEN VIE FOR SHORTLIST SPOTS",
@@ -290,54 +378,6 @@
       "topic": "Aranhaverso 3",
       "category": "Trailer",
       "key": "aranhaverso 3:Trailer:2026-12-07",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-novela-trailer-teaser-carminha-nina",
-      "title": "NOVO TEASER DE AVENIDA BRASIL 2 FOCA EM CONFLITO ENTRE CARMINHA E NINA; ASSISTA",
-      "summary": "A continuação da novela de João Emanuel Carneiro estreia em 25 de janeiro",
-      "publishedAt": "2026-12-06T19:02:34+00:00",
-      "imageUrl": "https://cdn.ome.lt/6uxrE6gTEArqbGvAh2q74sHXYd0=/1200x630/smart/filters:format(webp)/extras/conteudos/carminh.webp",
-      "source": "Omelete",
-      "topic": "Avenida Brasil",
-      "category": "Trailer",
-      "key": "avenida brasil:Trailer:2026-12-06",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://cinepop.com.br/primeira-mao-assistimos-aos-oito-primeiros-minutos-de-matador-de-aluguel-2-sequencia-com-jake-gyllenhaal-778628/",
-      "title": "PRIMEIRA MÃO: ASSISTIMOS AOS OITO PRIMEIROS MINUTOS DE ‘MATADOR DE ALUGUEL 2’, SEQUÊNCIA COM JAKE GYLLENHAAL",
-      "summary": "A aguardada sequência de 'Matador de Aluguel' (Road House), estrelada por Jake Gyllenhaal, recebeu novidades animadoras durante a noite de ontem (5) na CCXP 2026.",
-      "publishedAt": "2026-12-06T17:01:15+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2024/03/matador-de-aluguel-2.jpg",
-      "source": "CinePOP",
-      "topic": "Matador de Aluguel",
-      "category": "Estreia",
-      "key": "matador de aluguel:Estreia:2026-12-06",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/heated-rivalry-rivalidade-ardente-gravacoes-2-3-temporadas-finalizadas-rachel-reid",
-      "title": "HEATED RIVALRY | GRAVAÇÕES DE 2ª E 3ª TEMPORADAS DE RIVALIDADE ARDENTE JÁ FORAM FINALIZADAS, DIZ RACHEL REID",
-      "summary": "Os novos episódios da série estreiam na primavera norte-americana",
-      "publishedAt": "2026-12-06T13:23:46+00:00",
-      "imageUrl": "https://cdn.ome.lt/VmtT2qmYy9-rkRlCN4gleuiXxjg=/1200x630/smart/filters:format(webp)/extras/conteudos/heatedrivalry_0l2wOX8.webp",
-      "source": "Omelete",
-      "topic": "Heated Rivalry",
-      "category": "Filmagens",
-      "key": "heated rivalry:Filmagens:2026-12-06",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://cinepop.com.br/da-magia-a-seducao-2-sequencia-com-sandra-bullock-e-nicole-kidman-ganha-data-de-estreia-no-streaming-778613/",
-      "title": "‘DA MAGIA À SEDUÇÃO 2’: SEQUÊNCIA COM SANDRA BULLOCK E NICOLE KIDMAN GANHA DATA DE ESTREIA NO STREAMING!",
-      "summary": "A sequência 'Da Magia à Sedução: Feitiço de Amor' teve uma exibição relativamente passageira nos cinemas - e, agora, o longa está prestes a chegar…",
-      "publishedAt": "2026-12-06T10:46:05+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/09/da-magia-a-seducao-2.jpg",
-      "source": "CinePOP",
-      "topic": "Da Magia à Sedução",
-      "category": "Estreia",
-      "key": "da magia a seducao:Estreia:2026-12-06",
       "language": "pt-BR"
     }
   ]
