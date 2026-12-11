@@ -128,7 +128,8 @@ def tema_da_materia(titulo):
 
 def classificar(titulo, resumo=""):
     titulo = normalizar(titulo)
-    resumo = normalizar(resumo[:450])
+    primeira_frase = re.split(r"(?<=[.!?])\s", resumo[:450], maxsplit=1)[0]
+    resumo = normalizar(primeira_frase)
     if COMERCIO_E_AGENDA.search(titulo):
         return None
     tema = tema_da_materia(titulo)

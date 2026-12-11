@@ -288,7 +288,8 @@ def montar_fila(resultados, agora, anteriores=()):
     itens = list(localizar(itens, anteriores))
     desde = inicio_da_janela(agora)
     anteriores_validas = [item for item in anteriores if item.get("language") == "pt-BR"
-                         and desde <= (data(item["publishedAt"]) or datetime.min.replace(tzinfo=timezone.utc))]
+                         and desde <= (data(item["publishedAt"]) or datetime.min.replace(tzinfo=timezone.utc))
+                         and tema_da_materia(item.get("originalTitle") or item["title"] + " " + item.get("summary", ""))]
     itens = sorted(sem_repeticoes([*itens, *anteriores_validas]),
                    key=lambda item: item["publishedAt"], reverse=True)[:LIMITE_DA_FILA]
     chaves = set()
