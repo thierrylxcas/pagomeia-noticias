@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T04:20:39.742941+00:00",
-  "availableSources": 4,
+  "updatedAt": "2026-12-11T14:32:01.008355+00:00",
+  "availableSources": 8,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 261,
-      "selected": 6
+      "recent": 276,
+      "selected": 4
     },
     {
       "source": "CinePOP",
@@ -16,13 +16,45 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 0
+      "selected": 5
     },
     {
       "source": "O Vício",
-      "url": "https://www.ovicio.com.br/feed/",
+      "url": "https://ovicio.com.br/feed/",
       "ok": false,
       "error": "HTTP Error 520: <none>"
+    },
+    {
+      "source": "Cinema com Rapadura",
+      "url": "https://cinemacomrapadura.com.br/feed/",
+      "ok": true,
+      "read": 41,
+      "recent": 5,
+      "selected": 4
+    },
+    {
+      "source": "Legião dos Heróis",
+      "url": "https://www.legiaodosherois.com.br/feed",
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 3
+    },
+    {
+      "source": "Café com Nerd",
+      "url": "https://cafecomnerd.com.br/feed/",
+      "ok": true,
+      "read": 50,
+      "recent": 9,
+      "selected": 2
+    },
+    {
+      "source": "GameVicio",
+      "url": "https://www.gamevicio.com/feed/",
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -38,7 +70,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -46,7 +78,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -54,10 +86,94 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/narnia-filme-trailer-bastidores-greta-gerwig-apresentacao",
+      "title": "NÁRNIA | FILME DA NETFLIX GANHA TRAILER DE BASTIDORES COM GRETA GERWIG",
+      "summary": "“Sou a maior fã dessa história que você pode imaginar e me preparei para esse filme a vida toda”, afirma a diretora em vídeo sobre…",
+      "publishedAt": "2026-12-11T14:22:09+00:00",
+      "imageUrl": "https://cdn.ome.lt/3cQXKYRFFJ_ibggzsltEolxwYgU=/1200x630/smart/filters:format(webp)/extras/conteudos/AAAAQZuwOFci0imfPXuB5ndlzfT1-Hyv0kTcqiBfEhfgxlZgpZvb5MxY8IbR5GDk6CrxpYQiPIJmafaMU9K_HTwFN7RhpLRh77BKO9aKOgyztayEEZmgFAH9UoJbZ5vyXTBv77ezFS1AzEwk_f4tzzALyLA6.webp",
+      "source": "Omelete",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cafecomnerd.com.br/fallout-terceira-temporada-teaser-liberty-prime/",
+      "title": "FALLOUT: TERCEIRA TEMPORADA GANHA TEASER COM LIBERTY PRIME",
+      "summary": "Fallout ganha teaser da terceira temporada com Liberty Prime.",
+      "publishedAt": "2026-12-11T14:09:08+00:00",
+      "imageUrl": "https://cafecomnerd.com.br/wp-content/uploads/2026/12/Fallout-terceira-temporada-ganha-com-Liberty_Prime.jfif_.webp",
+      "source": "Café com Nerd",
+      "topic": "Fallout",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "fallout:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cinepop.com.br/e-ela-lady-gaga-sera-a-sanguinaria-aurelia-em-the-witcher-4-novo-capitulo-da-aclamada-franquia-de-games-779156/",
+      "title": "É ELA! LADY GAGA SERÁ A SANGUINÁRIA AURELIA EM ‘THE WITCHER 4’, NOVO CAPÍTULO DA ACLAMADA FRANQUIA DE GAMES",
+      "summary": "Lady Gaga foi escalada para o elenco de voz e a captura de movimentos em 'The Witcher 4', o aguardado videogame da CD Projekt Red.",
+      "publishedAt": "2026-12-11T14:00:22+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-witcher.jpg",
+      "source": "CinePOP",
+      "topic": "The Witcher",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the witcher:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cinepop.com.br/uma-nova-competicao-comeca-no-trailer-da-19a-temporada-de-rupauls-drag-race-confira-779142/",
+      "title": "UMA NOVA COMPETIÇÃO COMEÇA NO TRAILER DA 19ª TEMPORADA DE ‘RUPAUL’S DRAG RACE’; CONFIRA!",
+      "summary": "A MTV e a Paramount+ divulgaram o trailer oficial da 19ª temporada do premiado reality de competição 'RuPaul's Drag Race'.",
+      "publishedAt": "2026-12-11T13:16:26+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/rpdr-19.jpg",
+      "source": "CinePOP",
+      "topic": "Duna",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "duna:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cinepop.com.br/fallout-3a-temporada-da-aclamada-serie-do-prime-video-ganha-teaser-e-previsao-de-estreia-779140/",
+      "title": "‘FALLOUT’: 3ª TEMPORADA DA ACLAMADA SÉRIE DO PRIME VIDEO GANHA TEASER E PREVISÃO DE ESTREIA!",
+      "summary": "O Prime Video divulgou o primeiro teaser trailer oficial da 3ª temporada de 'Fallout', aclamada série pós-apocalíptica baseada na franquia de games de mesmo nome.",
+      "publishedAt": "2026-12-11T13:15:10+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/12/fallout-1.jpg",
+      "source": "CinePOP",
+      "topic": "Fallout",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "fallout:Trailer:2026-12-11|https://cinepop.com.br/fallout-3a-temporada-da-aclamada-serie-do-prime-video-ganha-teaser-e-previsao-de-estreia-779140/"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-trailer-internacional-assistir",
+      "title": "VINGADORES: DOUTOR DESTINO | HERÓIS SE REÚNEM EM TRAILER PARA MERCADO SUL-COREANO; VEJA",
+      "summary": "Longa da Marvel estreia em 16 de dezembro no Brasil",
+      "publishedAt": "2026-12-11T12:03:47+00:00",
+      "imageUrl": "https://cdn.ome.lt/WvYBVerdEwSjNvK6WXqZQU_v1yQ=/1200x630/smart/filters:format(webp)/extras/conteudos/vinga.png",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano",
+      "title": "THE GAME AWARDS 2026 | GTA 6 É ELEITO O JOGO DO ANO; CONFIRA A LISTA DE VENCEDORES",
+      "summary": "Confira, em tempo real, os jogos que forem premiados na cerimônia",
+      "publishedAt": "2026-12-11T04:11:55+00:00",
+      "imageUrl": "https://cdn.ome.lt/ie9zCVxN4gi43t8hPlQ9P1HXApQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-10_192719887.png",
+      "source": "Omelete",
+      "topic": "The Game Awards",
+      "category": "Premiação",
+      "language": "pt-BR",
+      "key": "the game awards:Premiação:2026-12-11"
+    },
     {
       "url": "https://www.omelete.com.br/games/remake-de-star-wars-knights-of-the-old-republic-the-game-awards",
       "title": "REMAKE DE STAR WARS: KNIGHTS OF THE OLD REPUBLIC REVELA NOVIDADES NO THE GAME AWARDS; VEJA",
@@ -83,6 +199,42 @@
       "language": "pt-BR"
     },
     {
+      "url": "https://www.legiaodosherois.com.br/2026/the-game-awards-2026-veja-os-vencedores-de-cada-categoria.html",
+      "title": "THE GAME AWARDS 2026: VEJA OS VENCEDORES DE CADA CATEGORIA",
+      "summary": "GTA VI leva Jogo do Ano e fecha com oito troféus",
+      "publishedAt": "2026-12-11T03:28:45+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao__8jh0kCxM2wm.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "The Game Awards",
+      "category": "Premiação",
+      "language": "pt-BR",
+      "key": "the game awards:Premiação:2026-12-11|https://www.legiaodosherois.com.br/2026/the-game-awards-2026-veja-os-vencedores-de-cada-categoria.html"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/cyberpunk-night-city-stories-antologia-de-historias-de-cyberpunk-2077-para-a-netflix-ganha-trailer-assista",
+      "title": "CYBERPUNK: NIGHT CITY STORIES | ANTOLOGIA DE HISTÓRIAS DE CYBERPUNK 2077 PARA A NETFLIX GANHA TRAILER; ASSISTA",
+      "summary": "Projeto ainda não possui previsão de estreia",
+      "publishedAt": "2026-12-11T03:22:17+00:00",
+      "imageUrl": "https://cdn.ome.lt/f6oeNmXjkH6qOPWLtaQ2meXPmJ8=/1200x630/smart/filters:format(webp)/extras/conteudos/cyberpunk-night-stries.jpg",
+      "source": "Omelete",
+      "topic": "Cyberpunk",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "cyberpunk:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/god-of-war-laufey-mostra-faye-contra-gigantes-em-novo-trailer.html",
+      "title": "GOD OF WAR LAUFEY REÚNE FAYE E KRATOS EM NOVO TRAILER; VEJA",
+      "summary": "Faye encara gigantes e leva o combate para o ar",
+      "publishedAt": "2026-12-11T02:29:19+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_MIPG1qyutgDe.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "God of War",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "god of war:Trailer:2026-12-10"
+    },
+    {
       "url": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/",
       "title": "‘O SENHOR DOS ANÉIS: LEGOLAS’ JOGO DE VÍDEO NAS OBRAS DA CRYSTAL DYNAMICS",
       "summary": "Um novo \"O Senhor dos Anéis\" jogos de vídeo está chegando e este estrela o arqueiro favorito de todos.",
@@ -91,10 +243,22 @@
       "source": "Variety",
       "topic": "O Senhor dos Anéis",
       "category": "Trailer",
-      "key": "o senhor dos aneis:Trailer:2026-12-10",
       "originalTitle": "‘The Lord of the Rings: Legolas’ Video Game in the Works From Crystal Dynamics",
       "translationKey": "3f90c79d2e6a9a888d6fdd2da6ec2a60c8f6e46b2c267a2279872257689a0aa3",
-      "language": "pt-BR"
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-10"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/legolas-ganha-jogo-proprio-de-o-senhor-dos-aneis.html",
+      "title": "LEGOLAS GANHA JOGO PRÓPRIO DE O SENHOR DOS ANÉIS",
+      "summary": "Arqueiro da Terra-média ganha prévia no The Game Awards",
+      "publishedAt": "2026-12-11T02:15:53+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_xBqmfSdHQcKG.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "O Senhor dos Anéis",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Primeiras cenas:2026-12-10"
     },
     {
       "url": "https://www.omelete.com.br/series-tv/fallout-terceira-temporada-ganha-trailer-com-liberty-prime-no-the-game-awards-assista",
@@ -129,10 +293,70 @@
       "source": "Deadline",
       "topic": "Oscar",
       "category": "Premiação",
-      "key": "oscar:Premiação:2026-12-10",
       "originalTitle": "Danish Short ‘A Family Woman’, From Oscar Winner Kim Magnusson, Optioned For Limited Series Adaptation",
       "translationKey": "d0bcd5a93bda94549d94016c833e4ec4f6acf08ce1e83ef3b0dfbc6e4ab4de2f",
-      "language": "pt-BR"
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-10"
+    },
+    {
+      "url": "https://cinemacomrapadura.com.br/noticias/631369/o-cavaleiro-dos-sete-reinos-dunk-egg-trailer-2-temporada/",
+      "title": "O CAVALEIRO DOS SETE REINOS | DUNK E EGG ESTÃO DE VOLTA NO TRAILER DA 2ª TEMPORADA",
+      "summary": "Segunda temporada estreia em 21 de fevereiro.",
+      "publishedAt": "2026-12-10T19:31:42+00:00",
+      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261210-cavaleiro-dos-sete-reinos-game-of-thrones-trailer.jpg",
+      "source": "Cinema com Rapadura",
+      "topic": "Um Cavaleiro dos Sete Reinos",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "um cavaleiro dos sete reinos:Trailer:2026-12-10"
+    },
+    {
+      "url": "https://cinemacomrapadura.com.br/noticias/631372/sos-novo-louco-no-espaco-trailer/",
+      "title": "S.O.S. NOVO NO ESPAÇO | MEL BROOKS SATIRIZA STAR WARS, DUNA, AVATAR E MAIS NO TEASER DO NOVO FILME",
+      "summary": "Sequência de “S.O.S – Tem Um Louco Solto no Espaço” tem estreia prevista 22 de abril.",
+      "publishedAt": "2026-12-10T19:25:46+00:00",
+      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261210-sos-novo-louco-no-espaco-spaceballs-2-trailer.jpg",
+      "source": "Cinema com Rapadura",
+      "topic": "Duna",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "duna:Trailer:2026-12-10"
+    },
+    {
+      "url": "https://cinepop.com.br/rebeliao-violenta-no-trailer-dublado-de-karoshi-thriller-produzido-pelo-diretor-da-franquia-john-wick-779080/",
+      "title": "REBELIÃO VIOLENTA NO TRAILER DUBLADO DE ‘KARŌSHI’, THRILLER PRODUZIDO PELO DIRETOR DA FRANQUIA ‘JOHN WICK’",
+      "summary": "A Paris Filmes divulgou o trailer dublado de 'Karōshi: Código de Honra', novo thriller de ação produzido pelo Chad Stahelski – criador da franquia 'John…",
+      "publishedAt": "2026-12-10T18:42:04+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/karoshi.webp",
+      "source": "CinePOP",
+      "topic": "John Wick",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "john wick:Trailer:2026-12-10"
+    },
+    {
+      "url": "https://cafecomnerd.com.br/neuromancer-nova-previa-apple-tv-callum-turner/",
+      "title": "NEUROMANCER GANHA NOVA PRÉVIA E MERGULHA NO UNIVERSO CYBERPUNK EM SÉRIE NA APPLE TV",
+      "summary": "Neuromancer ganha nova prévia na Apple TV.",
+      "publishedAt": "2026-12-10T18:07:32+00:00",
+      "imageUrl": "https://cafecomnerd.com.br/wp-content/uploads/2026/12/Neuromancer-serie-Apple-TV-janeiro-2027.webp",
+      "source": "Café com Nerd",
+      "topic": "Neuromancer",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "neuromancer:Primeiras cenas:2026-12-10"
+    },
+    {
+      "url": "https://cinepop.com.br/retorne-a-westeros-com-o-teaser-da-2a-temporada-de-o-cavaleiro-dos-sete-reinos-spin-off-de-game-of-thrones-779038/",
+      "title": "RETORNE A WESTEROS COM O TEASER DA 2ª TEMPORADA DE ‘O CAVALEIRO DOS SETE REINOS’, SPIN-OFF DE ‘GAME OF THRONES’",
+      "summary": "A HBO divulgou o primeiro teaser promocional da 2ª temporada de 'O Cavaleiro dos Sete Reinos', aclamado spin-off de 'Game of Thrones'.",
+      "publishedAt": "2026-12-10T16:05:18+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/02/o-cavaleiro-dos-sete-reinos.jpg",
+      "source": "CinePOP",
+      "topic": "Um Cavaleiro dos Sete Reinos",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "um cavaleiro dos sete reinos:Trailer:2026-12-10|https://cinepop.com.br/retorne-a-westeros-com-o-teaser-da-2a-temporada-de-o-cavaleiro-dos-sete-reinos-spin-off-de-game-of-thrones-779038/"
     },
     {
       "url": "https://www.omelete.com.br/games/resident-evil-requiem-dlc-trailer-e-data-de-lancamento",
@@ -369,6 +593,30 @@
       "language": "pt-BR"
     },
     {
+      "url": "https://cinemacomrapadura.com.br/noticias/631359/globo-de-ouro-2027-indicados/",
+      "title": "GLOBO DE OURO 2027 | A ODISSEIA RECEBE 9 INDICAÇÕES E LIDERA ENTRE OS FILMES; NETFLIX DOMINA ENTRE AS SÉRIES",
+      "summary": "Cerimônia de entrega acontece em 10 de janeiro.",
+      "publishedAt": "2026-12-07T14:44:05+00:00",
+      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2018/12/20181206-globodeouro.jpg",
+      "source": "Cinema com Rapadura",
+      "topic": "Globo de Ouro",
+      "category": "Premiação",
+      "language": "pt-BR",
+      "key": "globo de ouro:Premiação:2026-12-07"
+    },
+    {
+      "url": "https://cinemacomrapadura.com.br/noticias/631361/homem-aranha-alem-do-aranhaverso-miles-morales-trailer/",
+      "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO | MILES MORALES ENFRENTA A SI MESMO NO PRIMEIRO TRAILER — ASSISTA",
+      "summary": "Conclusão da trilogia \"Aranhaverso\" chega aos cinemas em 17 de junho.",
+      "publishedAt": "2026-12-07T13:46:34+00:00",
+      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261207-homem-aranha-atraves-do-aranhaverso-trailer.jpg",
+      "source": "Cinema com Rapadura",
+      "topic": "Aranhaverso 3",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "aranhaverso 3:Trailer:2026-12-07"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-trailer-oficial",
       "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO GANHA NOVO TRAILER; ASSISTA",
       "summary": "Filme chega aos cinemas em 2027",
@@ -377,7 +625,7 @@
       "source": "Omelete",
       "topic": "Aranhaverso 3",
       "category": "Trailer",
-      "key": "aranhaverso 3:Trailer:2026-12-07",
+      "key": "aranhaverso 3:Trailer:2026-12-07|https://www.omelete.com.br/filmes/homem-aranha-alem-do-aranhaverso-trailer-oficial",
       "language": "pt-BR"
     }
   ]
