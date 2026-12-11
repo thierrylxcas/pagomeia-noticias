@@ -75,7 +75,7 @@ COMERCIO_E_AGENDA = re.compile(
     r"programacao|horarios?|agenda|comprar|abre vendas?|explicad[oa]|"
     r"marca (?:painel|presenca)|confirma (?:painel|presenca)|vai (?:ao|a) (?:painel|ccxp)|"
     r"revela o que .*assistir|aproveitam sao paulo|se declara ao brasil|"
-    r"^critica\b|^review\b|\bteorias?\b|\bquem e\b|\bo que sabemos\b|\bguia\b|\bprevisoes\b|\bpalpites\b"
+    r"^critica\b|^review\b|\bteorias?\b|\bquem e\b|\bo que sabemos\b|\bguia\b|\bprevisoes\b|\bpalpites\b|nao vai participar (?:do|da) (?:lancamento|estreia|premiere)"
 )
 BILHETERIA = re.compile(r"bilheteria|box office")
 EXCEPCIONAL = re.compile(
@@ -84,7 +84,7 @@ EXCEPCIONAL = re.compile(
     r"pior (?:estreia|bilheteria) (?:de todos os tempos|da historia)"
 )
 EVENTOS_PARA_CARD = [
-    ("Elenco", r"confirmad[oa] no elenco|entra (?:para|no) o? ?elenco|reforca o elenco|se junta ao elenco|escala(?:d[oa]|r| )|sera (?:o|a) [^.?!;]{2,50} em |vai interpretar|interpretara|retorna (?:como|ao papel)|volta (?:como|ao papel)|\bjoins\b.*\bcast\b|\bcasts\b|\bcast as\b|\bto play\b|\bto star (?:in|as)\b"),
+    ("Elenco", r"confirmad[oa] no elenco|entra (?:para|no) o? ?elenco|reforca o elenco|se junta ao elenco|\bescalad[oa]\b|sera (?:o|a) [^.?!;]{2,50} em |vai interpretar|interpretara|retorna (?:como|ao papel)|volta (?:como|ao papel)|\bjoins\b.*\bcast\b|\bcasts\b|\bcast as\b|\bto play\b|\bto star (?:in|as)\b"),
     ("Renovação", r"renovad[oa]s?|renovou|ganha (?:uma |a )?nova temporada|renewed|volta(?:ra)? para (?:a|uma) .*temporada"),
     ("Cancelamento", r"cancelad[oa]s?|cancelou|cancelled|canceled"),
     ("Pôster", r"(?:ganha|recebe|revela|divulga|libera|lanca|mostra|novo|novos|oficial) .{0,35}?\b(?:poster(?:es)?|cartaz(?:es)?)\b|\b(?:poster|cartaz) (?:oficial|inedito|revelado|novo)\b|official poster|key art"),
