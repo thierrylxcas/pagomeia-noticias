@@ -181,8 +181,14 @@ def coletar_fonte(fonte, agora):
     candidatos = [item for item in recentes if tema_da_materia(item["title"])
                   or tema_da_materia(item["summary"][:450])]
     if tipo == "sitemap":
+        def prioridade_para_capa(item):
+            editorial = classificar(item["title"])
+            return 0 if editorial and editorial[1] not in CATEGORIAS_DE_VIDEO else 1 if editorial else 2
+
+        candidatos.sort(key=prioridade_para_capa)
         with ThreadPoolExecutor(max_workers=6) as pool:
-            candidatos = list(pool.map(enriquecer, candidatos[:24]))
+            capas = list(pool.map(enriquecer, candidatos[:32]))
+        candidatos = [*capas, *candidatos[32:]]
     selecionadas = []
     for item in candidatos:
         editorial = classificar(item["title"], item["summary"] or next(
@@ -315,6 +321,72 @@ def montar_fila(resultados, agora, anteriores=()):
             "sources": fontes, "items": itens}
 
 
+FUSO_BR = timezone(timedelta(hours=-3))
+JUSTWATCH_CHARTS = "https://www.justwatch.com/br/streaming-charts"
+JUSTWATCH_QUERY = """
+query PagoMeiaStreaming($kind: StreamingChartObjectType!) {
+  streamingCharts(
+    country: BR, first: 10,
+    filter: {category: WEEKLY_POPULARITY_SAME_CONTENT_TYPE, objectType: $kind}
+  ) {
+    edges {
+      streamingChartInfo { rank updatedAt }
+      node {
+        ... on Movie { content(country: BR, language: pt) { title fullPath posterUrl } }
+        ... on Show { content(country: BR, language: pt) { title fullPath posterUrl } }
+      }
+    }
+  }
+}"""
+
+
+def ranking_justwatch(tipo, sabado):
+    corpo = json.dumps({"query": JUSTWATCH_QUERY, "variables": {"kind": tipo}}).encode()
+    requisicao = Request("https://apis.justwatch.com/graphql", data=corpo, headers={
+        "Content-Type": "application/json", "User-Agent": AGENTE, "Origin": "https://www.justwatch.com",
+        "Referer": JUSTWATCH_CHARTS,
+    })
+    with urlopen(requisicao, timeout=12) as resposta:
+        dados = json.loads(resposta.read(150_000))
+    arestas = dados.get("data", {}).get("streamingCharts", {}).get("edges", [])
+    lista = []
+    for posicao, aresta in enumerate(arestas, 1):
+        classificacao = aresta.get("streamingChartInfo") or {}
+        publicada = data(classificacao.get("updatedAt"))
+        conteudo = (aresta.get("node") or {}).get("content") or {}
+        titulo = limpar(conteudo.get("title"))
+        caminho = conteudo.get("fullPath", "")
+        prefixo = "/br/filme/" if tipo == "MOVIE" else "/br/serie/"
+        if (classificacao.get("rank") != posicao or not publicada or
+                publicada.astimezone(FUSO_BR).date() != sabado or not titulo or
+                not caminho.startswith(prefixo)):
+            raise ValueError("O ranking ainda não tem uma atualização válida deste sábado.")
+        poster = (conteudo.get("posterUrl") or "").replace("{profile}", "s718").replace("{format}", "jpg")
+        foto = "https://images.justwatch.com" + poster if re.fullmatch(r"/poster/\d+/s718/[^/?#]+\.jpg", poster) else ""
+        lista.append({"rank": posicao, "title": titulo[:100],
+                      "url": "https://www.justwatch.com" + caminho, "imageUrl": foto})
+    if len(lista) != 10:
+        raise ValueError("O JustWatch retornou um ranking incompleto.")
+    return lista
+
+
+def atualizar_ranking(agora, anterior):
+    dia = agora.astimezone(FUSO_BR).date()
+    if dia.weekday() not in {5, 6}:
+        return anterior
+    sabado = dia - timedelta(days=dia.weekday() - 5)
+    if isinstance(anterior, dict) and anterior.get("end") == sabado.isoformat():
+        return anterior
+    try:
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            filmes, series = pool.map(lambda tipo: ranking_justwatch(tipo, sabado), ("MOVIE", "SHOW"))
+    except (OSError, TypeError, ValueError, AttributeError) as erro:
+        print(f"Ranking semanal ainda indisponível: {erro}", file=sys.stderr)
+        return anterior
+    return {"start": (sabado - timedelta(days=6)).isoformat(), "end": sabado.isoformat(),
+            "collectedAt": agora.isoformat(), "movies": filmes, "shows": series}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--saida", type=Path, default=Path("dados/noticias.json"))
@@ -322,12 +394,17 @@ def main():
     agora = datetime.now(timezone.utc)
     with ThreadPoolExecutor(max_workers=8) as pool:
         resultados = list(pool.map(lambda fonte: coletar_fonte(fonte, agora), FONTES))
-    anteriores = json.loads(args.saida.read_text(encoding="utf-8")).get("items", []) if args.saida.exists() else []
-    fila = montar_fila(resultados, agora, anteriores)
+    anterior = json.loads(args.saida.read_text(encoding="utf-8")) if args.saida.exists() else {}
+    fila = montar_fila(resultados, agora, anterior.get("items", []))
+    ranking = atualizar_ranking(agora, anterior.get("streamingRanking"))
+    if ranking:
+        fila["streamingRanking"] = ranking
     for status in fila["sources"]:
         print(json.dumps(status, ensure_ascii=False))
     if not fila["availableSources"]:
-        raise SystemExit("Nenhuma fonte respondeu. A fila anterior foi preservada.")
+        if not anterior or not ranking or ranking == anterior.get("streamingRanking"):
+            raise SystemExit("Nenhuma fonte respondeu. A fila anterior foi preservada.")
+        fila = {**anterior, "streamingRanking": ranking}
     args.saida.parent.mkdir(parents=True, exist_ok=True)
     temporario = args.saida.with_suffix(".tmp")
     temporario.write_text(json.dumps(fila, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
