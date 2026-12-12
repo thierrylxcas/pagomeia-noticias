@@ -323,51 +323,105 @@ def montar_fila(resultados, agora, anteriores=()):
 
 FUSO_BR = timezone(timedelta(hours=-3))
 JUSTWATCH_CHARTS = "https://www.justwatch.com/br/streaming-charts"
+STREAMINGS = {
+    "netflix": ("Netflix", {"nfx", "nfa"}),
+    "prime": ("Prime Video", {"prv", "pva"}),
+    "max": ("HBO Max", {"mxx", "hbm"}),
+    "disney": ("Disney+", {"dnp"}),
+    "apple": ("Apple TV", {"atp"}),
+    "paramount": ("Paramount+", {"pmp"}),
+    "globoplay": ("Globoplay", {"gop"}),
+}
 JUSTWATCH_QUERY = """
-query PagoMeiaStreaming($kind: StreamingChartObjectType!) {
-  streamingCharts(
-    country: BR, first: 10,
+query PagoMeiaStreaming($kind: StreamingChartObjectType!, $after: String!) {
+  streamingCharts(country: BR, first: 100, after: $after,
     filter: {category: WEEKLY_POPULARITY_SAME_CONTENT_TYPE, objectType: $kind}
   ) {
+    pageInfo { hasNextPage endCursor }
     edges {
       streamingChartInfo { rank updatedAt }
       node {
-        ... on Movie { content(country: BR, language: pt) { title fullPath posterUrl } }
-        ... on Show { content(country: BR, language: pt) { title fullPath posterUrl } }
+        ... on Movie {
+          content(country: BR, language: pt) { title fullPath posterUrl }
+          offers(country: BR, platform: WEB, filter: {monetizationTypes: [FLATRATE]}) {
+            package { shortName icon }
+          }
+        }
+        ... on Show {
+          content(country: BR, language: pt) { title fullPath posterUrl }
+          offers(country: BR, platform: WEB, filter: {monetizationTypes: [FLATRATE]}) {
+            package { shortName icon }
+          }
+        }
       }
     }
   }
 }"""
 
 
-def ranking_justwatch(tipo, sabado):
-    corpo = json.dumps({"query": JUSTWATCH_QUERY, "variables": {"kind": tipo}}).encode()
+def pagina_justwatch(tipo, cursor):
+    corpo = json.dumps({"query": JUSTWATCH_QUERY, "variables": {"kind": tipo, "after": cursor}}).encode()
     requisicao = Request("https://apis.justwatch.com/graphql", data=corpo, headers={
         "Content-Type": "application/json", "User-Agent": AGENTE, "Origin": "https://www.justwatch.com",
         "Referer": JUSTWATCH_CHARTS,
     })
-    with urlopen(requisicao, timeout=12) as resposta:
-        dados = json.loads(resposta.read(150_000))
-    arestas = dados.get("data", {}).get("streamingCharts", {}).get("edges", [])
-    lista = []
-    for posicao, aresta in enumerate(arestas, 1):
-        classificacao = aresta.get("streamingChartInfo") or {}
-        publicada = data(classificacao.get("updatedAt"))
-        conteudo = (aresta.get("node") or {}).get("content") or {}
-        titulo = limpar(conteudo.get("title"))
-        caminho = conteudo.get("fullPath", "")
-        prefixo = "/br/filme/" if tipo == "MOVIE" else "/br/serie/"
-        if (classificacao.get("rank") != posicao or not publicada or
-                publicada.astimezone(FUSO_BR).date() != sabado or not titulo or
-                not caminho.startswith(prefixo)):
-            raise ValueError("O ranking ainda não tem uma atualização válida deste sábado.")
-        poster = (conteudo.get("posterUrl") or "").replace("{profile}", "s718").replace("{format}", "jpg")
-        foto = "https://images.justwatch.com" + poster if re.fullmatch(r"/poster/\d+/s718/[^/?#]+\.jpg", poster) else ""
-        lista.append({"rank": posicao, "title": titulo[:100],
-                      "url": "https://www.justwatch.com" + caminho, "imageUrl": foto})
-    if len(lista) != 10:
-        raise ValueError("O JustWatch retornou um ranking incompleto.")
-    return lista
+    with urlopen(requisicao, timeout=15) as resposta:
+        dados = json.loads(resposta.read(900_000))
+    if dados.get("errors") or not dados.get("data", {}).get("streamingCharts"):
+        raise ValueError("Não foi possível consultar o ranking do JustWatch.")
+    return dados["data"]["streamingCharts"]
+
+
+def imagem_justwatch(caminho, pasta, perfil):
+    arquivo = (caminho or "").replace("{profile}", perfil).replace("{format}", "jpg")
+    if re.fullmatch(fr"/{pasta}/\d+/{perfil}/[^/?#]+\.jpg", arquivo):
+        return "https://images.justwatch.com" + arquivo
+    return ""
+
+
+def ranking_justwatch(tipo, sabado):
+    listas = {id_: {"id": id_, "name": nome, "iconUrl": "", "titles": []}
+              for id_, (nome, _) in STREAMINGS.items()}
+    cursor = ""
+    ultimo_rank = 0
+    for _ in range(5):
+        pagina = pagina_justwatch(tipo, cursor)
+        for aresta in pagina.get("edges", []):
+            info = aresta.get("streamingChartInfo") or {}
+            publicada = data(info.get("updatedAt"))
+            rank = info.get("rank")
+            if not isinstance(rank, int) or rank <= ultimo_rank:
+                raise ValueError("O JustWatch retornou posições fora de ordem.")
+            ultimo_rank = rank
+            if not publicada or publicada.astimezone(FUSO_BR).date() != sabado:
+                continue
+            no = aresta.get("node") or {}
+            conteudo = no.get("content") or {}
+            titulo = limpar(conteudo.get("title"))
+            caminho = conteudo.get("fullPath") or ""
+            prefixo = "/br/filme/" if tipo == "MOVIE" else "/br/serie/"
+            if not titulo or not caminho.startswith(prefixo):
+                continue
+            ofertas = [oferta["package"] for oferta in no.get("offers", []) if oferta and oferta.get("package")]
+            for id_, (_, codigos) in STREAMINGS.items():
+                lista = listas[id_]
+                if len(lista["titles"]) >= 5:
+                    continue
+                correspondentes = [oferta for oferta in ofertas if oferta.get("shortName") in codigos]
+                if not correspondentes or any(anterior["path"] == caminho for anterior in lista["titles"]):
+                    continue
+                lista["iconUrl"] = lista["iconUrl"] or imagem_justwatch(correspondentes[0].get("icon"), "icon", "s100")
+                lista["titles"].append({"rank": len(lista["titles"]) + 1, "title": titulo[:120], "path": caminho,
+                                         "imageUrl": imagem_justwatch(conteudo.get("posterUrl"), "poster", "s718")})
+        info_pagina = pagina.get("pageInfo") or {}
+        proximo = info_pagina.get("endCursor")
+        if all(len(lista["titles"]) >= 5 for lista in listas.values()) or not info_pagina.get("hasNextPage") or not proximo or proximo == cursor:
+            break
+        cursor = proximo
+    completas = [lista for lista in listas.values() if len(lista["titles"]) == 5 and lista["iconUrl"]]
+    if not completas:
+        raise ValueError("O JustWatch retornou listas incompletas por streaming.")
+    return completas
 
 
 def atualizar_ranking(agora, anterior):
@@ -375,7 +429,7 @@ def atualizar_ranking(agora, anterior):
     if dia.weekday() not in {5, 6}:
         return anterior
     sabado = dia - timedelta(days=dia.weekday() - 5)
-    if isinstance(anterior, dict) and anterior.get("end") == sabado.isoformat():
+    if isinstance(anterior, dict) and anterior.get("end") == sabado.isoformat() and anterior.get("format") == "platforms-v1":
         return anterior
     try:
         with ThreadPoolExecutor(max_workers=2) as pool:
@@ -383,7 +437,7 @@ def atualizar_ranking(agora, anterior):
     except (OSError, TypeError, ValueError, AttributeError) as erro:
         print(f"Ranking semanal ainda indisponível: {erro}", file=sys.stderr)
         return anterior
-    return {"start": (sabado - timedelta(days=6)).isoformat(), "end": sabado.isoformat(),
+    return {"format": "platforms-v1", "start": (sabado - timedelta(days=6)).isoformat(), "end": sabado.isoformat(),
             "collectedAt": agora.isoformat(), "movies": filmes, "shows": series}
 
 
