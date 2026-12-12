@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:45:06.609781+00:00",
+  "updatedAt": "2026-12-12T10:46:41.791102+00:00",
   "availableSources": 8,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 308,
-      "selected": 5
+      "recent": 283,
+      "selected": 34
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 4
+      "selected": 6
     },
     {
       "source": "O Vício",
@@ -29,8 +29,8 @@
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 40,
-      "recent": 6,
-      "selected": 4
+      "recent": 4,
+      "selected": 2
     },
     {
       "source": "Legião dos Heróis",
@@ -38,14 +38,14 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "Café com Nerd",
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 9,
+      "recent": 8,
       "selected": 2
     },
     {
@@ -90,6 +90,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/ator-de-a-odisseia-se-junta-ao-elenco-de-scapegoat-novo-suspense-do-diretor-de-hereditario-779197/",
+      "title": "ATOR DE ‘A ODISSEIA’ SE JUNTA AO ELENCO DE ‘SCAPEGOAT’, NOVO SUSPENSE DO DIRETOR DE ‘HEREDITÁRIO’",
+      "summary": "De acordo com o Deadline, Himesh Patel ('A Odisseia') foi confirmado no elenco de 'Scapegoat', novo suspense do diretor Ari Aster ('Hereditário').",
+      "publishedAt": "2026-12-11T22:10:33+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/Himesh-Patel.webp",
+      "source": "CinePOP",
+      "topic": "A Odisseia",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "a odisseia:Elenco:2026-12-11"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/scapegoat-ator-de-a-odisseia-entra-para-elenco-novo-ari-aster",
+      "title": "SCAPEGOAT | ATOR DE A ODISSEIA ENTRA PARA O ELENCO DE NOVO FILME DE ARI ASTER",
+      "summary": "O ator, que interpretou Euríloco no épico de Christopher Nolan, assume o papel que seria de Samba Schutte",
+      "publishedAt": "2026-12-11T22:09:06+00:00",
+      "imageUrl": "https://cdn.ome.lt/P8pmN2ECdX0dljRQaoXTNuCi5hM=/1200x630/smart/filters:format(webp)/extras/conteudos/Himesh201.webp",
+      "source": "Omelete",
+      "topic": "A Odisseia",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "a odisseia:Elenco:2026-12-11|https://www.omelete.com.br/filmes/scapegoat-ator-de-a-odisseia-entra-para-elenco-novo-ari-aster"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/avatar-4-james-cameron-pausa-filme-apos-acordo-com-skydance",
+      "title": "AVATAR 4 | JAMES CAMERON PAUSA FILME APÓS ACORDO COM SKYDANCE",
+      "summary": "Diretor afirmou que só retornará a Pandora \"quando a hora for certa\"",
+      "publishedAt": "2026-12-11T19:15:33+00:00",
+      "imageUrl": "https://cdn.ome.lt/O4kZ2lXMctf38vS1X0bclQ-lfxs=/1200x630/smart/filters:format(webp)/extras/conteudos/images87.webp",
+      "source": "Omelete",
+      "topic": "Avatar",
+      "category": "Produção",
+      "language": "pt-BR",
+      "key": "avatar:Produção:2026-12-11"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/batman-parte-2-sebastian-stan-filme-esta-sendo-rodado-ordem-cronologica",
       "title": "BATMAN: PARTE 2 | SEBASTIAN STAN REVELA QUE FILME ESTÁ SENDO RODADO EM ORDEM CRONOLÓGICA",
@@ -177,6 +213,18 @@
       "key": "oscar:Premiação:2026-12-10"
     },
     {
+      "url": "https://www.omelete.com.br/games/the-game-awards-2026-indicados-sao-anunciados-veja-lista-completa",
+      "title": "THE GAME AWARDS 2026 | INDICADOS SÃO ANUNCIADOS; VEJA LISTA COMPLETA",
+      "summary": "O Oscar dos games está chegando!",
+      "publishedAt": "2026-12-10T13:54:17+00:00",
+      "imageUrl": "https://cdn.ome.lt/l-iSuHpy0sEYirRdN_7tyTe3_LA=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-11-17_111721411.png",
+      "source": "Omelete",
+      "topic": "The Game Awards",
+      "category": "Premiação",
+      "language": "pt-BR",
+      "key": "the game awards:Premiação:2026-12-10"
+    },
+    {
       "url": "https://www.omelete.com.br/games/resident-evil-requiem-dlc-trailer-e-data-de-lancamento",
       "title": "RESIDENT EVIL REQUIEM | DLC GANHA TRAILER E DATA DE LANÇAMENTO",
       "summary": "Conteúdo extra finalmente foi detalhado durante The Game Awards 2026",
@@ -185,8 +233,8 @@
       "source": "Omelete",
       "topic": "Resident Evil",
       "category": "Estreia",
-      "key": "resident evil:Estreia:2026-12-09",
-      "language": "pt-BR"
+      "language": "pt-BR",
+      "key": "resident evil:Estreia:2026-12-09"
     },
     {
       "url": "https://variety.com/feature/2027-oscars-best-sound-predictions-1236878519/",
@@ -223,8 +271,8 @@
       "source": "Omelete",
       "topic": "Avenida Brasil",
       "category": "Primeiras imagens",
-      "key": "avenida brasil:Primeiras imagens:2026-12-09",
-      "language": "pt-BR"
+      "language": "pt-BR",
+      "key": "avenida brasil:Primeiras imagens:2026-12-09"
     },
     {
       "url": "https://cinepop.com.br/isabel-may-tem-retorno-confirmado-em-panico-8-778873/",
@@ -253,42 +301,100 @@
       "language": "pt-BR"
     },
     {
-      "url": "https://variety.com/lists/2027-oscars-predictions/",
-      "title": "PREDIÇÕES OSCAR: ESTADO DA CORRIDA APÓS OS GLOBOS DE OURO COMO A VOTAÇÃO NA LISTA DE CURTO PRAZO COMEÇA",
-      "summary": "",
-      "publishedAt": "2026-12-07T21:20:00+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/10/CT-02725_MSGR.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Globo de Ouro",
-      "category": "Premiação",
-      "key": "globo de ouro:Premiação:2026-12-07",
-      "originalTitle": "Oscar Predictions: State of the Race After the Golden Globes as Shortlist Voting Begins",
-      "translationKey": "1064c5636ec46e41109e480582efb1169518a1c959620af04b5db1ab669e8931",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-comecou-as-filmagens-estreia-em-2027-kevin-feige",
-      "title": "VINGADORES: GUERRAS SECRETAS COMEÇOU AS FILMAGENS E MANTERÁ ESTREIA EM 2027, DIZ KEVIN FEIGE",
-      "summary": "Chefe do MCU confirmou que as gravações do longa já começaram",
-      "publishedAt": "2026-12-07T19:57:57+00:00",
-      "imageUrl": "https://cdn.ome.lt/rrJTCvK67TJDHSA7MUIdGEPjoS4=/1200x630/smart/filters:format(webp)/extras/conteudos/kevin-feige-teases-avengers-secr.webp",
+      "url": "https://www.omelete.com.br/filmes/sonic-4-poster-oficial-robotinik-metal-sonic",
+      "title": "SONIC 4 GANHA PÔSTER OFICIAL COM ROBOTNIK E METAL SONIC; VEJA",
+      "summary": "Trailer oficial sai amanhã (9)",
+      "publishedAt": "2026-12-08T20:09:54+00:00",
+      "imageUrl": "https://cdn.ome.lt/5r9t7uI0kbcUwk6nM9JOu9L4pwA=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-08_170644.png",
       "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Estreia",
-      "key": "vingadores:Estreia:2026-12-07",
-      "language": "pt-BR"
+      "topic": "Sonic",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "sonic:Pôster:2026-12-08"
     },
     {
-      "url": "https://cinemacomrapadura.com.br/noticias/631359/globo-de-ouro-2027-indicados/",
-      "title": "GLOBO DE OURO 2027 | A ODISSEIA RECEBE 9 INDICAÇÕES E LIDERA ENTRE OS FILMES; NETFLIX DOMINA ENTRE AS SÉRIES",
-      "summary": "Cerimônia de entrega acontece em 10 de janeiro.",
-      "publishedAt": "2026-12-07T14:44:05+00:00",
-      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2018/12/20181206-globodeouro.jpg",
-      "source": "Cinema com Rapadura",
-      "topic": "Globo de Ouro",
+      "url": "https://www.omelete.com.br/games/gta-6-lidera-bafta-game-awards-com-12-indicacoes",
+      "title": "GTA 6 LIDERA BAFTA GAME AWARDS COM 12 INDICAÇÕES",
+      "summary": "Premiação acontece em 14 de abril de 2027",
+      "publishedAt": "2026-12-08T19:53:58+00:00",
+      "imageUrl": "https://cdn.ome.lt/_LiAA6FDdiIexx70eRfzHFOnquQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-08_165051961.png",
+      "source": "Omelete",
+      "topic": "BAFTA",
       "category": "Premiação",
       "language": "pt-BR",
-      "key": "globo de ouro:Premiação:2026-12-07|https://cinemacomrapadura.com.br/noticias/631359/globo-de-ouro-2027-indicados/"
+      "key": "bafta:Premiação:2026-12-08"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/godzilla-e-kong-supernova-ganha-poster-com-monstro-de-armadura-e-ameaca-espacial-confira",
+      "title": "GODZILLA E KONG: SUPERNOVA GANHA PÔSTER COM MONSTRO DE ARMADURA E AMEAÇA ESPACIAL, CONFIRA",
+      "summary": "Filme chega aos cinemas em 2027",
+      "publishedAt": "2026-12-08T17:17:15+00:00",
+      "imageUrl": "https://cdn.ome.lt/UIQfk7s1WYNAsU1aecpCG1IKxsU=/1200x630/smart/filters:format(webp)/extras/conteudos/godzilla-e-kong.jpg",
+      "source": "Omelete",
+      "topic": "Godzilla",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "godzilla:Pôster:2026-12-08"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster",
+      "title": "GODZILLA MINUS ZERO | VERSÃO EM PRETO E BRANCO GANHA DATA NOS CINEMAS BRASILEIROS; VEJA PÔSTER",
+      "summary": "Sato Company leva às telonas Godzilla Minus Zero/Minus Color, um dia antes do lançamento global",
+      "publishedAt": "2026-12-08T14:55:23+00:00",
+      "imageUrl": "https://cdn.ome.lt/1VhwOT3cjrr02Svzz3o1e3Z1SrQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-08T120230.778.webp",
+      "source": "Omelete",
+      "topic": "Godzilla",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "godzilla:Pôster:2026-12-08|https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/the-witcher-4-lady-gaga-compartilha-video-bastidores-atuacao",
+      "title": "THE WITCHER 4 | LADY GAGA COMPARTILHA VÍDEO DE BASTIDORES DE SUA ATUAÇÃO",
+      "summary": "Cantora e atriz revela os movimentos e sons usados na captura de movimento da Governadora Aurelia Vanderhoff",
+      "publishedAt": "2026-12-12T00:28:29+00:00",
+      "imageUrl": "https://cdn.ome.lt/p_LEcEE2Bqg9vRcYQHWN-1-TSkk=/1200x630/smart/filters:format(webp)/extras/conteudos/the_witcher_4_xQEOrq8.png",
+      "source": "Omelete",
+      "topic": "The Witcher",
+      "category": "Bastidores",
+      "language": "pt-BR",
+      "key": "the witcher:Bastidores:2026-12-11"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/sonic-4-quebra-recorde-visualizacoes-trailer-mais-assistido-da-historia-adaptacoes-jogos",
+      "title": "SONIC 4 QUEBRA RECORDE DE VISUALIZAÇÕES COM TRAILER MAIS ASSISTIDO DA HISTÓRIA DE ADAPTAÇÕES DE GAMES",
+      "summary": "Vídeo alcançou 161 milhões de visualizações em 24 horas, tornando-se o maior lançamento da franquia",
+      "publishedAt": "2026-12-11T23:50:55+00:00",
+      "imageUrl": "https://cdn.ome.lt/nowsKypsLkkVENvJ8GfmfrT3Bgg=/1200x630/smart/filters:format(webp)/extras/conteudos/sonic-2.webp",
+      "source": "Omelete",
+      "topic": "Sonic",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "sonic:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cinepop.com.br/novo-trailer-do-remake-de-resident-evil-code-veronica-promete-resgatar-clima-de-terror-dos-jogos-confira-779215/",
+      "title": "NOVO TRAILER DO REMAKE DE ‘RESIDENT EVIL – CODE: VERONICA’ PROMETE RESGATAR CLIMA DE TERROR DOS JOGOS; CONFIRA!",
+      "summary": "A Capcom divulgou o novo trailer aguardado remake do jogo 'Resident Evil – Code: Veronica', intitulado 'Resident Evil Veronica'.",
+      "publishedAt": "2026-12-11T23:03:33+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/Resident-Evil-Veronica.jpg",
+      "source": "CinePOP",
+      "topic": "Resident Evil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "resident evil:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://cinepop.com.br/resident-evil-nova-serie-animada-antologica-promete-expandir-o-universo-do-jogos-confira-o-trailer-779210/",
+      "title": "‘RESIDENT EVIL’: NOVA SÉRIE ANIMADA ANTOLÓGICA PROMETE EXPANDIR O UNIVERSO DOS JOGOS; CONFIRA O TRAILER!",
+      "summary": "A Capcom divulgou o primeiro trailer de 'Resident Evil Fragments', série animada antológica que promete expandir o universo dos jogos.",
+      "publishedAt": "2026-12-11T22:47:30+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/04/resident-evil.webp",
+      "source": "CinePOP",
+      "topic": "Resident Evil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "resident evil:Trailer:2026-12-11|https://cinepop.com.br/resident-evil-nova-serie-animada-antologica-promete-expandir-o-universo-do-jogos-confira-o-trailer-779210/"
     },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-musica-mf-doom",
@@ -385,54 +491,135 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "vingadores:Trailer:2026-12-11|https://www.omelete.com.br/filmes/vingadores-doutor-destino-trailer-internacional-assistir"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/cyberpunk-night-city-stories-antologia-de-historias-de-cyberpunk-2077-para-a-netflix-ganha-trailer-assista",
-      "title": "CYBERPUNK: NIGHT CITY STORIES | ANTOLOGIA DE HISTÓRIAS DE CYBERPUNK 2077 PARA A NETFLIX GANHA TRAILER; ASSISTA",
-      "summary": "Projeto ainda não possui previsão de estreia",
-      "publishedAt": "2026-12-11T03:22:17+00:00",
-      "imageUrl": "https://cdn.ome.lt/f6oeNmXjkH6qOPWLtaQ2meXPmJ8=/1200x630/smart/filters:format(webp)/extras/conteudos/cyberpunk-night-stries.jpg",
-      "source": "Omelete",
-      "topic": "Cyberpunk",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "cyberpunk:Trailer:2026-12-11|https://www.omelete.com.br/games/cyberpunk-night-city-stories-antologia-de-historias-de-cyberpunk-2077-para-a-netflix-ganha-trailer-assista"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/god-of-war-laufey-mostra-faye-contra-gigantes-em-novo-trailer.html",
-      "title": "GOD OF WAR LAUFEY REÚNE FAYE E KRATOS EM NOVO TRAILER; VEJA",
-      "summary": "Faye encara gigantes e leva o combate para o ar",
-      "publishedAt": "2026-12-11T02:29:19+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_MIPG1qyutgDe.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "God of War",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "god of war:Trailer:2026-12-10"
-    },
-    {
-      "url": "https://cinemacomrapadura.com.br/noticias/631369/o-cavaleiro-dos-sete-reinos-dunk-egg-trailer-2-temporada/",
-      "title": "O CAVALEIRO DOS SETE REINOS | DUNK E EGG ESTÃO DE VOLTA NO TRAILER DA 2ª TEMPORADA",
-      "summary": "Segunda temporada estreia em 21 de fevereiro.",
-      "publishedAt": "2026-12-10T19:31:42+00:00",
-      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261210-cavaleiro-dos-sete-reinos-game-of-thrones-trailer.jpg",
-      "source": "Cinema com Rapadura",
-      "topic": "Um Cavaleiro dos Sete Reinos",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "um cavaleiro dos sete reinos:Trailer:2026-12-10"
-    },
-    {
-      "url": "https://cinemacomrapadura.com.br/noticias/631372/sos-novo-louco-no-espaco-trailer/",
-      "title": "S.O.S. NOVO NO ESPAÇO | MEL BROOKS SATIRIZA STAR WARS, DUNA, AVATAR E MAIS NO TEASER DO NOVO FILME",
-      "summary": "Sequência de “S.O.S – Tem Um Louco Solto no Espaço” tem estreia prevista 22 de abril.",
-      "publishedAt": "2026-12-10T19:25:46+00:00",
-      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261210-sos-novo-louco-no-espaco-spaceballs-2-trailer.jpg",
-      "source": "Cinema com Rapadura",
-      "topic": "Duna",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "duna:Trailer:2026-12-10"
     }
-  ]
+  ],
+  "streamingRanking": {
+    "start": "2026-12-06",
+    "end": "2026-12-12",
+    "collectedAt": "2026-12-12T10:46:41.791102+00:00",
+    "movies": [
+      {
+        "rank": 1,
+        "title": "A Odisseia",
+        "url": "https://www.justwatch.com/br/filme/a-odisseia",
+        "imageUrl": "https://images.justwatch.com/poster/347364107/s718/a-odisseia.jpg"
+      },
+      {
+        "rank": 2,
+        "title": "Obsession: A Felicidade é Relativa",
+        "url": "https://www.justwatch.com/br/filme/obsessao-2026",
+        "imageUrl": "https://images.justwatch.com/poster/347336871/s718/obsessao-2026.jpg"
+      },
+      {
+        "rank": 3,
+        "title": "Homem-Aranha: Um Novo Dia",
+        "url": "https://www.justwatch.com/br/filme/homem-aranha-4",
+        "imageUrl": "https://images.justwatch.com/poster/347820118/s718/homem-aranha-4.jpg"
+      },
+      {
+        "rank": 4,
+        "title": "O Convite",
+        "url": "https://www.justwatch.com/br/filme/the-invite",
+        "imageUrl": "https://images.justwatch.com/poster/348218957/s718/the-invite.jpg"
+      },
+      {
+        "rank": 5,
+        "title": "Na Companhia das Estrelas",
+        "url": "https://www.justwatch.com/br/filme/the-dog-stars",
+        "imageUrl": "https://images.justwatch.com/poster/356407228/s718/the-dog-stars.jpg"
+      },
+      {
+        "rank": 6,
+        "title": "Cara-de-Barro",
+        "url": "https://www.justwatch.com/br/filme/clayface",
+        "imageUrl": "https://images.justwatch.com/poster/355191351/s718/clayface.jpg"
+      },
+      {
+        "rank": 7,
+        "title": "The Hunger Games - Os Jogos da Fome",
+        "url": "https://www.justwatch.com/br/filme/jogos-vorazes",
+        "imageUrl": "https://images.justwatch.com/poster/304258183/s718/jogos-vorazes.jpg"
+      },
+      {
+        "rank": 8,
+        "title": "Hope",
+        "url": "https://www.justwatch.com/br/filme/hope-2026",
+        "imageUrl": "https://images.justwatch.com/poster/355560901/s718/hope-2026.jpg"
+      },
+      {
+        "rank": 9,
+        "title": "Missão Resgate de Natal",
+        "url": "https://www.justwatch.com/br/filme/the-man-with-the-bag",
+        "imageUrl": "https://images.justwatch.com/poster/356486805/s718/the-man-with-the-bag.jpg"
+      },
+      {
+        "rank": 10,
+        "title": "O Amor Possível",
+        "url": "https://www.justwatch.com/br/filme/possible-love",
+        "imageUrl": "https://images.justwatch.com/poster/356918161/s718/possible-love.jpg"
+      }
+    ],
+    "shows": [
+      {
+        "rank": 1,
+        "title": "O Corpo",
+        "url": "https://www.justwatch.com/br/serie/the-body-2026",
+        "imageUrl": "https://images.justwatch.com/poster/348311748/s718/the-body-2026.jpg"
+      },
+      {
+        "rank": 2,
+        "title": "Blade Runner 2099",
+        "url": "https://www.justwatch.com/br/serie/blade-runner-2099",
+        "imageUrl": "https://images.justwatch.com/poster/347616853/s718/blade-runner-2099.jpg"
+      },
+      {
+        "rank": 3,
+        "title": "Maxton Hall - O Mundo Entre Nós",
+        "url": "https://www.justwatch.com/br/serie/maxton-hall-the-world-between-us",
+        "imageUrl": "https://images.justwatch.com/poster/320121482/s718/maxton-hall-the-world-between-us.jpg"
+      },
+      {
+        "rank": 4,
+        "title": "Noturno",
+        "url": "https://www.justwatch.com/br/serie/nocturne",
+        "imageUrl": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg"
+      },
+      {
+        "rank": 5,
+        "title": "Trinity",
+        "url": "https://www.justwatch.com/br/serie/trinity",
+        "imageUrl": "https://images.justwatch.com/poster/356696020/s718/trinity.jpg"
+      },
+      {
+        "rank": 6,
+        "title": "Percy Jackson",
+        "url": "https://www.justwatch.com/br/serie/percy-jackson-and-the-olympians",
+        "imageUrl": "https://images.justwatch.com/poster/340387890/s718/percy-jackson-and-the-olympians.jpg"
+      },
+      {
+        "rank": 7,
+        "title": "The Dropout: A História de uma Fraude",
+        "url": "https://www.justwatch.com/br/serie/the-dropout",
+        "imageUrl": "https://images.justwatch.com/poster/269666698/s718/the-dropout.jpg"
+      },
+      {
+        "rank": 8,
+        "title": "O Senhor dos Anéis: Os Anéis do Poder",
+        "url": "https://www.justwatch.com/br/serie/the-lord-of-the-rings-2022",
+        "imageUrl": "https://images.justwatch.com/poster/356559018/s718/the-lord-of-the-rings-2022.jpg"
+      },
+      {
+        "rank": 9,
+        "title": "12 12 12",
+        "url": "https://www.justwatch.com/br/serie/12-12-12",
+        "imageUrl": "https://images.justwatch.com/poster/349873010/s718/12-12-12.jpg"
+      },
+      {
+        "rank": 10,
+        "title": "The Chosen - Os Escolhidos",
+        "url": "https://www.justwatch.com/br/serie/the-chosen-0",
+        "imageUrl": "https://images.justwatch.com/poster/332256278/s718/the-chosen-0.jpg"
+      }
+    ]
+  }
 }
