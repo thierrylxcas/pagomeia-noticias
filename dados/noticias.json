@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-12T11:29:50.880139+00:00",
-  "availableSources": 8,
+  "updatedAt": "2026-12-12T21:32:54.956890+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 285,
+      "recent": 314,
       "selected": 34
     },
     {
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -38,7 +40,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Café com Nerd",
@@ -55,6 +57,60 @@
       "read": 10,
       "recent": 10,
       "selected": 0
+    },
+    {
+      "source": "Observatório do Cinema",
+      "url": "https://observatoriodocinema.com.br/feed/",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Pipoca Moderna",
+      "url": "https://pipocamoderna.com.br/feed/",
+      "ok": true,
+      "read": 30,
+      "recent": 30,
+      "selected": 2
+    },
+    {
+      "source": "Série Maníacos",
+      "url": "https://seriemaniacos.tv/feed/",
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 2
+    },
+    {
+      "source": "Crunchyroll Notícias",
+      "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
+      "ok": true,
+      "read": 50,
+      "recent": 35,
+      "selected": 8
+    },
+    {
+      "source": "Adrenaline",
+      "url": "https://www.adrenaline.com.br/games/feed/",
+      "ok": true,
+      "read": 40,
+      "recent": 40,
+      "selected": 3
+    },
+    {
+      "source": "Combo Infinito",
+      "url": "https://www.comboinfinito.com.br/principal/feed/",
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 2
+    },
+    {
+      "source": "Nintendo Blast",
+      "url": "https://www.nintendoblast.com.br/feeds/posts/default?alt=rss",
+      "ok": true,
+      "read": 25,
+      "recent": 25,
+      "selected": 5
     },
     {
       "source": "Deadline",
@@ -90,6 +146,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/12/resident-evil-requiem-dlc-fragments-antologia-animada-mappa-wit-studio-orange",
+      "title": "RESIDENT EVIL REQUIEM GANHARÁ DLC, BEM COMO ANTOLOGIA DE CURTAS ANIMADOS PELOS ESTÚDIOS MAPPA, WIT STUDIO E ORANGE",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-12T19:15:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Resident Evil",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "resident evil:Estreia:2026-12-12"
+    },
     {
       "url": "https://cinepop.com.br/ator-de-a-odisseia-se-junta-ao-elenco-de-scapegoat-novo-suspense-do-diretor-de-hereditario-779197/",
       "title": "ATOR DE ‘A ODISSEIA’ SE JUNTA AO ELENCO DE ‘SCAPEGOAT’, NOVO SUSPENSE DO DIRETOR DE ‘HEREDITÁRIO’",
@@ -127,6 +195,18 @@
       "key": "avatar:Produção:2026-12-11"
     },
     {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/honkai-star-rail-final-fantasy-vii-colaboracao",
+      "title": "HONKAI: STAR RAIL ANUNCIA COLABORAÇÃO COM FINAL FANTASY VII: REMAKE",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-11T17:23:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Final Fantasy",
+      "category": "Anúncio",
+      "language": "pt-BR",
+      "key": "final fantasy:Anúncio:2026-12-11"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/batman-parte-2-sebastian-stan-filme-esta-sendo-rodado-ordem-cronologica",
       "title": "BATMAN: PARTE 2 | SEBASTIAN STAN REVELA QUE FILME ESTÁ SENDO RODADO EM ORDEM CRONOLÓGICA",
       "summary": "Filme estreia em 2028 nos cinemas",
@@ -151,6 +231,18 @@
       "key": "the witcher:Elenco:2026-12-11"
     },
     {
+      "url": "https://www.nintendoblast.com.br/2026/12/star-wars-knights-of-the-old-republic-remake-confirmado-para-nintendo-switch-2.html",
+      "title": "STAR WARS: KNIGHT OF THE OLD REPUBLIC REMAKE É CONFIRMADO PARA NINTENDO SWITCH 2",
+      "summary": "Jogo reapareceu após anúncio inicial há mais de 5 anos.",
+      "publishedAt": "2026-12-11T12:14:12+00:00",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhguAWQ8c6eaAdj7liN6MhOmonywpR4UuuifmnErYpQbiy6aMxS1CDNAkWbVfPRqXkpBMmYTcq3gmHuevbCuxN5qdQR3vLBWIb9bdZmMxUwHzyO65qihRihfSlPJGGXy03_Cd32vfU-d2gQQDyVExzvsqP9FwLcEmV5J6jW4Jv3l47_2Z8fvy2_cGLQNep3/w1200-h630-p-k-no-nu/KOTOR-Remake-Ann_12-10-26-1024x576.jpg",
+      "source": "Nintendo Blast",
+      "topic": "Star Wars",
+      "category": "Anúncio",
+      "language": "pt-BR",
+      "key": "star wars:Anúncio:2026-12-11"
+    },
+    {
       "url": "https://www.legiaodosherois.com.br/2026/gta-6-vence-jogo-do-ano-no-the-game-awards-2026.html",
       "title": "GTA 6 VENCE JOGO DO ANO NO THE GAME AWARDS 2026",
       "summary": "Jogo da Rockstar fecha a noite com oito troféus",
@@ -161,6 +253,18 @@
       "category": "Premiação",
       "language": "pt-BR",
       "key": "the game awards:Premiação:2026-12-11"
+    },
+    {
+      "url": "https://www.comboinfinito.com.br/principal/the-game-awards-2026-lista-completa-vencedores-goty/",
+      "title": "THE GAME AWARDS 2026: CONFIRA A LISTA DE VENCEDORES DA PREMIAÇÃO",
+      "summary": "The Game Awards 2026 consagra os melhores jogos do ano.",
+      "publishedAt": "2026-12-11T04:14:43+00:00",
+      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2026/11/the-game-awards.jpg",
+      "source": "Combo Infinito",
+      "topic": "The Game Awards",
+      "category": "Premiação",
+      "language": "pt-BR",
+      "key": "the game awards:Premiação:2026-12-11|https://www.comboinfinito.com.br/principal/the-game-awards-2026-lista-completa-vencedores-goty/"
     },
     {
       "url": "https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano",
@@ -185,6 +289,30 @@
       "category": "Premiação",
       "language": "pt-BR",
       "key": "the game awards:Premiação:2026-12-11|https://www.legiaodosherois.com.br/2026/the-game-awards-2026-veja-os-vencedores-de-cada-categoria.html"
+    },
+    {
+      "url": "https://www.adrenaline.com.br/games/resident-evil-requiem-dlc-echoes-of-spencer-ganha-data-de-lancamento-e-trailer-com-leon-e-chris/",
+      "title": "RESIDENT EVIL REQUIEM: DLC ECHOES OF SPENCER GANHA DATA DE LANÇAMENTO E TRAILER COM LEON E CHRIS",
+      "summary": "DLC Echoes of Spencer de Resident Evil Requiem chega em 19 de março de 2027 com Leon e Chris caçando Spencer.",
+      "publishedAt": "2026-12-11T03:06:32+00:00",
+      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-ganha-data-de-lancamento-e-trailer-com-leon-e-chris-cover.jpg",
+      "source": "Adrenaline",
+      "topic": "Resident Evil",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "resident evil:Estreia:2026-12-11"
+    },
+    {
+      "url": "https://www.adrenaline.com.br/noticias/crystal-dynamics-trara-jogo-de-senhor-dos-aneis-com-legolas-como-protagonista/",
+      "title": "CRYSTAL DYNAMICS TRARÁ JOGO DE SENHOR DOS ANÉIS COM LEGOLAS COMO PROTAGONISTA",
+      "summary": "Estúdio responsável por Lara Croft apresentou teaser no TGA, mas não há data de lançamento ou plataformas",
+      "publishedAt": "2026-12-11T02:54:15+00:00",
+      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/30-lord-of-the-rings-legolas-tga-2026.jpg",
+      "source": "Adrenaline",
+      "topic": "O Senhor dos Anéis",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Estreia:2026-12-10"
     },
     {
       "url": "https://www.legiaodosherois.com.br/2026/legolas-ganha-jogo-proprio-de-o-senhor-dos-aneis.html",
@@ -325,6 +453,18 @@
       "key": "bafta:Premiação:2026-12-08"
     },
     {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/8/godzilla-e-kong-supernova-teaser-trailer-poster",
+      "title": "FILME GODZILLA E KONG: SUPERNOVA REVELA PÔSTER E TEASER TRAILER",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-08T18:26:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Godzilla",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "godzilla:Pôster:2026-12-08"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/godzilla-e-kong-supernova-ganha-poster-com-monstro-de-armadura-e-ameaca-espacial-confira",
       "title": "GODZILLA E KONG: SUPERNOVA GANHA PÔSTER COM MONSTRO DE ARMADURA E AMEAÇA ESPACIAL, CONFIRA",
       "summary": "Filme chega aos cinemas em 2027",
@@ -334,7 +474,7 @@
       "topic": "Godzilla",
       "category": "Pôster",
       "language": "pt-BR",
-      "key": "godzilla:Pôster:2026-12-08"
+      "key": "godzilla:Pôster:2026-12-08|https://www.omelete.com.br/filmes/godzilla-e-kong-supernova-ganha-poster-com-monstro-de-armadura-e-ameaca-espacial-confira"
     },
     {
       "url": "https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster",
@@ -347,6 +487,18 @@
       "category": "Pôster",
       "language": "pt-BR",
       "key": "godzilla:Pôster:2026-12-08|https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster"
+    },
+    {
+      "url": "https://www.nintendoblast.com.br/2026/12/ancestors-the-humankind-odyssey-trailer-lancamento-nintendo-switch2.html",
+      "title": "ANCESTORS: THE HUMANKIND ODYSSEY RECEBE TRAILER DE LANÇAMENTO PARA SWITCH 2",
+      "summary": "A distribuidora Fictions e a desenvolvedora Panache Digital Games divulgaram o trailer de lançamento de Ancestors: The Humankind Odyssey para Nintendo Switch 2.",
+      "publishedAt": "2026-12-12T13:22:30+00:00",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/s72-w640-h360-c/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
+      "source": "Nintendo Blast",
+      "topic": "A Odisseia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "a odisseia:Trailer:2026-12-12"
     },
     {
       "url": "https://www.omelete.com.br/games/the-witcher-4-lady-gaga-compartilha-video-bastidores-atuacao",
@@ -397,6 +549,30 @@
       "key": "resident evil:Trailer:2026-12-11|https://cinepop.com.br/resident-evil-nova-serie-animada-antologica-promete-expandir-o-universo-do-jogos-confira-o-trailer-779210/"
     },
     {
+      "url": "https://seriemaniacos.tv/netflix-e-sony-pictures-divulgam-video-de-bastidores-para-narnia-o-sobrinho-do-mago/",
+      "title": "NETFLIX E SONY PICTURES DIVULGAM VÍDEO DE BASTIDORES PARA ‘NÁRNIA: O SOBRINHO DO MAGO’",
+      "summary": "A Netflix e Sony Pictures divulgaram um vídeo de bastidores de Nárnia: O Sobrinho do Mago, nova adaptação do clássico As Crônicas de Nárnia.",
+      "publishedAt": "2026-12-11T20:28:25+00:00",
+      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/asdad.jpg",
+      "source": "Série Maníacos",
+      "topic": "Nárnia",
+      "category": "Bastidores",
+      "language": "pt-BR",
+      "key": "narnia:Bastidores:2026-12-11"
+    },
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/final-fantasy-7-revelation-game-awards-2026-trailer",
+      "title": "FINAL FANTASY VII REVELATION LUTA PELO PLANETA EM NOVO TRAILER",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-11T19:05:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Final Fantasy",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "final fantasy:Trailer:2026-12-11"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-musica-mf-doom",
       "title": "VINGADORES: DOUTOR DESTINO GANHA NOVO TEASER COM MÚSICA DE MF DOOM",
       "summary": "Rapper, que construiu sua persona inspirada em Doutor Destino, ganha homenagem no filme",
@@ -407,6 +583,30 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "vingadores:Trailer:2026-12-11"
+    },
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/kingdom-hearts-4-trailer-mansao-mal-assombrada-zootopia-vincent-valentine-final-fantasy-7-trailer",
+      "title": "KINGDOM HEARTS IV DESTACA MUNDOS DE MANSÃO MAL-ASSOMBRADA E ZOOTOPIA EM NOVO TRAILER",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-11T16:13:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Final Fantasy",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "final fantasy:Trailer:2026-12-11|https://crunchyroll.com/pt-br/news/latest/2026/12/11/kingdom-hearts-4-trailer-mansao-mal-assombrada-zootopia-vincent-valentine-final-fantasy-7-trailer"
+    },
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/street-fighter-6-tifa-final-fantasy-7-trailer-gameplay-data",
+      "title": "TIFA, DE FINAL FANTASY VII, GANHA TRAILER DE GAMEPLAY EM STREET FIGHTER 6",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-11T15:27:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Final Fantasy",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "final fantasy:Trailer:2026-12-11|https://crunchyroll.com/pt-br/news/latest/2026/12/11/street-fighter-6-tifa-final-fantasy-7-trailer-gameplay-data"
     },
     {
       "url": "https://www.legiaodosherois.com.br/2026/keanu-reeves-volta-a-cyberpunk-em-nova-serie-da-netflix-veja-o-trailer.html",
@@ -430,67 +630,7 @@
       "topic": "Nárnia",
       "category": "Bastidores",
       "language": "pt-BR",
-      "key": "narnia:Bastidores:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/narnia-filme-trailer-bastidores-greta-gerwig-apresentacao",
-      "title": "NÁRNIA | FILME DA NETFLIX GANHA TRAILER DE BASTIDORES COM GRETA GERWIG",
-      "summary": "“Sou a maior fã dessa história que você pode imaginar e me preparei para esse filme a vida toda”, afirma a diretora em vídeo sobre…",
-      "publishedAt": "2026-12-11T14:22:09+00:00",
-      "imageUrl": "https://cdn.ome.lt/3cQXKYRFFJ_ibggzsltEolxwYgU=/1200x630/smart/filters:format(webp)/extras/conteudos/AAAAQZuwOFci0imfPXuB5ndlzfT1-Hyv0kTcqiBfEhfgxlZgpZvb5MxY8IbR5GDk6CrxpYQiPIJmafaMU9K_HTwFN7RhpLRh77BKO9aKOgyztayEEZmgFAH9UoJbZ5vyXTBv77ezFS1AzEwk_f4tzzALyLA6.webp",
-      "source": "Omelete",
-      "topic": "Nárnia",
-      "category": "Bastidores",
-      "language": "pt-BR",
-      "key": "narnia:Bastidores:2026-12-11|https://www.omelete.com.br/filmes/narnia-filme-trailer-bastidores-greta-gerwig-apresentacao"
-    },
-    {
-      "url": "https://ovicio.com.br/narnia-o-sobrinho-do-mago-ganha-trailer-de-bastidores-com-cenas-ineditas-assista/",
-      "title": "NÁRNIA: O SOBRINHO DO MAGO GANHA TRAILER DE BASTIDORES COM CENAS INÉDITAS; ASSISTA",
-      "summary": "Com participação da diretora Greta Gerwig e cenas inéditas, Nárnia: O Sobrinho do Mago ganha novo trailer de bastidores",
-      "publishedAt": "2026-12-11T14:21:18+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261211-trailer-de-narnia-o-sobrinho-do-mago.jpg",
-      "source": "O Vício",
-      "topic": "Nárnia",
-      "category": "Bastidores",
-      "language": "pt-BR",
-      "key": "narnia:Bastidores:2026-12-11|https://ovicio.com.br/narnia-o-sobrinho-do-mago-ganha-trailer-de-bastidores-com-cenas-ineditas-assista/"
-    },
-    {
-      "url": "https://cafecomnerd.com.br/fallout-terceira-temporada-teaser-liberty-prime/",
-      "title": "FALLOUT: TERCEIRA TEMPORADA GANHA TEASER COM LIBERTY PRIME",
-      "summary": "Fallout ganha teaser da terceira temporada com Liberty Prime.",
-      "publishedAt": "2026-12-11T14:09:08+00:00",
-      "imageUrl": "https://cafecomnerd.com.br/wp-content/uploads/2026/12/Fallout-terceira-temporada-ganha-com-Liberty_Prime.jfif_.webp",
-      "source": "Café com Nerd",
-      "topic": "Fallout",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "fallout:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://cinepop.com.br/fallout-3a-temporada-da-aclamada-serie-do-prime-video-ganha-teaser-e-previsao-de-estreia-779140/",
-      "title": "‘FALLOUT’: 3ª TEMPORADA DA ACLAMADA SÉRIE DO PRIME VIDEO GANHA TEASER E PREVISÃO DE ESTREIA!",
-      "summary": "O Prime Video divulgou o primeiro teaser trailer oficial da 3ª temporada de 'Fallout', aclamada série pós-apocalíptica baseada na franquia de games de mesmo nome.",
-      "publishedAt": "2026-12-11T13:15:10+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/12/fallout-1.jpg",
-      "source": "CinePOP",
-      "topic": "Fallout",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "fallout:Trailer:2026-12-11|https://cinepop.com.br/fallout-3a-temporada-da-aclamada-serie-do-prime-video-ganha-teaser-e-previsao-de-estreia-779140/"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-trailer-internacional-assistir",
-      "title": "VINGADORES: DOUTOR DESTINO | HERÓIS SE REÚNEM EM TRAILER PARA MERCADO SUL-COREANO; VEJA",
-      "summary": "Longa da Marvel estreia em 16 de dezembro no Brasil",
-      "publishedAt": "2026-12-11T12:03:47+00:00",
-      "imageUrl": "https://cdn.ome.lt/WvYBVerdEwSjNvK6WXqZQU_v1yQ=/1200x630/smart/filters:format(webp)/extras/conteudos/vinga.png",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-11|https://www.omelete.com.br/filmes/vingadores-doutor-destino-trailer-internacional-assistir"
+      "key": "narnia:Bastidores:2026-12-11|https://cinepop.com.br/narnia-o-sobrinho-do-mago-video-dos-bastidores-com-cenas-ineditas-mostra-a-paixao-de-greta-gerwig-pela-saga-779162/"
     }
   ],
   "streamingRanking": {
