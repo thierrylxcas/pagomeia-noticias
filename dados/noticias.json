@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:32:54.956890+00:00",
+  "updatedAt": "2026-12-13T02:34:37.798643+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 314,
+      "recent": 315,
       "selected": 34
     },
     {
@@ -24,7 +24,7 @@
       "ok": true,
       "read": 14,
       "recent": 14,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -40,7 +40,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Café com Nerd",
@@ -56,7 +56,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Observatório do Cinema",
@@ -70,7 +70,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 0
     },
     {
       "source": "Série Maníacos",
@@ -146,6 +146,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://ovicio.com.br/wandinha-pode-mudar-estrategia-de-lancamento-em-3a-temporada-apos-queda-de-audiencia/",
+      "title": "WANDINHA PODE MUDAR ESTRATÉGIA DE LANÇAMENTO EM 3ª TEMPORADA APÓS QUEDA DE AUDIÊNCIA",
+      "summary": "Após mudar formato de lançamento da Netflix com 2º ano, Wandinha pode descartar \"nova\" estratégia em 3ª temporada; Entenda",
+      "publishedAt": "2026-12-13T00:16:16+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-jenna-ortega-na-3a-temporada-de-wandinha.jpg",
+      "source": "O Vício",
+      "topic": "Wandinha",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "wandinha:Estreia:2026-12-12"
+    },
     {
       "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/12/resident-evil-requiem-dlc-fragments-antologia-animada-mappa-wit-studio-orange",
       "title": "RESIDENT EVIL REQUIEM GANHARÁ DLC, BEM COMO ANTOLOGIA DE CURTAS ANIMADOS PELOS ESTÚDIOS MAPPA, WIT STUDIO E ORANGE",
@@ -489,11 +501,23 @@
       "key": "godzilla:Pôster:2026-12-08|https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster"
     },
     {
+      "url": "https://www.gamevicio.com/noticias/2026/12/resident-evil-veronica-remake-2027/",
+      "title": "CAPCOM ANUNCIA RESIDENT EVIL VERONICA PARA 2027 COM TRAILER INÉDITO E CENAS DE GAMEPLAY",
+      "summary": "Capcom divulga novo trailer de Resident Evil Veronica com cenas de gameplay e confirma lançamento do jogo para o segundo semestre de 2027.",
+      "publishedAt": "2026-12-12T21:37:05+00:00",
+      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/resident-evil-veronica-remake-2027.jpg",
+      "source": "GameVicio",
+      "topic": "Resident Evil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "resident evil:Trailer:2026-12-12"
+    },
+    {
       "url": "https://www.nintendoblast.com.br/2026/12/ancestors-the-humankind-odyssey-trailer-lancamento-nintendo-switch2.html",
       "title": "ANCESTORS: THE HUMANKIND ODYSSEY RECEBE TRAILER DE LANÇAMENTO PARA SWITCH 2",
-      "summary": "A distribuidora Fictions e a desenvolvedora Panache Digital Games divulgaram o trailer de lançamento de Ancestors: The Humankind Odyssey para Nintendo Switch 2.",
+      "summary": "O jogo de sobrevivência em mundo aberto que explora a evolução humana chega ao console híbrido com novos recursos e melhorias de jogabilidade.",
       "publishedAt": "2026-12-12T13:22:30+00:00",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/s72-w640-h360-c/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/w1200-h630-p-k-no-nu/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
       "source": "Nintendo Blast",
       "topic": "A Odisseia",
       "category": "Trailer",
@@ -619,18 +643,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "cyberpunk:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://cinepop.com.br/narnia-o-sobrinho-do-mago-video-dos-bastidores-com-cenas-ineditas-mostra-a-paixao-de-greta-gerwig-pela-saga-779162/",
-      "title": "‘NÁRNIA: O SOBRINHO DO MAGO’: VÍDEO DOS BASTIDORES COM CENAS INÉDITAS MOSTRA A PAIXÃO DE GRETA GERWIG PELA SAGA",
-      "summary": "Muito em breve, os escritos de C.S.",
-      "publishedAt": "2026-12-11T14:50:43+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2024/12/imagem_2024-12-11_085239123.jpg",
-      "source": "CinePOP",
-      "topic": "Nárnia",
-      "category": "Bastidores",
-      "language": "pt-BR",
-      "key": "narnia:Bastidores:2026-12-11|https://cinepop.com.br/narnia-o-sobrinho-do-mago-video-dos-bastidores-com-cenas-ineditas-mostra-a-paixao-de-greta-gerwig-pela-saga-779162/"
     }
   ],
   "streamingRanking": {
