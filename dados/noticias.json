@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T02:34:37.798643+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-13T16:35:43.864904+00:00",
+  "availableSources": 13,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 315,
-      "selected": 34
+      "recent": 259,
+      "selected": 24
     },
     {
       "source": "CinePOP",
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 6
+      "selected": 5
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -56,7 +54,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Observatório do Cinema",
@@ -85,8 +83,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 35,
-      "selected": 8
+      "recent": 23,
+      "selected": 6
     },
     {
       "source": "Adrenaline",
@@ -99,10 +97,8 @@
     {
       "source": "Combo Infinito",
       "url": "https://www.comboinfinito.com.br/principal/feed/",
-      "ok": true,
-      "read": 10,
-      "recent": 10,
-      "selected": 2
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "source": "Nintendo Blast",
@@ -147,16 +143,16 @@
   ],
   "items": [
     {
-      "url": "https://ovicio.com.br/wandinha-pode-mudar-estrategia-de-lancamento-em-3a-temporada-apos-queda-de-audiencia/",
-      "title": "WANDINHA PODE MUDAR ESTRATÉGIA DE LANÇAMENTO EM 3ª TEMPORADA APÓS QUEDA DE AUDIÊNCIA",
-      "summary": "Após mudar formato de lançamento da Netflix com 2º ano, Wandinha pode descartar \"nova\" estratégia em 3ª temporada; Entenda",
-      "publishedAt": "2026-12-13T00:16:16+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-jenna-ortega-na-3a-temporada-de-wandinha.jpg",
-      "source": "O Vício",
-      "topic": "Wandinha",
+      "url": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-divulgacao-serie-hbo-rio-de-janeiro",
+      "title": "HARRY POTTER E A PEDRA FILOSOFAL | DIVULGAÇÃO DA SÉRIE DA HBO CHEGA AO RIO DE JANEIRO",
+      "summary": "A produção estreia em 25 de dezembro na HBO Max",
+      "publishedAt": "2026-12-13T15:13:15+00:00",
+      "imageUrl": "https://cdn.ome.lt/NZVFXEPQrFxu59Y5m6GnPZD4aPI=/1200x630/smart/filters:format(webp)/extras/conteudos/hbo_GYsz8Zm.webp",
+      "source": "Omelete",
+      "topic": "Harry Potter",
       "category": "Estreia",
       "language": "pt-BR",
-      "key": "wandinha:Estreia:2026-12-12"
+      "key": "harry potter:Estreia:2026-12-13"
     },
     {
       "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/12/resident-evil-requiem-dlc-fragments-antologia-animada-mappa-wit-studio-orange",
@@ -415,90 +411,40 @@
       "key": "avenida brasil:Primeiras imagens:2026-12-09"
     },
     {
-      "url": "https://cinepop.com.br/isabel-may-tem-retorno-confirmado-em-panico-8-778873/",
-      "title": "ISABEL MAY TEM RETORNO CONFIRMADO EM ‘PÂNICO 8’",
-      "summary": "De acordo com o Variety, Isabel May ('A Vida por um Sonho') foi confirmada no elenco da aguardada sequência 'Pânico 8'.",
-      "publishedAt": "2026-12-09T00:22:04+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/07/isabel-may-love-love.jpg",
+      "url": "https://cinepop.com.br/wishful-thinking-rom-com-surrealista-com-lewis-pullman-e-maya-hawke-ganha-trailer-confira-779293/",
+      "title": "‘WISHFUL THINKING’: ROM-COM SURREALISTA COM LEWIS PULLMAN E MAYA HAWKE GANHA TRAILER; CONFIRA!",
+      "summary": "A Sony Pictures divulgou recentemente o trailer oficial de 'Wishful Thinking', nova comédia romântica surrealista estrelada por Maya Hawke ('Jogos Vorazes') e Lewis Pullman ('Uma…",
+      "publishedAt": "2026-12-13T14:17:57+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/wishful-thinking.jpg",
       "source": "CinePOP",
-      "topic": "Pânico",
-      "category": "Elenco",
-      "key": "panico:Elenco:2026-12-08",
-      "language": "pt-BR"
+      "topic": "Jogos Vorazes",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "jogos vorazes:Trailer:2026-12-13"
     },
     {
-      "url": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
-      "title": "WARNER BROS. DEFINE NEGÓCIO DE PRIMEIRA APARÊNCIA COM O ‘BATMAN’ CINEASTA MATT REEVES E SEU 6O & IDAHO BANNER",
-      "summary": "Como \"The Batman Part II\" acelera em direção à sua data de lançamento 2028, Warner Bros.",
-      "publishedAt": "2026-12-08T23:24:31+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/1393906904.jpg?crop=269px%2C149px%2C1327px%2C744px&resize=1000%2C563",
-      "source": "Variety",
-      "topic": "Batman",
-      "category": "Estreia",
-      "key": "batman:Estreia:2026-12-08",
-      "originalTitle": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
-      "translationKey": "ffd47681101b33ed95ecfada0fffb035d6525cf0f48bc767d162070da51fc857",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/sonic-4-poster-oficial-robotinik-metal-sonic",
-      "title": "SONIC 4 GANHA PÔSTER OFICIAL COM ROBOTNIK E METAL SONIC; VEJA",
-      "summary": "Trailer oficial sai amanhã (9)",
-      "publishedAt": "2026-12-08T20:09:54+00:00",
-      "imageUrl": "https://cdn.ome.lt/5r9t7uI0kbcUwk6nM9JOu9L4pwA=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-08_170644.png",
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-mostra-thor-concedendo-mais-poderes-steve-rogers",
+      "title": "VINGADORES: DOUTOR DESTINO | NOVO TEASER MOSTRA THOR CONCEDENDO MAIS PODERES A STEVE ROGERS",
+      "summary": "O longa chega aos cinemas brasileiros em 16 de dezembro",
+      "publishedAt": "2026-12-13T14:04:50+00:00",
+      "imageUrl": "https://cdn.ome.lt/ISMJqnB86UdkCpx88_fao9y5neo=/1200x630/smart/filters:format(webp)/extras/conteudos/thor_Vyw08fj.webp",
       "source": "Omelete",
-      "topic": "Sonic",
-      "category": "Pôster",
+      "topic": "Vingadores",
+      "category": "Trailer",
       "language": "pt-BR",
-      "key": "sonic:Pôster:2026-12-08"
+      "key": "vingadores:Trailer:2026-12-13"
     },
     {
-      "url": "https://www.omelete.com.br/games/gta-6-lidera-bafta-game-awards-com-12-indicacoes",
-      "title": "GTA 6 LIDERA BAFTA GAME AWARDS COM 12 INDICAÇÕES",
-      "summary": "Premiação acontece em 14 de abril de 2027",
-      "publishedAt": "2026-12-08T19:53:58+00:00",
-      "imageUrl": "https://cdn.ome.lt/_LiAA6FDdiIexx70eRfzHFOnquQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-08_165051961.png",
-      "source": "Omelete",
-      "topic": "BAFTA",
-      "category": "Premiação",
+      "url": "https://www.gamevicio.com/noticias/2026/12/witcher-4-lady-gaga-1-milhao-wishlists/",
+      "title": "APÓS TRAILER COM LADY GAGA, THE WITCHER 4 CHEGA A 1 MILHÃO DE LISTAS DE DESEJOS EM MENOS DE 24H",
+      "summary": "The Witcher 4 chegou a 1 milhão de listas de desejos em menos de 24 horas após o trailer que apresentou Lady Gaga como governadora…",
+      "publishedAt": "2026-12-13T11:38:29+00:00",
+      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/Apos-trailer-com-Lady-Gaga-The-Witcher-4-chega-a-1-milhao-de-listas-de-desejos-em-menos-de-24H.jpg",
+      "source": "GameVicio",
+      "topic": "The Witcher",
+      "category": "Trailer",
       "language": "pt-BR",
-      "key": "bafta:Premiação:2026-12-08"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/8/godzilla-e-kong-supernova-teaser-trailer-poster",
-      "title": "FILME GODZILLA E KONG: SUPERNOVA REVELA PÔSTER E TEASER TRAILER",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-08T18:26:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Godzilla",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "godzilla:Pôster:2026-12-08"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/godzilla-e-kong-supernova-ganha-poster-com-monstro-de-armadura-e-ameaca-espacial-confira",
-      "title": "GODZILLA E KONG: SUPERNOVA GANHA PÔSTER COM MONSTRO DE ARMADURA E AMEAÇA ESPACIAL, CONFIRA",
-      "summary": "Filme chega aos cinemas em 2027",
-      "publishedAt": "2026-12-08T17:17:15+00:00",
-      "imageUrl": "https://cdn.ome.lt/UIQfk7s1WYNAsU1aecpCG1IKxsU=/1200x630/smart/filters:format(webp)/extras/conteudos/godzilla-e-kong.jpg",
-      "source": "Omelete",
-      "topic": "Godzilla",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "godzilla:Pôster:2026-12-08|https://www.omelete.com.br/filmes/godzilla-e-kong-supernova-ganha-poster-com-monstro-de-armadura-e-ameaca-espacial-confira"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster",
-      "title": "GODZILLA MINUS ZERO | VERSÃO EM PRETO E BRANCO GANHA DATA NOS CINEMAS BRASILEIROS; VEJA PÔSTER",
-      "summary": "Sato Company leva às telonas Godzilla Minus Zero/Minus Color, um dia antes do lançamento global",
-      "publishedAt": "2026-12-08T14:55:23+00:00",
-      "imageUrl": "https://cdn.ome.lt/1VhwOT3cjrr02Svzz3o1e3Z1SrQ=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-08T120230.778.webp",
-      "source": "Omelete",
-      "topic": "Godzilla",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "godzilla:Pôster:2026-12-08|https://www.omelete.com.br/filmes/godzilla-minus-zero-versao-preto-e-branco-data-brasil-poster"
+      "key": "the witcher:Trailer:2026-12-13"
     },
     {
       "url": "https://www.gamevicio.com/noticias/2026/12/resident-evil-veronica-remake-2027/",
@@ -607,42 +553,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "vingadores:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/kingdom-hearts-4-trailer-mansao-mal-assombrada-zootopia-vincent-valentine-final-fantasy-7-trailer",
-      "title": "KINGDOM HEARTS IV DESTACA MUNDOS DE MANSÃO MAL-ASSOMBRADA E ZOOTOPIA EM NOVO TRAILER",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-11T16:13:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Final Fantasy",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "final fantasy:Trailer:2026-12-11|https://crunchyroll.com/pt-br/news/latest/2026/12/11/kingdom-hearts-4-trailer-mansao-mal-assombrada-zootopia-vincent-valentine-final-fantasy-7-trailer"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/street-fighter-6-tifa-final-fantasy-7-trailer-gameplay-data",
-      "title": "TIFA, DE FINAL FANTASY VII, GANHA TRAILER DE GAMEPLAY EM STREET FIGHTER 6",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-11T15:27:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Final Fantasy",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "final fantasy:Trailer:2026-12-11|https://crunchyroll.com/pt-br/news/latest/2026/12/11/street-fighter-6-tifa-final-fantasy-7-trailer-gameplay-data"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/keanu-reeves-volta-a-cyberpunk-em-nova-serie-da-netflix-veja-o-trailer.html",
-      "title": "KEANU REEVES VOLTA A CYBERPUNK EM NOVA SÉRIE DA NETFLIX; VEJA O TRAILER",
-      "summary": "Johnny Silverhand volta aos palcos antes dos eventos do jogo",
-      "publishedAt": "2026-12-11T15:02:45+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_BRl9d40AxzC6-e1797000255901.png.webp",
-      "source": "Legião dos Heróis",
-      "topic": "Cyberpunk",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "cyberpunk:Trailer:2026-12-11"
     }
   ],
   "streamingRanking": {
