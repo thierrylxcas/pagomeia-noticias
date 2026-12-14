@@ -13,7 +13,7 @@ from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as XML
 
-from curadoria import CATEGORIAS_DE_VIDEO, classificar, normalizar, tema_da_materia
+from curadoria import CATEGORIAS_DE_VIDEO, PAUTAS_NACIONAIS, classificar, normalizar, tema_da_materia
 from traducao import Tradutor
 
 
@@ -295,7 +295,10 @@ def priorizar_cards(itens):
     recentes = sorted(itens, key=lambda item: item["publishedAt"], reverse=True)
     cards = [item for item in recentes if item["category"] not in CATEGORIAS_DE_VIDEO]
     videos = [item for item in recentes if item["category"] in CATEGORIAS_DE_VIDEO]
-    return [*cards, *videos[:12]][:LIMITE_DA_FILA]
+    nacionais = [item for item in videos if item["topic"] in PAUTAS_NACIONAIS][:3]
+    urls_nacionais = {item["url"] for item in nacionais}
+    demais = [item for item in videos if item["url"] not in urls_nacionais]
+    return [*cards[:LIMITE_DA_FILA-len(nacionais)], *nacionais, *demais[:12-len(nacionais)]][:LIMITE_DA_FILA]
 
 
 def montar_fila(resultados, agora, anteriores=()):

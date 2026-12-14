@@ -1,6 +1,12 @@
 import re
 import unicodedata
 
+TEMAS_NACIONAIS = [
+    ("Marta", r"^marta\s*[|:–—](?=.*\b(?:filme|longa|trailer|cinebiografia|serie|documentario|poster|elenco|filmagens)\b)|\b(?:cinebiografia|filme|longa|documentario) (?:de |da |sobre a? ?|sobre )?(?:a jogadora )?marta\b|\bmarta\b.{0,80}\b(?:cinebiografia|rainha do futebol)\b"),
+    ("Cinema brasileiro", r"\b(?:filme|longa(?:.metragem)?|serie|documentario|cinebiografia|animacao|producao)\s+(?:original\s+)?(?:brasileir[oa]|nacional)\b|\b(?:filme|longa|serie|documentario|cinebiografia|animacao)\b.{0,80}\b(?:globo filmes|globoplay original|netflix brasil|cinema brasileiro|audiovisual brasileiro)\b|\b(?:globo filmes|globoplay original|netflix brasil|cinema brasileiro|audiovisual brasileiro)\b.{0,80}\b(?:filme|longa|serie|documentario|cinebiografia|animacao)\b"),
+]
+PAUTAS_NACIONAIS = {nome for nome, _ in TEMAS_NACIONAIS}
+
 TEMAS = [
     ("Aranhaverso 3", r"aranhaverso|spider.verse|spider.man.*beyond"),
     ("Homem-Aranha", r"homem.aranha|spider.man"),
@@ -92,7 +98,7 @@ EVENTOS_PARA_CARD = [
     ("Produção", r"\bpausa (?:o |a |as )?(?:filme|serie|producao|filmagens?)|\bpausa\b.{0,30}\b(?:avatar|producao|filmagens)\b|\b(?:producao|filmagens?)\b.{0,30}\b(?:pausad[oa]s?|suspens[oa]s?|congelad[oa]s?|paralisad[oa]s?)\b|\b(?:pausad[oa]s?|suspens[oa]s?|congelad[oa]s?|paralisad[oa]s?)\b|\b(?:put on hold|production paused|production suspended|filming halted|shelves)\b"),
     ("Filmagens", r"inicia (?:as )?filmagens|comecam (?:as )?filmagens|encerra (?:as )?filmagens|filmagens (?:comecam|terminam|encerradas|finalizadas)|gravacoes .*finalizadas|sendo rodad[oa]|starts filming|begins filming|wraps filming|production wraps"),
     ("Estreia", r"data (?:de|da|para) (?:a )?estreia|data de lancamento|sets .*release date|sets .*premiere|estreia em (?:\d|janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)|chega (?:aos cinemas|ao streaming) (?:em|no dia)|release date announced|adiad[oa]s?|\bdelayed\b"),
-    ("Anúncio", r"sequencia confirmada|novo filme confirmado|ganha (?:um )?novo filme|ganha (?:uma )?sequencia|ganha (?:um )?(?:jogo|filme|serie) propri[oa]|greenlit|gets a sequel|producao confirmada|vai ganhar (?:uma )?sequencia|(?:filme|serie|sequencia|remake|remaster|spin.off) .{0,20}em desenvolvimento|encomenda (?:um |uma )?(?:filme|serie|nova temporada)|(?:anuncia|confirma) .{0,45}(?:remake|remaster|spin.off|novo filme|nova serie|nova temporada)|(?:remake|remaster|spin.off|nova temporada) .{0,25}(?:confirmad[oa]|anunciad[oa])"),
+    ("Anúncio", r"sequencia confirmada|novo filme confirmado|ganha (?:um )?novo filme|ganha (?:uma )?sequencia|ganha (?:um )?(?:jogo|filme|serie) propri[oa]|greenlit|gets a sequel|producao confirmada|vai ganhar (?:uma )?sequencia|(?:filme|serie|sequencia|remake|remaster|spin.off) .{0,20}em desenvolvimento|encomenda (?:um |uma )?(?:filme|serie|nova temporada)|(?:anuncia|confirma|revela) .{0,45}(?:remake|remaster|spin.off|novo filme|nova serie|nova temporada)|(?:remake|remaster|spin.off|nova temporada) .{0,25}(?:confirmad[oa]|anunciad[oa])"),
 ]
 EVENTOS_DE_VIDEO = [
     ("Bastidores", r"(?:video|teaser|trailer|previa|making.of)\b.{0,36}\bbastidores\b|\bbastidores\b.{0,32}\b(?:video|teaser|trailer|previa)\b|behind.the.scenes (?:video|featurette)|\bfeaturette\b"),
@@ -122,7 +128,7 @@ def normalizar(texto):
 
 def tema_da_materia(titulo):
     texto = normalizar(titulo)
-    return next((nome for nome, padrao in PREMIOS + TEMAS if re.search(padrao, texto)), None)
+    return next((nome for nome, padrao in PREMIOS + TEMAS_NACIONAIS + TEMAS if re.search(padrao, texto)), None)
 
 
 def classificar(titulo, resumo=""):
