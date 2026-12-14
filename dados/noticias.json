@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:35:43.864904+00:00",
+  "updatedAt": "2026-12-14T01:17:24.210887+00:00",
   "availableSources": 13,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 259,
-      "selected": 24
+      "recent": 276,
+      "selected": 29
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 5
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -45,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 8,
+      "recent": 9,
       "selected": 2
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Observatório do Cinema",
@@ -68,7 +68,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 0
+      "selected": 2
     },
     {
       "source": "Série Maníacos",
@@ -83,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 23,
+      "recent": 26,
       "selected": 6
     },
     {
@@ -92,7 +92,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "Combo Infinito",
@@ -142,6 +142,30 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/marta-cinebiografia-poster-oficial",
+      "title": "MARTA | CINEBIOGRAFIA DA RAINHA DO FUTEBOL GANHA PÔSTER OFICIAL",
+      "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
+      "publishedAt": "2026-12-13T21:32:01+00:00",
+      "imageUrl": "https://cdn.ome.lt/xc8k3drigiXQ0LMbGAv5sTJ6bOg=/1200x630/smart/filters:format(webp)/extras/conteudos/images_1_BWqM65X.webp",
+      "source": "Omelete",
+      "topic": "Marta",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "marta:Pôster:2026-12-13"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-maior-bilheteria-pre-venda-estreia-historia-eua",
+      "title": "VINGADORES: DOUTOR DESTINO TEM MAIOR BILHETERIA DE PRÉ-VENDA DE ESTREIA DA HISTÓRIA DOS ESTADOS UNIDOS",
+      "summary": "O longa chega aos cinemas brasileiros em 16 de dezembro",
+      "publishedAt": "2026-12-13T18:19:36+00:00",
+      "imageUrl": "https://cdn.ome.lt/fh6GAGS9rNOfWO8ap9W8PT9IFzs=/1200x630/smart/filters:format(webp)/extras/conteudos/doom_sSdatt5.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "vingadores:Bilheteria:2026-12-13"
+    },
     {
       "url": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-divulgacao-serie-hbo-rio-de-janeiro",
       "title": "HARRY POTTER E A PEDRA FILOSOFAL | DIVULGAÇÃO DA SÉRIE DA HBO CHEGA AO RIO DE JANEIRO",
@@ -411,6 +435,78 @@
       "key": "avenida brasil:Primeiras imagens:2026-12-09"
     },
     {
+      "url": "https://pipocamoderna.com.br/2026/12/marta-trailer-oficial/",
+      "title": "TRAILER DE MARTA DESTACA LUTA DA JOGADORA CONTRA PRECONCEITO NO FUTEBOL",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-13T23:29:48+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Marta-o-filme.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "Marta",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "marta:Trailer:2026-12-13"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado",
+      "title": "MARTA | ALICE CARVALHO É RAINHA DO FUTEBOL EM TRAILER DA CINEBIOGRAFIA, ASSISTA",
+      "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
+      "publishedAt": "2026-12-13T21:55:55+00:00",
+      "imageUrl": "https://cdn.ome.lt/tCUYpWiU5OKJG5e2psmpAcYD7cQ=/1200x630/smart/filters:format(webp)/extras/conteudos/marta_wcqK7hP.webp",
+      "source": "Omelete",
+      "topic": "Marta",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "marta:Trailer:2026-12-13|https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/marta-alice-carvalho-divulga-quando-saira-trailer-cinebiografia",
+      "title": "MARTA | ALICE CARVALHO DIVULGA QUANDO SAIRÁ TRAILER DA CINEBIOGRAFIA DA RAINHA DO FUTEBOL MUNDIAL",
+      "summary": "A atriz interpreta a jogadora de futebol brasileira no longa",
+      "publishedAt": "2026-12-12T17:05:37+00:00",
+      "imageUrl": "https://cdn.ome.lt/BniJ-yeVs-20w0wAW-3arx-JbCA=/1200x630/smart/filters:format(webp)/extras/conteudos/marta.webp",
+      "source": "Omelete",
+      "topic": "Marta",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "marta:Trailer:2026-12-12"
+    },
+    {
+      "url": "https://pipocamoderna.com.br/2026/12/fortnite-magneto-doutor-destino/",
+      "title": "VINGADORES CHEGAM AO FORTNITE EM TEASER DO CONFRONTO ENTRE MAGNETO E DOUTOR DESTINO",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-14T00:07:30+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Robert-Downey-Jr-Doctor-Doom-Fortnite-Avengers-Doomsday.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-13"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/fortnite-divulga-teaser-colaboracao-oficial-vingadores-doutor-destino",
+      "title": "FORTNITE DIVULGA TEASER OFICIAL DA COLABORAÇÃO COM VINGADORES: DOUTOR DESTINO",
+      "summary": "O vídeo conta com a presença de Robert Downey Jr.",
+      "publishedAt": "2026-12-13T18:46:04+00:00",
+      "imageUrl": "https://cdn.ome.lt/Wenm9t-43vyVZsbAlI2iOTd03uE=/1200x630/smart/filters:format(webp)/extras/conteudos/fortnite_ja2WxcB.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-13|https://www.omelete.com.br/games/fortnite-divulga-teaser-colaboracao-oficial-vingadores-doutor-destino"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/suposto-teaser-fortnite-vingadores-doutor-destino",
+      "title": "SUPOSTO TEASER DA COLABORAÇÃO ENTRE VINGADORES: DOUTOR DESTINO E FORTNITE SURGE NA WEB",
+      "summary": "Ainda não há confirmação oficial da collab",
+      "publishedAt": "2026-12-13T18:29:56+00:00",
+      "imageUrl": "https://cdn.ome.lt/aObsp38Pbe8FH4HkI4KpwAwgSo8=/1200x630/smart/filters:format(webp)/extras/conteudos/latveria_ARLV3kV.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-13|https://www.omelete.com.br/games/suposto-teaser-fortnite-vingadores-doutor-destino"
+    },
+    {
       "url": "https://cinepop.com.br/wishful-thinking-rom-com-surrealista-com-lewis-pullman-e-maya-hawke-ganha-trailer-confira-779293/",
       "title": "‘WISHFUL THINKING’: ROM-COM SURREALISTA COM LEWIS PULLMAN E MAYA HAWKE GANHA TRAILER; CONFIRA!",
       "summary": "A Sony Pictures divulgou recentemente o trailer oficial de 'Wishful Thinking', nova comédia romântica surrealista estrelada por Maya Hawke ('Jogos Vorazes') e Lewis Pullman ('Uma…",
@@ -432,7 +528,7 @@
       "topic": "Vingadores",
       "category": "Trailer",
       "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-13"
+      "key": "vingadores:Trailer:2026-12-13|https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-mostra-thor-concedendo-mais-poderes-steve-rogers"
     },
     {
       "url": "https://www.gamevicio.com/noticias/2026/12/witcher-4-lady-gaga-1-milhao-wishlists/",
@@ -461,9 +557,9 @@
     {
       "url": "https://www.nintendoblast.com.br/2026/12/ancestors-the-humankind-odyssey-trailer-lancamento-nintendo-switch2.html",
       "title": "ANCESTORS: THE HUMANKIND ODYSSEY RECEBE TRAILER DE LANÇAMENTO PARA SWITCH 2",
-      "summary": "O jogo de sobrevivência em mundo aberto que explora a evolução humana chega ao console híbrido com novos recursos e melhorias de jogabilidade.",
+      "summary": "A distribuidora Fictions e a desenvolvedora Panache Digital Games divulgaram o trailer de lançamento de Ancestors: The Humankind Odyssey para Nintendo Switch 2.",
       "publishedAt": "2026-12-12T13:22:30+00:00",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/w1200-h630-p-k-no-nu/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/s72-w640-h360-c/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
       "source": "Nintendo Blast",
       "topic": "A Odisseia",
       "category": "Trailer",
@@ -481,78 +577,6 @@
       "category": "Bastidores",
       "language": "pt-BR",
       "key": "the witcher:Bastidores:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/sonic-4-quebra-recorde-visualizacoes-trailer-mais-assistido-da-historia-adaptacoes-jogos",
-      "title": "SONIC 4 QUEBRA RECORDE DE VISUALIZAÇÕES COM TRAILER MAIS ASSISTIDO DA HISTÓRIA DE ADAPTAÇÕES DE GAMES",
-      "summary": "Vídeo alcançou 161 milhões de visualizações em 24 horas, tornando-se o maior lançamento da franquia",
-      "publishedAt": "2026-12-11T23:50:55+00:00",
-      "imageUrl": "https://cdn.ome.lt/nowsKypsLkkVENvJ8GfmfrT3Bgg=/1200x630/smart/filters:format(webp)/extras/conteudos/sonic-2.webp",
-      "source": "Omelete",
-      "topic": "Sonic",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "sonic:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://cinepop.com.br/novo-trailer-do-remake-de-resident-evil-code-veronica-promete-resgatar-clima-de-terror-dos-jogos-confira-779215/",
-      "title": "NOVO TRAILER DO REMAKE DE ‘RESIDENT EVIL – CODE: VERONICA’ PROMETE RESGATAR CLIMA DE TERROR DOS JOGOS; CONFIRA!",
-      "summary": "A Capcom divulgou o novo trailer aguardado remake do jogo 'Resident Evil – Code: Veronica', intitulado 'Resident Evil Veronica'.",
-      "publishedAt": "2026-12-11T23:03:33+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/Resident-Evil-Veronica.jpg",
-      "source": "CinePOP",
-      "topic": "Resident Evil",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "resident evil:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://cinepop.com.br/resident-evil-nova-serie-animada-antologica-promete-expandir-o-universo-do-jogos-confira-o-trailer-779210/",
-      "title": "‘RESIDENT EVIL’: NOVA SÉRIE ANIMADA ANTOLÓGICA PROMETE EXPANDIR O UNIVERSO DOS JOGOS; CONFIRA O TRAILER!",
-      "summary": "A Capcom divulgou o primeiro trailer de 'Resident Evil Fragments', série animada antológica que promete expandir o universo dos jogos.",
-      "publishedAt": "2026-12-11T22:47:30+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/04/resident-evil.webp",
-      "source": "CinePOP",
-      "topic": "Resident Evil",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "resident evil:Trailer:2026-12-11|https://cinepop.com.br/resident-evil-nova-serie-animada-antologica-promete-expandir-o-universo-do-jogos-confira-o-trailer-779210/"
-    },
-    {
-      "url": "https://seriemaniacos.tv/netflix-e-sony-pictures-divulgam-video-de-bastidores-para-narnia-o-sobrinho-do-mago/",
-      "title": "NETFLIX E SONY PICTURES DIVULGAM VÍDEO DE BASTIDORES PARA ‘NÁRNIA: O SOBRINHO DO MAGO’",
-      "summary": "A Netflix e Sony Pictures divulgaram um vídeo de bastidores de Nárnia: O Sobrinho do Mago, nova adaptação do clássico As Crônicas de Nárnia.",
-      "publishedAt": "2026-12-11T20:28:25+00:00",
-      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/asdad.jpg",
-      "source": "Série Maníacos",
-      "topic": "Nárnia",
-      "category": "Bastidores",
-      "language": "pt-BR",
-      "key": "narnia:Bastidores:2026-12-11"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/final-fantasy-7-revelation-game-awards-2026-trailer",
-      "title": "FINAL FANTASY VII REVELATION LUTA PELO PLANETA EM NOVO TRAILER",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-11T19:05:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Final Fantasy",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "final fantasy:Trailer:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-musica-mf-doom",
-      "title": "VINGADORES: DOUTOR DESTINO GANHA NOVO TEASER COM MÚSICA DE MF DOOM",
-      "summary": "Rapper, que construiu sua persona inspirada em Doutor Destino, ganha homenagem no filme",
-      "publishedAt": "2026-12-11T17:42:09+00:00",
-      "imageUrl": "https://cdn.ome.lt/ncMjnzK3oaGNwfKLQqXtzO7Hk-Q=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-11T144000.341_mpXo6cj.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-11"
     }
   ],
   "streamingRanking": {
