@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:19:11.484573+00:00",
+  "updatedAt": "2026-12-14T06:44:10.699287+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 276,
-      "selected": 28
+      "recent": 223,
+      "selected": 21
     },
     {
       "source": "CinePOP",
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -47,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 9,
+      "recent": 8,
       "selected": 2
     },
     {
@@ -77,16 +75,16 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 10,
-      "selected": 2
+      "recent": 6,
+      "selected": 1
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 26,
-      "selected": 6
+      "recent": 22,
+      "selected": 5
     },
     {
       "source": "Adrenaline",
@@ -99,8 +97,10 @@
     {
       "source": "Combo Infinito",
       "url": "https://www.comboinfinito.com.br/principal/feed/",
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 2
     },
     {
       "source": "Nintendo Blast",
@@ -399,56 +399,6 @@
       "key": "the game awards:Premiação:2026-12-10"
     },
     {
-      "url": "https://www.omelete.com.br/games/resident-evil-requiem-dlc-trailer-e-data-de-lancamento",
-      "title": "RESIDENT EVIL REQUIEM | DLC GANHA TRAILER E DATA DE LANÇAMENTO",
-      "summary": "Conteúdo extra finalmente foi detalhado durante The Game Awards 2026",
-      "publishedAt": "2026-12-10T02:29:34+00:00",
-      "imageUrl": "https://cdn.ome.lt/1V0Fab2U4rv-4RhD3ZFZ6NnU9SQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-09_162623334.png",
-      "source": "Omelete",
-      "topic": "Resident Evil",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "resident evil:Estreia:2026-12-09"
-    },
-    {
-      "url": "https://variety.com/feature/2027-oscars-best-sound-predictions-1236878519/",
-      "title": "PREDIÇÕES OSCAR: MELHOR SOM — MÚSICA, GUERRA E ESPETÁCULOS DE BIG-SCREEN VIE FOR SHORTLIST SPOTS",
-      "summary": "2027 Oscars Melhores Predições Sonoras incluem \"Dune: Parte Três\", \"The Odyssey\", \"Projeto Ave Maria\", \"Behemoth!\", \"Michael\" e muito mais.",
-      "publishedAt": "2026-12-10T00:45:00+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/04/Rocky-Project-Hail-Mary.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "key": "oscar:Premiação:2026-12-09",
-      "originalTitle": "Oscar Predictions: Best Sound — Music, War and Big-Screen Spectacles Vie for Shortlist Spots",
-      "translationKey": "46fa869845898e7062043861dfe4b7e9b523018e668ed06e2d573750944d7d1e",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://cinepop.com.br/com-carinho-kitty-conquista-seis-indicacoes-ao-childrens-emmy-awards-778944/",
-      "title": "‘COM CARINHO, KITTY’ CONQUISTA SEIS INDICAÇÕES AO CHILDREN’S EMMY AWARDS",
-      "summary": "A 3ª temporada de 'Com Carinho, Kitty', adorada série derivada da franquia 'Para Todos os Garotos', marcou presença na lista de indicados à próxima edição…",
-      "publishedAt": "2026-12-09T16:36:26+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/03/com-carinho-kitty.jpg",
-      "source": "CinePOP",
-      "topic": "Emmy",
-      "category": "Premiação",
-      "key": "emmy:Premiação:2026-12-09",
-      "language": "pt-BR"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeira-imagem-de-mel-maia-como-jussiele-confira",
-      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRA IMAGEM DE MEL MAIA COMO JUSSIELE, CONFIRA",
-      "summary": "Novela estreia em janeiro na Globo",
-      "publishedAt": "2026-12-09T15:47:15+00:00",
-      "imageUrl": "https://cdn.ome.lt/UW8Aqe4w_pduXoX_GSIADsGKLf8=/1200x630/smart/filters:format(webp)/extras/conteudos/avenida-brasil-2.png",
-      "source": "Omelete",
-      "topic": "Avenida Brasil",
-      "category": "Primeiras imagens",
-      "language": "pt-BR",
-      "key": "avenida brasil:Primeiras imagens:2026-12-09"
-    },
-    {
       "url": "https://pipocamoderna.com.br/2026/12/marta-trailer-oficial/",
       "title": "TRAILER DE MARTA DESTACA LUTA DA JOGADORA CONTRA PRECONCEITO NO FUTEBOL",
       "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
@@ -474,7 +424,7 @@
     },
     {
       "url": "https://pipocamoderna.com.br/2026/12/fortnite-magneto-doutor-destino/",
-      "title": "VINGADORES CHEGAM AO FORTNITE EM TEASER DO CONFRONTO ENTRE MAGNETO E DOUTOR DESTINO",
+      "title": "VINGADORES CHEGAM AO FORTNITE COM TEASER DO CONFRONTO ENTRE MAGNETO E DOUTOR DESTINO",
       "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
       "publishedAt": "2026-12-14T00:07:30+00:00",
       "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Robert-Downey-Jr-Doctor-Doom-Fortnite-Avengers-Doomsday.jpg",
