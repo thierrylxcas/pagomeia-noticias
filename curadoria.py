@@ -118,7 +118,7 @@ RESULTADOS = re.compile(r"shortlist|indicad[oa]s|indicacoes|nominees?|nomination
 TRAILER_FUTURO = re.compile(
     r"data (?:para|d[oae]) .*trailer|trailer (?:chega|sai) (?:em|na|no|dia|hoje|amanha)|deve ganhar trailer|"
     r"trailer (?:amanha|segunda|coming|date|tomorrow)|"
-    r"trailer (?:sera|vai ser) (?:divulgado|lancado|exibido)|expects? .*trailer|amanha (?:sai|chega) (?:o |um )?(?:trailer|teaser)"
+    r"trailer (?:sera|vai ser) (?:divulgado|lancado|exibido)|expects? .*trailer|amanha (?:sai|chega) (?:o |um )?(?:trailer|teaser)|quando (?:sai|saira|chega|chegara|estreia) (?:o |um )?(?:trailer|teaser)"
 )
 
 
