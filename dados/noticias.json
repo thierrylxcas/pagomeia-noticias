@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T01:17:24.210887+00:00",
-  "availableSources": 13,
+  "updatedAt": "2026-12-14T01:19:11.484573+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
@@ -8,7 +8,7 @@
       "ok": true,
       "read": 1000,
       "recent": 276,
-      "selected": 29
+      "selected": 28
     },
     {
       "source": "CinePOP",
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -165,6 +167,18 @@
       "category": "Bilheteria",
       "language": "pt-BR",
       "key": "vingadores:Bilheteria:2026-12-13"
+    },
+    {
+      "url": "https://ovicio.com.br/godzilla-minus-zero-quebra-recorde-de-bilheteria-nos-eua/",
+      "title": "GODZILLA MINUS ZERO QUEBRA RECORDE DE BILHETERIA NOS EUA",
+      "summary": "Godzilla Minus Zero superou Godzilla Minus One para se tornar a maior bilheteria de uma produção japonesa em live-action nos Estados Unidos",
+      "publishedAt": "2026-12-13T17:38:04+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261213-godzilla-minus-zero-sequencia-de-minus-one-estreia-nos-cinemas.webp",
+      "source": "O Vício",
+      "topic": "Godzilla",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "godzilla:Bilheteria:2026-12-13"
     },
     {
       "url": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-divulgacao-serie-hbo-rio-de-janeiro",
@@ -459,18 +473,6 @@
       "key": "marta:Trailer:2026-12-13|https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado"
     },
     {
-      "url": "https://www.omelete.com.br/filmes/marta-alice-carvalho-divulga-quando-saira-trailer-cinebiografia",
-      "title": "MARTA | ALICE CARVALHO DIVULGA QUANDO SAIRÁ TRAILER DA CINEBIOGRAFIA DA RAINHA DO FUTEBOL MUNDIAL",
-      "summary": "A atriz interpreta a jogadora de futebol brasileira no longa",
-      "publishedAt": "2026-12-12T17:05:37+00:00",
-      "imageUrl": "https://cdn.ome.lt/BniJ-yeVs-20w0wAW-3arx-JbCA=/1200x630/smart/filters:format(webp)/extras/conteudos/marta.webp",
-      "source": "Omelete",
-      "topic": "Marta",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "marta:Trailer:2026-12-12"
-    },
-    {
       "url": "https://pipocamoderna.com.br/2026/12/fortnite-magneto-doutor-destino/",
       "title": "VINGADORES CHEGAM AO FORTNITE EM TEASER DO CONFRONTO ENTRE MAGNETO E DOUTOR DESTINO",
       "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
@@ -557,9 +559,9 @@
     {
       "url": "https://www.nintendoblast.com.br/2026/12/ancestors-the-humankind-odyssey-trailer-lancamento-nintendo-switch2.html",
       "title": "ANCESTORS: THE HUMANKIND ODYSSEY RECEBE TRAILER DE LANÇAMENTO PARA SWITCH 2",
-      "summary": "A distribuidora Fictions e a desenvolvedora Panache Digital Games divulgaram o trailer de lançamento de Ancestors: The Humankind Odyssey para Nintendo Switch 2.",
+      "summary": "O jogo de sobrevivência em mundo aberto que explora a evolução humana chega ao console híbrido com novos recursos e melhorias de jogabilidade.",
       "publishedAt": "2026-12-12T13:22:30+00:00",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/s72-w640-h360-c/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/w1200-h630-p-k-no-nu/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
       "source": "Nintendo Blast",
       "topic": "A Odisseia",
       "category": "Trailer",
@@ -577,6 +579,18 @@
       "category": "Bastidores",
       "language": "pt-BR",
       "key": "the witcher:Bastidores:2026-12-11"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/sonic-4-quebra-recorde-visualizacoes-trailer-mais-assistido-da-historia-adaptacoes-jogos",
+      "title": "SONIC 4 QUEBRA RECORDE DE VISUALIZAÇÕES COM TRAILER MAIS ASSISTIDO DA HISTÓRIA DE ADAPTAÇÕES DE GAMES",
+      "summary": "Vídeo alcançou 161 milhões de visualizações em 24 horas, tornando-se o maior lançamento da franquia",
+      "publishedAt": "2026-12-11T23:50:55+00:00",
+      "imageUrl": "https://cdn.ome.lt/nowsKypsLkkVENvJ8GfmfrT3Bgg=/1200x630/smart/filters:format(webp)/extras/conteudos/sonic-2.webp",
+      "source": "Omelete",
+      "topic": "Sonic",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "sonic:Trailer:2026-12-11"
     }
   ],
   "streamingRanking": {
