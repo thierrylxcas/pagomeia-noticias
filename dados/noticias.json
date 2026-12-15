@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-14T06:44:10.699287+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-15T02:47:46.623083+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 223,
-      "selected": 21
+      "recent": 269,
+      "selected": 24
     },
     {
       "source": "CinePOP",
@@ -16,21 +16,23 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 2
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 40,
-      "recent": 4,
-      "selected": 2
+      "recent": 5,
+      "selected": 3
     },
     {
       "source": "Legião dos Heróis",
@@ -38,15 +40,15 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 2
     },
     {
       "source": "Café com Nerd",
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 8,
-      "selected": 2
+      "recent": 10,
+      "selected": 3
     },
     {
       "source": "GameVicio",
@@ -54,7 +56,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Observatório do Cinema",
@@ -68,7 +70,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "Série Maníacos",
@@ -83,8 +85,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 22,
-      "selected": 5
+      "recent": 30,
+      "selected": 6
     },
     {
       "source": "Adrenaline",
@@ -92,7 +94,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Combo Infinito",
@@ -100,7 +102,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Nintendo Blast",
@@ -108,7 +110,7 @@
       "ok": true,
       "read": 25,
       "recent": 25,
-      "selected": 5
+      "selected": 3
     },
     {
       "source": "Deadline",
@@ -124,7 +126,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -132,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -140,10 +142,110 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/series-tv/crystal-lake-e-renovada-para-segunda-temporada-veja-video",
+      "title": "CRYSTAL LAKE É RENOVADA PARA SEGUNDA TEMPORADA; VEJA VÍDEO",
+      "summary": "Série da Peacock com Linda Cardellini como Pam Voorhees ganha novo ano após estreia recorde no streaming",
+      "publishedAt": "2026-12-14T23:27:16+00:00",
+      "imageUrl": "https://cdn.ome.lt/4FDDXcghxhMUzRXoHOw3ne_6ALM=/1200x630/smart/filters:format(webp)/extras/conteudos/Crystal-Lake-serie-derivada-de-S.webp",
+      "source": "Omelete",
+      "topic": "Crystal Lake",
+      "category": "Renovação",
+      "language": "pt-BR",
+      "key": "crystal lake:Renovação:2026-12-14"
+    },
+    {
+      "url": "https://cinepop.com.br/crystal-lake-serie-baseada-no-terror-sexta-feira-13-e-renovada-para-a-2a-temporada-779495/",
+      "title": "‘CRYSTAL LAKE’: SÉRIE BASEADA NO TERROR ‘SEXTA-FEIRA 13’ É RENOVADA PARA A 2ª TEMPORADA",
+      "summary": "O Peacock renovou oficialmente a série 'Crystal Lake', que serve de pré-sequência ao clássico 'Sexta-Feira 13', para a 2ª temporada.",
+      "publishedAt": "2026-12-14T23:13:58+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/crystal-lake.webp",
+      "source": "CinePOP",
+      "topic": "Crystal Lake",
+      "category": "Renovação",
+      "language": "pt-BR",
+      "key": "crystal lake:Renovação:2026-12-14|https://cinepop.com.br/crystal-lake-serie-baseada-no-terror-sexta-feira-13-e-renovada-para-a-2a-temporada-779495/"
+    },
+    {
+      "url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
+      "title": "«LAGO DE CRISTAL» RENOVADO PARA A 2A TEMPORADA NO PAVÃO",
+      "summary": "Linda Cardellini-led 'Crystal Lake' vai voltar para uma segunda temporada em Peacock.",
+      "publishedAt": "2026-12-14T22:30:00+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/10/NUP_207978_01144_264d6a.jpg?w=1000",
+      "source": "Deadline",
+      "topic": "Crystal Lake",
+      "category": "Renovação",
+      "originalTitle": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+      "translationKey": "ee5418c59322927eda9e7dfd39f094e8539fec0d465fe0b27b2194bee7009d2d",
+      "language": "pt-BR",
+      "key": "crystal lake:Renovação:2026-12-14|https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
+    },
+    {
+      "url": "https://ovicio.com.br/kevin-feige-confia-no-cronograma-atual-de-vingadores-guerras-secretas/",
+      "title": "KEVIN FEIGE CONFIA NO CRONOGRAMA ATUAL DE VINGADORES: GUERRAS SECRETAS",
+      "summary": "Chefe da Marvel Studios, Kevin Feige mostrou confiança no atual cronograma de Vingadores: Guerras Secretas",
+      "publishedAt": "2026-12-14T21:58:23+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2025/11/20251112-20251028-avengers-secret-wars.webp",
+      "source": "O Vício",
+      "topic": "Vingadores",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "vingadores:Estreia:2026-12-14"
+    },
+    {
+      "url": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
+      "title": "PREDIÇÕES DA LISTA DE OSCARS: ‘THE ODYSSEY’ E ‘LA BOLA NEGRA’ ESTÃO DISPOSTAS A LIDERAR COMO TAYLOR SWIFT E SAOIRSE RONAN VIE POR PONTOS",
+      "summary": "Variety prevê a 2027 Oscars shortlists em todas as 12 categorias, da partitura original e música para efeitos visuais, característica internacional e os shorts.",
+      "publishedAt": "2026-12-14T20:43:10+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Oscars-shortlist.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
+      "translationKey": "8143a18fff0d29854178783b4a483ca820c0c7c9ea698731d2a990f2f65e094b",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-14"
+    },
+    {
+      "url": "https://www.comboinfinito.com.br/principal/the-witcher-4-lady-gaga-aurelia-vanderhoff-escolha/",
+      "title": "THE WITCHER 4: CD PROJEKT RED EXPLICA ESCOLHA DE LADY GAGA PARA O RPG",
+      "summary": "The Witcher 4 terá Lady Gaga como Aurelia Vanderhoff, personagem cuja personalidade e passado prometem estabelecer uma conexão com Ciri.",
+      "publishedAt": "2026-12-14T19:23:48+00:00",
+      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2026/12/the-witcher-4-1200x628.jpg",
+      "source": "Combo Infinito",
+      "topic": "The Witcher",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "the witcher:Elenco:2026-12-14"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/seu-amigao-da-vizinhanca-homem-aranha-2a-temporada-trailer-data",
+      "title": "SEU AMIGÃO DA VIZINHANÇA HOMEM-ARANHA | 2ª TEMPORADA GANHA TRAILER E DATA DE ESTREIA",
+      "summary": "Série de animação é exibida pelo Disney+",
+      "publishedAt": "2026-12-14T15:25:24+00:00",
+      "imageUrl": "https://cdn.ome.lt/UCN9OeBvOFCgwLDFKWkB-JlPL6M=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-14_122821.png",
+      "source": "Omelete",
+      "topic": "Homem-Aranha",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "homem-aranha:Estreia:2026-12-14"
+    },
+    {
+      "url": "https://www.adrenaline.com.br/games/conquista-de-gta-6-rendeu-diversos-banimentos-acidentais-no-xbox/",
+      "title": "CONQUISTA DE GTA 6 RENDEU DIVERSOS BANIMENTOS ACIDENTAIS NO XBOX",
+      "summary": "Quem passou do segundo capítulo de GTA 6 no Xbox pode ter sido suspenso acidentalmente",
+      "publishedAt": "2026-12-14T13:54:29+00:00",
+      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/GTA-6-Conquista-Banimento.jpeg",
+      "source": "Adrenaline",
+      "topic": "GTA",
+      "category": "Produção",
+      "language": "pt-BR",
+      "key": "gta:Produção:2026-12-14"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/marta-cinebiografia-poster-oficial",
       "title": "MARTA | CINEBIOGRAFIA DA RAINHA DO FUTEBOL GANHA PÔSTER OFICIAL",
@@ -423,6 +525,114 @@
       "key": "marta:Trailer:2026-12-13|https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado"
     },
     {
+      "url": "https://pipocamoderna.com.br/2026/12/senhor-dos-aneis-gollum-teaser/",
+      "title": "NOVO SENHOR DOS ANÉIS REVELA SUBSTITUTO DE VIGGO MORTENSEN NO PRIMEIRO TEASER",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-15T01:17:46+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/The-Lord-of-the-Rings-The-Hunt-for-Gollum.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-14"
+    },
+    {
+      "url": "https://cinepop.com.br/a-cacada-por-gollum-comeca-no-trailer-legendado-do-novo-o-senhor-dos-aneis-confira-779439/",
+      "title": "A CAÇADA POR GOLLUM COMEÇA NO TRAILER LEGENDADO DO NOVO ‘O SENHOR DOS ANÉIS’; CONFIRA!",
+      "summary": "A Warner Bros. divulgou o primeiro teaser trailer de 'O Senhor dos Anéis: A Caçada a Gollum'.",
+      "publishedAt": "2026-12-14T17:36:57+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/o-senhor-dos-aneis.jpg",
+      "source": "CinePOP",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-14|https://cinepop.com.br/a-cacada-por-gollum-comeca-no-trailer-legendado-do-novo-o-senhor-dos-aneis-confira-779439/"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/o-senhor-dos-aneis-a-cacada-por-gollum-ganha-primeiro-teaser-assista.html",
+      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM GANHA PRIMEIRO TEASER; ASSISTA",
+      "summary": "Jamie Dornan assume o papel de Aragorn na volta à Terra-média",
+      "publishedAt": "2026-12-14T17:34:15+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_Niw62nRQ7_Ix.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-14|https://www.legiaodosherois.com.br/2026/o-senhor-dos-aneis-a-cacada-por-gollum-ganha-primeiro-teaser-assista.html"
+    },
+    {
+      "url": "https://cinemacomrapadura.com.br/noticias/631396/o-senhor-dos-aneis-a-cacada-por-gollum-aragorn-gandalf-smeagol-teaser-trailer/",
+      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM | PRIMEIRO TEASER TRAZ JAMIE DORNAN COMO O NOVO ARAGORN — ASSISTA",
+      "summary": "Novo filme tem estreia prevista para 17 de dezembro de 2027.",
+      "publishedAt": "2026-12-14T17:28:08+00:00",
+      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261214-senhor-dos-aneis-cacada-por-gollum-aragorn.jpg",
+      "source": "Cinema com Rapadura",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-14|https://cinemacomrapadura.com.br/noticias/631396/o-senhor-dos-aneis-a-cacada-por-gollum-aragorn-gandalf-smeagol-teaser-trailer/"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/o-senhor-dos-aneis-a-cacada-por-gollum-primeiro-trailer",
+      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM | NOVO FILME DIRIGIDO POR ANDY SERKIS GANHA PRIMEIRO TRAILER; VEJA",
+      "summary": "Filme estreia em dezembro de 2027 nos cinemas",
+      "publishedAt": "2026-12-14T17:03:53+00:00",
+      "imageUrl": "https://cdn.ome.lt/HIeWw78OSf01LdUQ16pCiHHfZ30=/1200x630/smart/filters:format(webp)/extras/conteudos/aragorn_R0TyfsO.webp",
+      "source": "Omelete",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-14|https://www.omelete.com.br/filmes/o-senhor-dos-aneis-a-cacada-por-gollum-primeiro-trailer"
+    },
+    {
+      "url": "https://cinepop.com.br/peter-parker-esta-de-volta-no-trailer-da-2a-temporada-de-seu-amigao-da-vizinhanca-homem-aranha-779437/",
+      "title": "PETER PARKER ESTÁ DE VOLTA NO TRAILER DA 2ª TEMPORADA DE ‘SEU AMIGÃO DA VIZINHANÇA: HOMEM-ARANHA’!",
+      "summary": "A Marvel Studios e o Disney+ divulgaram o primeiro trailer oficial da 2ª temporada da aclamada animação 'Seu Amigão da Vizinhança: Homem-Aranha'.",
+      "publishedAt": "2026-12-14T16:41:31+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/02/seu-amigao-da-vizinhanca-homem-aranha.jpg",
+      "source": "CinePOP",
+      "topic": "Homem-Aranha",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "homem-aranha:Trailer:2026-12-14"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/demolidor-enfrenta-venom-no-novo-trailer-do-homem-aranha-assista.html",
+      "title": "DEMOLIDOR ENFRENTA VENOM NO NOVO TRAILER DO HOMEM-ARANHA; ASSISTA",
+      "summary": "O traje preto toma conta de Peter Parker",
+      "publishedAt": "2026-12-14T15:54:28+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_JX8jDqr7WQLP.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "Homem-Aranha",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "homem-aranha:Trailer:2026-12-14|https://www.legiaodosherois.com.br/2026/demolidor-enfrenta-venom-no-novo-trailer-do-homem-aranha-assista.html"
+    },
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/resident-evil-veronica-game-awards-trailer",
+      "title": "RESIDENT EVIL VERONICA GANHA NOVO TRAILER FOCADO EM SUA HISTÓRIA",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-14T15:10:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Resident Evil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "resident evil:Trailer:2026-12-14"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/vingadores-doutor-destino-fortnite-reload-trailer-de-gameplay-collab",
+      "title": "VINGADORES: DOUTOR DESTINO CHEGA AO FORTNITE RELOAD; VEJA TRAILER DE GAMEPLAY DA COLLAB",
+      "summary": "Epic Games traz a Ilha Doutor Destino, novo mapa temático de Fortnite Reload, em colaboração para promover o filme Vingadores: Doutor Destino",
+      "publishedAt": "2026-12-14T15:03:34+00:00",
+      "imageUrl": "https://cdn.ome.lt/4nTn5hu4AcuUIaxbxpkUPCzdAAo=/1200x630/smart/filters:format(webp)/extras/conteudos/Reload-Doomsday-Key-Art_EN.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-14"
+    },
+    {
       "url": "https://pipocamoderna.com.br/2026/12/fortnite-magneto-doutor-destino/",
       "title": "VINGADORES CHEGAM AO FORTNITE COM TEASER DO CONFRONTO ENTRE MAGNETO E DOUTOR DESTINO",
       "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
@@ -433,114 +643,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "vingadores:Trailer:2026-12-13"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/fortnite-divulga-teaser-colaboracao-oficial-vingadores-doutor-destino",
-      "title": "FORTNITE DIVULGA TEASER OFICIAL DA COLABORAÇÃO COM VINGADORES: DOUTOR DESTINO",
-      "summary": "O vídeo conta com a presença de Robert Downey Jr.",
-      "publishedAt": "2026-12-13T18:46:04+00:00",
-      "imageUrl": "https://cdn.ome.lt/Wenm9t-43vyVZsbAlI2iOTd03uE=/1200x630/smart/filters:format(webp)/extras/conteudos/fortnite_ja2WxcB.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-13|https://www.omelete.com.br/games/fortnite-divulga-teaser-colaboracao-oficial-vingadores-doutor-destino"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/suposto-teaser-fortnite-vingadores-doutor-destino",
-      "title": "SUPOSTO TEASER DA COLABORAÇÃO ENTRE VINGADORES: DOUTOR DESTINO E FORTNITE SURGE NA WEB",
-      "summary": "Ainda não há confirmação oficial da collab",
-      "publishedAt": "2026-12-13T18:29:56+00:00",
-      "imageUrl": "https://cdn.ome.lt/aObsp38Pbe8FH4HkI4KpwAwgSo8=/1200x630/smart/filters:format(webp)/extras/conteudos/latveria_ARLV3kV.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-13|https://www.omelete.com.br/games/suposto-teaser-fortnite-vingadores-doutor-destino"
-    },
-    {
-      "url": "https://cinepop.com.br/wishful-thinking-rom-com-surrealista-com-lewis-pullman-e-maya-hawke-ganha-trailer-confira-779293/",
-      "title": "‘WISHFUL THINKING’: ROM-COM SURREALISTA COM LEWIS PULLMAN E MAYA HAWKE GANHA TRAILER; CONFIRA!",
-      "summary": "A Sony Pictures divulgou recentemente o trailer oficial de 'Wishful Thinking', nova comédia romântica surrealista estrelada por Maya Hawke ('Jogos Vorazes') e Lewis Pullman ('Uma…",
-      "publishedAt": "2026-12-13T14:17:57+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/wishful-thinking.jpg",
-      "source": "CinePOP",
-      "topic": "Jogos Vorazes",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "jogos vorazes:Trailer:2026-12-13"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-mostra-thor-concedendo-mais-poderes-steve-rogers",
-      "title": "VINGADORES: DOUTOR DESTINO | NOVO TEASER MOSTRA THOR CONCEDENDO MAIS PODERES A STEVE ROGERS",
-      "summary": "O longa chega aos cinemas brasileiros em 16 de dezembro",
-      "publishedAt": "2026-12-13T14:04:50+00:00",
-      "imageUrl": "https://cdn.ome.lt/ISMJqnB86UdkCpx88_fao9y5neo=/1200x630/smart/filters:format(webp)/extras/conteudos/thor_Vyw08fj.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-13|https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-mostra-thor-concedendo-mais-poderes-steve-rogers"
-    },
-    {
-      "url": "https://www.gamevicio.com/noticias/2026/12/witcher-4-lady-gaga-1-milhao-wishlists/",
-      "title": "APÓS TRAILER COM LADY GAGA, THE WITCHER 4 CHEGA A 1 MILHÃO DE LISTAS DE DESEJOS EM MENOS DE 24H",
-      "summary": "The Witcher 4 chegou a 1 milhão de listas de desejos em menos de 24 horas após o trailer que apresentou Lady Gaga como governadora…",
-      "publishedAt": "2026-12-13T11:38:29+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/Apos-trailer-com-Lady-Gaga-The-Witcher-4-chega-a-1-milhao-de-listas-de-desejos-em-menos-de-24H.jpg",
-      "source": "GameVicio",
-      "topic": "The Witcher",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "the witcher:Trailer:2026-12-13"
-    },
-    {
-      "url": "https://www.gamevicio.com/noticias/2026/12/resident-evil-veronica-remake-2027/",
-      "title": "CAPCOM ANUNCIA RESIDENT EVIL VERONICA PARA 2027 COM TRAILER INÉDITO E CENAS DE GAMEPLAY",
-      "summary": "Capcom divulga novo trailer de Resident Evil Veronica com cenas de gameplay e confirma lançamento do jogo para o segundo semestre de 2027.",
-      "publishedAt": "2026-12-12T21:37:05+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/resident-evil-veronica-remake-2027.jpg",
-      "source": "GameVicio",
-      "topic": "Resident Evil",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "resident evil:Trailer:2026-12-12"
-    },
-    {
-      "url": "https://www.nintendoblast.com.br/2026/12/ancestors-the-humankind-odyssey-trailer-lancamento-nintendo-switch2.html",
-      "title": "ANCESTORS: THE HUMANKIND ODYSSEY RECEBE TRAILER DE LANÇAMENTO PARA SWITCH 2",
-      "summary": "O jogo de sobrevivência em mundo aberto que explora a evolução humana chega ao console híbrido com novos recursos e melhorias de jogabilidade.",
-      "publishedAt": "2026-12-12T13:22:30+00:00",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-X-E7mRhzzSnC0rQEklbsyT2bhjXZblwJ7m-G7hJx4B15Dftr2DYMOLGgBBMFH7Y4Fu8KURGjmcTVxDDOew6JcABeVn0Ns7nrrY5N42VaLntaJ_7qOOWr3mo8JjqCwB_Hnx-4P4yIuTxl8wM0ANnXd_WtAIfpi9nvWWs7BBOi5VP850d9VyhTmTpes9E/w1200-h630-p-k-no-nu/Ancestors-The-Humankind-Odyssey-launch-trailer.jpg",
-      "source": "Nintendo Blast",
-      "topic": "A Odisseia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "a odisseia:Trailer:2026-12-12"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/the-witcher-4-lady-gaga-compartilha-video-bastidores-atuacao",
-      "title": "THE WITCHER 4 | LADY GAGA COMPARTILHA VÍDEO DE BASTIDORES DE SUA ATUAÇÃO",
-      "summary": "Cantora e atriz revela os movimentos e sons usados na captura de movimento da Governadora Aurelia Vanderhoff",
-      "publishedAt": "2026-12-12T00:28:29+00:00",
-      "imageUrl": "https://cdn.ome.lt/p_LEcEE2Bqg9vRcYQHWN-1-TSkk=/1200x630/smart/filters:format(webp)/extras/conteudos/the_witcher_4_xQEOrq8.png",
-      "source": "Omelete",
-      "topic": "The Witcher",
-      "category": "Bastidores",
-      "language": "pt-BR",
-      "key": "the witcher:Bastidores:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/sonic-4-quebra-recorde-visualizacoes-trailer-mais-assistido-da-historia-adaptacoes-jogos",
-      "title": "SONIC 4 QUEBRA RECORDE DE VISUALIZAÇÕES COM TRAILER MAIS ASSISTIDO DA HISTÓRIA DE ADAPTAÇÕES DE GAMES",
-      "summary": "Vídeo alcançou 161 milhões de visualizações em 24 horas, tornando-se o maior lançamento da franquia",
-      "publishedAt": "2026-12-11T23:50:55+00:00",
-      "imageUrl": "https://cdn.ome.lt/nowsKypsLkkVENvJ8GfmfrT3Bgg=/1200x630/smart/filters:format(webp)/extras/conteudos/sonic-2.webp",
-      "source": "Omelete",
-      "topic": "Sonic",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "sonic:Trailer:2026-12-11"
     }
   ],
   "streamingRanking": {
