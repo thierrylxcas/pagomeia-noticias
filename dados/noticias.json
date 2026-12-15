@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T02:47:46.623083+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-15T22:13:30.113207+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 269,
-      "selected": 24
+      "recent": 222,
+      "selected": 23
     },
     {
       "source": "CinePOP",
@@ -21,18 +21,16 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 2
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 40,
-      "recent": 5,
-      "selected": 3
+      "recent": 3,
+      "selected": 1
     },
     {
       "source": "Legião dos Heróis",
@@ -40,15 +38,15 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Café com Nerd",
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 10,
-      "selected": 3
+      "recent": 5,
+      "selected": 2
     },
     {
       "source": "GameVicio",
@@ -70,7 +68,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "Série Maníacos",
@@ -78,14 +76,14 @@
       "ok": true,
       "read": 10,
       "recent": 6,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 30,
+      "recent": 33,
       "selected": 6
     },
     {
@@ -110,7 +108,7 @@
       "ok": true,
       "read": 25,
       "recent": 25,
-      "selected": 3
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -118,7 +116,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 3
     },
     {
       "source": "Deadline",
@@ -126,7 +124,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -134,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Variety",
@@ -142,10 +140,76 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     }
   ],
   "items": [
+    {
+      "url": "https://variety.com/lists/2027-oscars-predictions/",
+      "title": "PREDIÇÕES OSCAR: O ESTADO DA CORRIDA APÓS SHORTLISTS EM TODAS AS 24 CATEGORIAS",
+      "summary": "2027 Predições de Oscar em cada categoria incluem \"Dune 3\", \"The Odyssey\", \"You Can See Everything\", \"La Bola Negra\", \"Wild Horse Nine\" e muito mais.",
+      "publishedAt": "2026-12-15T22:05:00+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/03/toy-story-5.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "Oscar Predictions: The State of the Race After Shortlists in All 24 Categories",
+      "translationKey": "720ae76aa2fd2dfcd752429ae056e5c0d19faaec379d2b3092fd3742f40a58da",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-15"
+    },
+    {
+      "url": "https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/",
+      "title": "OSCAR SHORTLISTS ANALYSIS: POR QUE ‘A ODISSEIA’ AINDA É A PESSOA A VENCER",
+      "summary": "O colunista Pete Hammond, do Deadline's Awards, olha mais profundamente para as listas curtas da Academia de Cinema em 12 categorias para o 99o Oscar em março de 2027.",
+      "publishedAt": "2026-12-15T20:46:49+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-2999807.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "Oscar Shortlists Analysis: Why ‘The Odyssey’ Is Still The One To Beat",
+      "translationKey": "04c44ac79358cfac9c41d1275e55c6fc08fefeaf673363476178fd98c408cc5b",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-15|https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/"
+    },
+    {
+      "url": "https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/",
+      "title": "‘VOCÊ PODE VER TUDO’ PONTUA PONTO NA LISTA DOCUMENTÁRIA OSCAR, MAS ALGUNS GRANDES NOMES SÃO ESNOBADOS",
+      "summary": "O documentário de Elizabeth Holmes 'You Can See Everything' fez a lista curta Oscar, mas alguns grandes nomes foram esnobados.",
+      "publishedAt": "2026-12-15T20:27:52+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/You-Can-See-Everything-Rehearsals-for-a-Revolution-American-Doctor-and-NAZA.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "‘You Can See Everything’ Scores Spot On Oscar Documentary Shortlist, But Some Big Names Are Snubbed",
+      "translationKey": "13ad1e9eadad92a43c556a58fff55f569180f8b4d87670d6ff9a8678e7e6db06",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-15|https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/oscar-2027-tudo-pode-ser-visto-aparece-em-3-categorias-na-shortlist",
+      "title": "OSCAR 2027 | TUDO PODE SER VISTO APARECE EM 3 CATEGORIAS NA SHORTLIST",
+      "summary": "Filme de Nathan Fielder e Lance Oppenheim é uma das grandes apostas na temporada de premiações",
+      "publishedAt": "2026-12-15T19:23:46+00:00",
+      "imageUrl": "https://cdn.ome.lt/2CMohwpa7HKgHqO8ZqWtoI3qh8U=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-15_162330867.png",
+      "source": "Omelete",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-15|https://www.omelete.com.br/filmes/oscar-2027-tudo-pode-ser-visto-aparece-em-3-categorias-na-shortlist"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/narnia-o-sobrinho-do-mago-netflix-greta-gerwig-novo-poster-aslan-digory-polly",
+      "title": "NÁRNIA: O SOBRINHO DO MAGO | FILME DA NETFLIX GANHA NOVO PÔSTER BELÍSSIMO COM ASLAN E AS CRIANÇAS DIGORY E POLLY",
+      "summary": "Filme de Greta Gerwig estreia em fevereiro nos cinemas e depois chegará a Netflix",
+      "publishedAt": "2026-12-15T13:54:03+00:00",
+      "imageUrl": "https://cdn.ome.lt/1Iw7ndloUyie1GbP-5vY8nSIydk=/1200x630/smart/filters:format(webp)/extras/conteudos/AAAAQa3_0PTX3fspKewQj3wTWVdeZkinQcSH6YFyKrm2iOFJTLteWH0J6hv9eIaS4sK_sY8cjMjodOXiMZhNVBtuDVL_iZMpUqI0VqD8HjrkAcRE63BC_sz3p374SnCPNTHpZnKeBggv_7_vEiT7CTXZf3ig_1.webp",
+      "source": "Omelete",
+      "topic": "Nárnia",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "narnia:Pôster:2026-12-15"
+    },
     {
       "url": "https://www.omelete.com.br/series-tv/crystal-lake-e-renovada-para-segunda-temporada-veja-video",
       "title": "CRYSTAL LAKE É RENOVADA PARA SEGUNDA TEMPORADA; VEJA VÍDEO",
@@ -185,18 +249,6 @@
       "key": "crystal lake:Renovação:2026-12-14|https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
     },
     {
-      "url": "https://ovicio.com.br/kevin-feige-confia-no-cronograma-atual-de-vingadores-guerras-secretas/",
-      "title": "KEVIN FEIGE CONFIA NO CRONOGRAMA ATUAL DE VINGADORES: GUERRAS SECRETAS",
-      "summary": "Chefe da Marvel Studios, Kevin Feige mostrou confiança no atual cronograma de Vingadores: Guerras Secretas",
-      "publishedAt": "2026-12-14T21:58:23+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2025/11/20251112-20251028-avengers-secret-wars.webp",
-      "source": "O Vício",
-      "topic": "Vingadores",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "vingadores:Estreia:2026-12-14"
-    },
-    {
       "url": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
       "title": "PREDIÇÕES DA LISTA DE OSCARS: ‘THE ODYSSEY’ E ‘LA BOLA NEGRA’ ESTÃO DISPOSTAS A LIDERAR COMO TAYLOR SWIFT E SAOIRSE RONAN VIE POR PONTOS",
       "summary": "Variety prevê a 2027 Oscars shortlists em todas as 12 categorias, da partitura original e música para efeitos visuais, característica internacional e os shorts.",
@@ -209,18 +261,6 @@
       "translationKey": "8143a18fff0d29854178783b4a483ca820c0c7c9ea698731d2a990f2f65e094b",
       "language": "pt-BR",
       "key": "oscar:Premiação:2026-12-14"
-    },
-    {
-      "url": "https://www.comboinfinito.com.br/principal/the-witcher-4-lady-gaga-aurelia-vanderhoff-escolha/",
-      "title": "THE WITCHER 4: CD PROJEKT RED EXPLICA ESCOLHA DE LADY GAGA PARA O RPG",
-      "summary": "The Witcher 4 terá Lady Gaga como Aurelia Vanderhoff, personagem cuja personalidade e passado prometem estabelecer uma conexão com Ciri.",
-      "publishedAt": "2026-12-14T19:23:48+00:00",
-      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2026/12/the-witcher-4-1200x628.jpg",
-      "source": "Combo Infinito",
-      "topic": "The Witcher",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "the witcher:Elenco:2026-12-14"
     },
     {
       "url": "https://www.omelete.com.br/series-tv/seu-amigao-da-vizinhanca-homem-aranha-2a-temporada-trailer-data",
@@ -451,68 +491,6 @@
       "key": "resident evil:Estreia:2026-12-11"
     },
     {
-      "url": "https://www.adrenaline.com.br/noticias/crystal-dynamics-trara-jogo-de-senhor-dos-aneis-com-legolas-como-protagonista/",
-      "title": "CRYSTAL DYNAMICS TRARÁ JOGO DE SENHOR DOS ANÉIS COM LEGOLAS COMO PROTAGONISTA",
-      "summary": "Estúdio responsável por Lara Croft apresentou teaser no TGA, mas não há data de lançamento ou plataformas",
-      "publishedAt": "2026-12-11T02:54:15+00:00",
-      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/30-lord-of-the-rings-legolas-tga-2026.jpg",
-      "source": "Adrenaline",
-      "topic": "O Senhor dos Anéis",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Estreia:2026-12-10"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/legolas-ganha-jogo-proprio-de-o-senhor-dos-aneis.html",
-      "title": "LEGOLAS GANHA JOGO PRÓPRIO DE O SENHOR DOS ANÉIS",
-      "summary": "Arqueiro da Terra-média ganha prévia no The Game Awards",
-      "publishedAt": "2026-12-11T02:15:53+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_xBqmfSdHQcKG.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "O Senhor dos Anéis",
-      "category": "Anúncio",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Anúncio:2026-12-10"
-    },
-    {
-      "url": "https://deadline.com/2026/12/danish-short-family-woman-optioned-limited-series-1237246711/",
-      "title": "DINAMARQUÊS SHORT ‘A FAMILY WOMAN’, DO VENCEDOR DO OSCAR KIM MAGNUSSON, OPÇÃO PARA ADAPTAÇÃO DE SÉRIES LIMITADAS",
-      "summary": "EXCLUSIVE: Curta-metragem de ação ao vivo qualificadora de Oscar A Family Woman, da irmã-duo Anna & Linnea Arden, foi optada pelo desenvolvimento como uma série limitada por...",
-      "publishedAt": "2026-12-10T21:41:36+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/A-Family-Woman.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "Danish Short ‘A Family Woman’, From Oscar Winner Kim Magnusson, Optioned For Limited Series Adaptation",
-      "translationKey": "d0bcd5a93bda94549d94016c833e4ec4f6acf08ce1e83ef3b0dfbc6e4ab4de2f",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-10"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/the-game-awards-2026-indicados-sao-anunciados-veja-lista-completa",
-      "title": "THE GAME AWARDS 2026 | INDICADOS SÃO ANUNCIADOS; VEJA LISTA COMPLETA",
-      "summary": "O Oscar dos games está chegando!",
-      "publishedAt": "2026-12-10T13:54:17+00:00",
-      "imageUrl": "https://cdn.ome.lt/l-iSuHpy0sEYirRdN_7tyTe3_LA=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-11-17_111721411.png",
-      "source": "Omelete",
-      "topic": "The Game Awards",
-      "category": "Premiação",
-      "language": "pt-BR",
-      "key": "the game awards:Premiação:2026-12-10"
-    },
-    {
-      "url": "https://pipocamoderna.com.br/2026/12/marta-trailer-oficial/",
-      "title": "TRAILER DE MARTA DESTACA LUTA DA JOGADORA CONTRA PRECONCEITO NO FUTEBOL",
-      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
-      "publishedAt": "2026-12-13T23:29:48+00:00",
-      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Marta-o-filme.jpg",
-      "source": "Pipoca Moderna",
-      "topic": "Marta",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "marta:Trailer:2026-12-13"
-    },
-    {
       "url": "https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado",
       "title": "MARTA | ALICE CARVALHO É RAINHA DO FUTEBOL EM TRAILER DA CINEBIOGRAFIA, ASSISTA",
       "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
@@ -522,7 +500,79 @@
       "topic": "Marta",
       "category": "Trailer",
       "language": "pt-BR",
-      "key": "marta:Trailer:2026-12-13|https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado"
+      "key": "marta:Trailer:2026-12-13"
+    },
+    {
+      "url": "https://seriemaniacos.tv/netflix-e-sony-pictures-liberam-novo-trailer-para-narnia-o-sobrinho-do-mago/",
+      "title": "NETFLIX E SONY PICTURES LIBERAM NOVO TRAILER PARA ‘NÁRNIA: O SOBRINHO DO MAGO’",
+      "summary": "A Netflix e Sony Pictures liberaram um novo trailer para Nárnia: O Sobrinho do Mago, nova adaptação do clássico As Crônicas de Nárnia.",
+      "publishedAt": "2026-12-15T19:39:16+00:00",
+      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/sfasdfasd.jpg",
+      "source": "Série Maníacos",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-15"
+    },
+    {
+      "url": "https://www.comboinfinito.com.br/principal/the-lord-of-the-rings-the-hunt-for-gollum-primeiro-trailer/",
+      "title": "THE LORD OF THE RINGS: THE HUNT FOR GOLLUM GANHA PRIMEIRO TRAILER",
+      "summary": "com Jamie Dornan como Aragorn e o retorno de Ian McKellen como Gandalf.",
+      "publishedAt": "2026-12-15T18:52:45+00:00",
+      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2026/12/Lords-of-the-rings-1200x628-1.jpg",
+      "source": "Combo Infinito",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-15"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/narnia-o-sobrinho-do-mago-ganha-novo-trailer-com-a-voz-de-aslan.html",
+      "title": "NÁRNIA: O SOBRINHO DO MAGO GANHA NOVO TRAILER COM A VOZ DE ASLAN",
+      "summary": "Meryl Streep dá voz ao leão na aventura de Greta Gerwig",
+      "publishedAt": "2026-12-15T14:07:20+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_R7pLFbnJtiIE.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-15|https://www.legiaodosherois.com.br/2026/narnia-o-sobrinho-do-mago-ganha-novo-trailer-com-a-voz-de-aslan.html"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo",
+      "title": "NÁRNIA | NOVO TRAILER MOSTRA ASLAN DESPERTANDO O MUNDO MÁGICO COM SEU CANTO",
+      "summary": "Você já viu um mundo nascer?”: prévia de Nárnia: O Sobrinho do Mago apresenta a voz de Aslan pela primeira vez e detalha mais seu…",
+      "publishedAt": "2026-12-15T13:20:00+00:00",
+      "imageUrl": "https://cdn.ome.lt/nm3z_swZwBgwqd53xuh3vf9bsY8=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-15_102222.png",
+      "source": "Omelete",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-15|https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo"
+    },
+    {
+      "url": "https://cinepop.com.br/prepare-se-para-uma-aventura-magica-com-o-novo-trailer-de-narnia-o-sobrinho-do-mago-779552/",
+      "title": "PREPARE-SE PARA UMA AVENTURA MÁGICA COM O NOVO TRAILER DE ‘NÁRNIA: O SOBRINHO DO MAGO’",
+      "summary": "A Netflix divulgou o novo trailer oficial de 'Nárnia: O Sobrinho do Mago', nova adaptação dos livros de C.S.",
+      "publishedAt": "2026-12-15T13:05:55+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/narnia-5.jpg",
+      "source": "CinePOP",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-15|https://cinepop.com.br/prepare-se-para-uma-aventura-magica-com-o-novo-trailer-de-narnia-o-sobrinho-do-mago-779552/"
+    },
+    {
+      "url": "https://cinepop.com.br/marvel-presta-homenagem-a-patrick-stewart-com-novo-teaser-de-vingadores-doutor-destino-confira-779512/",
+      "title": "MARVEL PRESTA HOMENAGEM A PATRICK STEWART COM NOVO TEASER DE ‘VINGADORES: DOUTOR DESTINO’; CONFIRA!",
+      "summary": "A Marvel Studios divulgou um novo teaser oficial de 'Vingadores: Doutor Destino', filme que dá início à conclusão da Saga do Multiverso do MCU.",
+      "publishedAt": "2026-12-15T08:29:46+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/patrick-stewart-2-1000-16x9-1.webp",
+      "source": "CinePOP",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-15"
     },
     {
       "url": "https://pipocamoderna.com.br/2026/12/senhor-dos-aneis-gollum-teaser/",
@@ -583,66 +633,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "o senhor dos aneis:Trailer:2026-12-14|https://www.omelete.com.br/filmes/o-senhor-dos-aneis-a-cacada-por-gollum-primeiro-trailer"
-    },
-    {
-      "url": "https://cinepop.com.br/peter-parker-esta-de-volta-no-trailer-da-2a-temporada-de-seu-amigao-da-vizinhanca-homem-aranha-779437/",
-      "title": "PETER PARKER ESTÁ DE VOLTA NO TRAILER DA 2ª TEMPORADA DE ‘SEU AMIGÃO DA VIZINHANÇA: HOMEM-ARANHA’!",
-      "summary": "A Marvel Studios e o Disney+ divulgaram o primeiro trailer oficial da 2ª temporada da aclamada animação 'Seu Amigão da Vizinhança: Homem-Aranha'.",
-      "publishedAt": "2026-12-14T16:41:31+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/02/seu-amigao-da-vizinhanca-homem-aranha.jpg",
-      "source": "CinePOP",
-      "topic": "Homem-Aranha",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "homem-aranha:Trailer:2026-12-14"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/demolidor-enfrenta-venom-no-novo-trailer-do-homem-aranha-assista.html",
-      "title": "DEMOLIDOR ENFRENTA VENOM NO NOVO TRAILER DO HOMEM-ARANHA; ASSISTA",
-      "summary": "O traje preto toma conta de Peter Parker",
-      "publishedAt": "2026-12-14T15:54:28+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_JX8jDqr7WQLP.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "Homem-Aranha",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "homem-aranha:Trailer:2026-12-14|https://www.legiaodosherois.com.br/2026/demolidor-enfrenta-venom-no-novo-trailer-do-homem-aranha-assista.html"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/resident-evil-veronica-game-awards-trailer",
-      "title": "RESIDENT EVIL VERONICA GANHA NOVO TRAILER FOCADO EM SUA HISTÓRIA",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-14T15:10:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Resident Evil",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "resident evil:Trailer:2026-12-14"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/vingadores-doutor-destino-fortnite-reload-trailer-de-gameplay-collab",
-      "title": "VINGADORES: DOUTOR DESTINO CHEGA AO FORTNITE RELOAD; VEJA TRAILER DE GAMEPLAY DA COLLAB",
-      "summary": "Epic Games traz a Ilha Doutor Destino, novo mapa temático de Fortnite Reload, em colaboração para promover o filme Vingadores: Doutor Destino",
-      "publishedAt": "2026-12-14T15:03:34+00:00",
-      "imageUrl": "https://cdn.ome.lt/4nTn5hu4AcuUIaxbxpkUPCzdAAo=/1200x630/smart/filters:format(webp)/extras/conteudos/Reload-Doomsday-Key-Art_EN.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-14"
-    },
-    {
-      "url": "https://pipocamoderna.com.br/2026/12/fortnite-magneto-doutor-destino/",
-      "title": "VINGADORES CHEGAM AO FORTNITE COM TEASER DO CONFRONTO ENTRE MAGNETO E DOUTOR DESTINO",
-      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
-      "publishedAt": "2026-12-14T00:07:30+00:00",
-      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Robert-Downey-Jr-Doctor-Doom-Fortnite-Avengers-Doomsday.jpg",
-      "source": "Pipoca Moderna",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-13"
     }
   ],
   "streamingRanking": {
