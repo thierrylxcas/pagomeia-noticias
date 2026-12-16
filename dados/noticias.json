@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T09:50:51.886278+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-16T19:40:45.373413+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 169,
-      "selected": 13
+      "recent": 193,
+      "selected": 16
     },
     {
       "source": "CinePOP",
@@ -21,17 +21,15 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 40,
-      "recent": 1,
+      "recent": 2,
       "selected": 1
     },
     {
@@ -40,14 +38,14 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Café com Nerd",
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 4,
+      "recent": 6,
       "selected": 1
     },
     {
@@ -77,7 +75,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 6,
+      "recent": 10,
       "selected": 1
     },
     {
@@ -85,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 21,
+      "recent": 25,
       "selected": 2
     },
     {
@@ -94,7 +92,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Combo Infinito",
@@ -102,7 +100,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Nintendo Blast",
@@ -118,7 +116,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -146,6 +144,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/superman-2-homem-do-amanha-david-corenswet-diz-que-sequencia-sera-melhor",
+      "title": "SUPERMAN 2: HOMEM DO AMANHÃ | DAVID CORENSWET EXPLICA POR QUE SEQUÊNCIA SERÁ MELHOR QUE SUPERMAN",
+      "summary": "Filme estreia em julho de 2027 nos cinemas",
+      "publishedAt": "2026-12-16T17:20:28+00:00",
+      "imageUrl": "https://cdn.ome.lt/9WCinFvqIe17mkSIR4IOzQAXu6g=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-16_142026.png",
+      "source": "Omelete",
+      "topic": "DC",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "dc:Estreia:2026-12-16"
+    },
     {
       "url": "https://variety.com/lists/2027-oscars-predictions/",
       "title": "PREDIÇÕES OSCAR: O ESTADO DA CORRIDA APÓS SHORTLISTS EM TODAS AS 24 CATEGORIAS",
@@ -361,6 +371,54 @@
       "key": "marta:Trailer:2026-12-13"
     },
     {
+      "url": "https://cinepop.com.br/novo-trailer-legendado-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-779768/",
+      "title": "NOVO TRAILER LEGENDADO DE ‘KARŌSHI: CÓDIGO DE HONRA’ PROMETE MUITA AÇÃO ESTILO ‘JOHN WICK’",
+      "summary": "A Paris Filmes divulgou o novo trailer legendado de 'Karōshi: Código de Honra', novo thriller de ação produzido pelo Chad Stahelski – criador da franquia…",
+      "publishedAt": "2026-12-16T17:28:43+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/11/karoshi.jpg",
+      "source": "CinePOP",
+      "topic": "John Wick",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "john wick:Trailer:2026-12-16"
+    },
+    {
+      "url": "https://www.omelete.com.br/games/star-wars-kotor-publisher-teve-de-pagar-para-manter-trailer-vazado-no-tga",
+      "title": "STAR WARS: KOTOR | PUBLISHER TEVE DE PAGAR PARA MANTER TRAILER VAZADO NO TGA",
+      "summary": "De acordo com reportagem, Geoff Keighley cobrou para que prévia não fosse tirada da programação",
+      "publishedAt": "2026-12-16T16:14:42+00:00",
+      "imageUrl": "https://cdn.ome.lt/gv-qUbFSRFx47FV1gisCa4cQ4cM=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-16_131428828.png",
+      "source": "Omelete",
+      "topic": "Star Wars",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "star wars:Trailer:2026-12-16"
+    },
+    {
+      "url": "https://cinepop.com.br/neuromancer-serie-cyberpunk-com-callum-turner-ganha-novo-teaser-misterioso-confira-779728/",
+      "title": "‘NEUROMANCER’: SÉRIE CYBERPUNK COM CALLUM TURNER GANHA NOVO TEASER MISTERIOSO; CONFIRA!",
+      "summary": "O Apple TV divulgou o novo teaser oficial de 'Neuromancer', adaptação baseada no aclamado romance cyberpunk escrito por William Gibson em 1984.",
+      "publishedAt": "2026-12-16T14:05:25+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/07/neuromancer.avif",
+      "source": "CinePOP",
+      "topic": "Neuromancer",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "neuromancer:Trailer:2026-12-16"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-serie-ganha-trailer-com-quadribol-snape-e-mais",
+      "title": "HARRY POTTER E A PEDRA FILOSOFAL | SÉRIE GANHA TRAILER COM QUADRIBOL, SNAPE E MAIS",
+      "summary": "Série da HBO estreia no Natal deste ano",
+      "publishedAt": "2026-12-16T10:49:21+00:00",
+      "imageUrl": "https://cdn.ome.lt/iOHzraMOT0Zppf3Wl9lbwNBRqyY=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_Tela_2026-12-16_at_07.40.14.png",
+      "source": "Omelete",
+      "topic": "Harry Potter",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "harry potter:Trailer:2026-12-16"
+    },
+    {
       "url": "https://pipocamoderna.com.br/2026/12/narnia-trailer-rolling-stones/",
       "title": "NOVO TRAILER DE NÁRNIA REVELA ASLAN AO SOM DOS ROLLING STONES",
       "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
@@ -371,18 +429,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "narnia:Trailer:2026-12-16"
-    },
-    {
-      "url": "https://cinepop.com.br/novo-trailer-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-confira-779627/",
-      "title": "NOVO TRAILER DE ‘KARŌSHI: CÓDIGO DE HONRA’ PROMETE MUITA AÇÃO ESTILO ‘JOHN WICK’; CONFIRA!",
-      "summary": "'Karōshi: Código de Honra', novo thriller de ação produzido pelo Chad Stahelski – criador da franquia 'John Wick' –, ganhou um novo trailer com cenas…",
-      "publishedAt": "2026-12-15T22:24:31+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/11/karoshi.jpg",
-      "source": "CinePOP",
-      "topic": "John Wick",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "john wick:Trailer:2026-12-15"
     },
     {
       "url": "https://seriemaniacos.tv/netflix-e-sony-pictures-liberam-novo-trailer-para-narnia-o-sobrinho-do-mago/",
@@ -455,42 +501,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "vingadores:Trailer:2026-12-15"
-    },
-    {
-      "url": "https://pipocamoderna.com.br/2026/12/senhor-dos-aneis-gollum-teaser/",
-      "title": "NOVO SENHOR DOS ANÉIS REVELA SUBSTITUTO DE VIGGO MORTENSEN NO PRIMEIRO TEASER",
-      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
-      "publishedAt": "2026-12-15T01:17:46+00:00",
-      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/The-Lord-of-the-Rings-The-Hunt-for-Gollum.jpg",
-      "source": "Pipoca Moderna",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-14"
-    },
-    {
-      "url": "https://cinepop.com.br/a-cacada-por-gollum-comeca-no-trailer-legendado-do-novo-o-senhor-dos-aneis-confira-779439/",
-      "title": "A CAÇADA POR GOLLUM COMEÇA NO TRAILER LEGENDADO DO NOVO ‘O SENHOR DOS ANÉIS’; CONFIRA!",
-      "summary": "A Warner Bros. divulgou o primeiro teaser trailer de 'O Senhor dos Anéis: A Caçada a Gollum'.",
-      "publishedAt": "2026-12-14T17:36:57+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/o-senhor-dos-aneis.jpg",
-      "source": "CinePOP",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-14|https://cinepop.com.br/a-cacada-por-gollum-comeca-no-trailer-legendado-do-novo-o-senhor-dos-aneis-confira-779439/"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/o-senhor-dos-aneis-a-cacada-por-gollum-ganha-primeiro-teaser-assista.html",
-      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM GANHA PRIMEIRO TEASER; ASSISTA",
-      "summary": "Jamie Dornan assume o papel de Aragorn na volta à Terra-média",
-      "publishedAt": "2026-12-14T17:34:15+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_Niw62nRQ7_Ix.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-14|https://www.legiaodosherois.com.br/2026/o-senhor-dos-aneis-a-cacada-por-gollum-ganha-primeiro-teaser-assista.html"
     }
   ],
   "streamingRanking": {
