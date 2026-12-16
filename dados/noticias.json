@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T22:13:30.113207+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-16T09:50:51.886278+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 222,
-      "selected": 23
+      "recent": 169,
+      "selected": 13
     },
     {
       "source": "CinePOP",
@@ -16,20 +16,22 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 40,
-      "recent": 3,
+      "recent": 1,
       "selected": 1
     },
     {
@@ -45,8 +47,8 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 5,
-      "selected": 2
+      "recent": 4,
+      "selected": 1
     },
     {
       "source": "GameVicio",
@@ -68,7 +70,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Série Maníacos",
@@ -76,15 +78,15 @@
       "ok": true,
       "read": 10,
       "recent": 6,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 33,
-      "selected": 6
+      "recent": 21,
+      "selected": 2
     },
     {
       "source": "Adrenaline",
@@ -116,7 +118,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 3
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -132,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -347,150 +349,6 @@
       "key": "resident evil:Estreia:2026-12-12"
     },
     {
-      "url": "https://cinepop.com.br/ator-de-a-odisseia-se-junta-ao-elenco-de-scapegoat-novo-suspense-do-diretor-de-hereditario-779197/",
-      "title": "ATOR DE ‘A ODISSEIA’ SE JUNTA AO ELENCO DE ‘SCAPEGOAT’, NOVO SUSPENSE DO DIRETOR DE ‘HEREDITÁRIO’",
-      "summary": "De acordo com o Deadline, Himesh Patel ('A Odisseia') foi confirmado no elenco de 'Scapegoat', novo suspense do diretor Ari Aster ('Hereditário').",
-      "publishedAt": "2026-12-11T22:10:33+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/Himesh-Patel.webp",
-      "source": "CinePOP",
-      "topic": "A Odisseia",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "a odisseia:Elenco:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/scapegoat-ator-de-a-odisseia-entra-para-elenco-novo-ari-aster",
-      "title": "SCAPEGOAT | ATOR DE A ODISSEIA ENTRA PARA O ELENCO DE NOVO FILME DE ARI ASTER",
-      "summary": "O ator, que interpretou Euríloco no épico de Christopher Nolan, assume o papel que seria de Samba Schutte",
-      "publishedAt": "2026-12-11T22:09:06+00:00",
-      "imageUrl": "https://cdn.ome.lt/P8pmN2ECdX0dljRQaoXTNuCi5hM=/1200x630/smart/filters:format(webp)/extras/conteudos/Himesh201.webp",
-      "source": "Omelete",
-      "topic": "A Odisseia",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "a odisseia:Elenco:2026-12-11|https://www.omelete.com.br/filmes/scapegoat-ator-de-a-odisseia-entra-para-elenco-novo-ari-aster"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/avatar-4-james-cameron-pausa-filme-apos-acordo-com-skydance",
-      "title": "AVATAR 4 | JAMES CAMERON PAUSA FILME APÓS ACORDO COM SKYDANCE",
-      "summary": "Diretor afirmou que só retornará a Pandora \"quando a hora for certa\"",
-      "publishedAt": "2026-12-11T19:15:33+00:00",
-      "imageUrl": "https://cdn.ome.lt/O4kZ2lXMctf38vS1X0bclQ-lfxs=/1200x630/smart/filters:format(webp)/extras/conteudos/images87.webp",
-      "source": "Omelete",
-      "topic": "Avatar",
-      "category": "Produção",
-      "language": "pt-BR",
-      "key": "avatar:Produção:2026-12-11"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/honkai-star-rail-final-fantasy-vii-colaboracao",
-      "title": "HONKAI: STAR RAIL ANUNCIA COLABORAÇÃO COM FINAL FANTASY VII: REMAKE",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-11T17:23:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Final Fantasy",
-      "category": "Anúncio",
-      "language": "pt-BR",
-      "key": "final fantasy:Anúncio:2026-12-11"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/batman-parte-2-sebastian-stan-filme-esta-sendo-rodado-ordem-cronologica",
-      "title": "BATMAN: PARTE 2 | SEBASTIAN STAN REVELA QUE FILME ESTÁ SENDO RODADO EM ORDEM CRONOLÓGICA",
-      "summary": "Filme estreia em 2028 nos cinemas",
-      "publishedAt": "2026-12-11T16:48:21+00:00",
-      "imageUrl": "https://cdn.ome.lt/zMfk5xh9tdQ5OGZJvl2lmgeX8Zk=/1200x630/smart/filters:format(webp)/extras/conteudos/sebastian-stan-voltara-como-o-soldado-invernal-em-capitao-america-admiravel-mundo-novo-quarto-filme-do-heroi-foto-divulgacaomarvel-studios.webp",
-      "source": "Omelete",
-      "topic": "Batman",
-      "category": "Filmagens",
-      "language": "pt-BR",
-      "key": "batman:Filmagens:2026-12-11"
-    },
-    {
-      "url": "https://cinepop.com.br/e-ela-lady-gaga-sera-a-sanguinaria-aurelia-em-the-witcher-4-novo-capitulo-da-aclamada-franquia-de-games-779156/",
-      "title": "É ELA! LADY GAGA SERÁ A SANGUINÁRIA AURELIA EM ‘THE WITCHER 4’, NOVO CAPÍTULO DA ACLAMADA FRANQUIA DE GAMES",
-      "summary": "Lady Gaga foi escalada para o elenco de voz e a captura de movimentos em 'The Witcher 4', o aguardado videogame da CD Projekt Red.",
-      "publishedAt": "2026-12-11T14:00:22+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-witcher.jpg",
-      "source": "CinePOP",
-      "topic": "The Witcher",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "the witcher:Elenco:2026-12-11"
-    },
-    {
-      "url": "https://www.nintendoblast.com.br/2026/12/star-wars-knights-of-the-old-republic-remake-confirmado-para-nintendo-switch-2.html",
-      "title": "STAR WARS: KNIGHT OF THE OLD REPUBLIC REMAKE É CONFIRMADO PARA NINTENDO SWITCH 2",
-      "summary": "Jogo reapareceu após anúncio inicial há mais de 5 anos.",
-      "publishedAt": "2026-12-11T12:14:12+00:00",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhguAWQ8c6eaAdj7liN6MhOmonywpR4UuuifmnErYpQbiy6aMxS1CDNAkWbVfPRqXkpBMmYTcq3gmHuevbCuxN5qdQR3vLBWIb9bdZmMxUwHzyO65qihRihfSlPJGGXy03_Cd32vfU-d2gQQDyVExzvsqP9FwLcEmV5J6jW4Jv3l47_2Z8fvy2_cGLQNep3/w1200-h630-p-k-no-nu/KOTOR-Remake-Ann_12-10-26-1024x576.jpg",
-      "source": "Nintendo Blast",
-      "topic": "Star Wars",
-      "category": "Anúncio",
-      "language": "pt-BR",
-      "key": "star wars:Anúncio:2026-12-11"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/gta-6-vence-jogo-do-ano-no-the-game-awards-2026.html",
-      "title": "GTA 6 VENCE JOGO DO ANO NO THE GAME AWARDS 2026",
-      "summary": "Jogo da Rockstar fecha a noite com oito troféus",
-      "publishedAt": "2026-12-11T04:16:37+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_Wna6ABo2l1re-scaled.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "The Game Awards",
-      "category": "Premiação",
-      "language": "pt-BR",
-      "key": "the game awards:Premiação:2026-12-11"
-    },
-    {
-      "url": "https://www.comboinfinito.com.br/principal/the-game-awards-2026-lista-completa-vencedores-goty/",
-      "title": "THE GAME AWARDS 2026: CONFIRA A LISTA DE VENCEDORES DA PREMIAÇÃO",
-      "summary": "The Game Awards 2026 consagra os melhores jogos do ano.",
-      "publishedAt": "2026-12-11T04:14:43+00:00",
-      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2026/11/the-game-awards.jpg",
-      "source": "Combo Infinito",
-      "topic": "The Game Awards",
-      "category": "Premiação",
-      "language": "pt-BR",
-      "key": "the game awards:Premiação:2026-12-11|https://www.comboinfinito.com.br/principal/the-game-awards-2026-lista-completa-vencedores-goty/"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano",
-      "title": "THE GAME AWARDS 2026 | GTA 6 É ELEITO O JOGO DO ANO; CONFIRA A LISTA DE VENCEDORES",
-      "summary": "Confira, em tempo real, os jogos que forem premiados na cerimônia",
-      "publishedAt": "2026-12-11T04:11:55+00:00",
-      "imageUrl": "https://cdn.ome.lt/ie9zCVxN4gi43t8hPlQ9P1HXApQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-10_192719887.png",
-      "source": "Omelete",
-      "topic": "The Game Awards",
-      "category": "Premiação",
-      "language": "pt-BR",
-      "key": "the game awards:Premiação:2026-12-11|https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/the-game-awards-2026-veja-os-vencedores-de-cada-categoria.html",
-      "title": "THE GAME AWARDS 2026: VEJA OS VENCEDORES DE CADA CATEGORIA",
-      "summary": "GTA VI leva Jogo do Ano e fecha com oito troféus",
-      "publishedAt": "2026-12-11T03:28:45+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao__8jh0kCxM2wm.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "The Game Awards",
-      "category": "Premiação",
-      "language": "pt-BR",
-      "key": "the game awards:Premiação:2026-12-11|https://www.legiaodosherois.com.br/2026/the-game-awards-2026-veja-os-vencedores-de-cada-categoria.html"
-    },
-    {
-      "url": "https://www.adrenaline.com.br/games/resident-evil-requiem-dlc-echoes-of-spencer-ganha-data-de-lancamento-e-trailer-com-leon-e-chris/",
-      "title": "RESIDENT EVIL REQUIEM: DLC ECHOES OF SPENCER GANHA DATA DE LANÇAMENTO E TRAILER COM LEON E CHRIS",
-      "summary": "DLC Echoes of Spencer de Resident Evil Requiem chega em 19 de março de 2027 com Leon e Chris caçando Spencer.",
-      "publishedAt": "2026-12-11T03:06:32+00:00",
-      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-ganha-data-de-lancamento-e-trailer-com-leon-e-chris-cover.jpg",
-      "source": "Adrenaline",
-      "topic": "Resident Evil",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "resident evil:Estreia:2026-12-11"
-    },
-    {
       "url": "https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado",
       "title": "MARTA | ALICE CARVALHO É RAINHA DO FUTEBOL EM TRAILER DA CINEBIOGRAFIA, ASSISTA",
       "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
@@ -501,6 +359,30 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "marta:Trailer:2026-12-13"
+    },
+    {
+      "url": "https://pipocamoderna.com.br/2026/12/narnia-trailer-rolling-stones/",
+      "title": "NOVO TRAILER DE NÁRNIA REVELA ASLAN AO SOM DOS ROLLING STONES",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-16T04:38:44+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Aslam-Narnia-Chronicles-The-Magicians-Nephew.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-16"
+    },
+    {
+      "url": "https://cinepop.com.br/novo-trailer-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-confira-779627/",
+      "title": "NOVO TRAILER DE ‘KARŌSHI: CÓDIGO DE HONRA’ PROMETE MUITA AÇÃO ESTILO ‘JOHN WICK’; CONFIRA!",
+      "summary": "'Karōshi: Código de Honra', novo thriller de ação produzido pelo Chad Stahelski – criador da franquia 'John Wick' –, ganhou um novo trailer com cenas…",
+      "publishedAt": "2026-12-15T22:24:31+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/11/karoshi.jpg",
+      "source": "CinePOP",
+      "topic": "John Wick",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "john wick:Trailer:2026-12-15"
     },
     {
       "url": "https://seriemaniacos.tv/netflix-e-sony-pictures-liberam-novo-trailer-para-narnia-o-sobrinho-do-mago/",
@@ -609,30 +491,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "o senhor dos aneis:Trailer:2026-12-14|https://www.legiaodosherois.com.br/2026/o-senhor-dos-aneis-a-cacada-por-gollum-ganha-primeiro-teaser-assista.html"
-    },
-    {
-      "url": "https://cinemacomrapadura.com.br/noticias/631396/o-senhor-dos-aneis-a-cacada-por-gollum-aragorn-gandalf-smeagol-teaser-trailer/",
-      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM | PRIMEIRO TEASER TRAZ JAMIE DORNAN COMO O NOVO ARAGORN — ASSISTA",
-      "summary": "Novo filme tem estreia prevista para 17 de dezembro de 2027.",
-      "publishedAt": "2026-12-14T17:28:08+00:00",
-      "imageUrl": "https://cinemacomrapadura.com.br/imagens/2026/12/20261214-senhor-dos-aneis-cacada-por-gollum-aragorn.jpg",
-      "source": "Cinema com Rapadura",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-14|https://cinemacomrapadura.com.br/noticias/631396/o-senhor-dos-aneis-a-cacada-por-gollum-aragorn-gandalf-smeagol-teaser-trailer/"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/o-senhor-dos-aneis-a-cacada-por-gollum-primeiro-trailer",
-      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM | NOVO FILME DIRIGIDO POR ANDY SERKIS GANHA PRIMEIRO TRAILER; VEJA",
-      "summary": "Filme estreia em dezembro de 2027 nos cinemas",
-      "publishedAt": "2026-12-14T17:03:53+00:00",
-      "imageUrl": "https://cdn.ome.lt/HIeWw78OSf01LdUQ16pCiHHfZ30=/1200x630/smart/filters:format(webp)/extras/conteudos/aragorn_R0TyfsO.webp",
-      "source": "Omelete",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-14|https://www.omelete.com.br/filmes/o-senhor-dos-aneis-a-cacada-por-gollum-primeiro-trailer"
     }
   ],
   "streamingRanking": {
