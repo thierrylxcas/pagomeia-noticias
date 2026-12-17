@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:10:43.383718+00:00",
+  "updatedAt": "2026-12-17T18:58:52.358831+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 181,
-      "selected": 17
+      "recent": 207,
+      "selected": 16
     },
     {
       "source": "CinePOP",
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -45,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 7,
+      "recent": 8,
       "selected": 1
     },
     {
@@ -59,10 +61,8 @@
     {
       "source": "Observatório do Cinema",
       "url": "https://observatoriodocinema.com.br/feed/",
-      "ok": true,
-      "read": 10,
-      "recent": 10,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Pipoca Moderna",
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 23,
+      "recent": 28,
       "selected": 1
     },
     {
@@ -142,10 +142,22 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/a-ilha-do-tesouro-estrela-de-carrie-a-estranha-e-escalada-para-o-novo-projeto-de-ridley-scott-779843/",
+      "title": "‘A ILHA DO TESOURO’: ESTRELA DE ‘CARRIE, A ESTRANHA’ É ESCALADA PARA O NOVO PROJETO DE RIDLEY SCOTT",
+      "summary": "Segundo o Deadline, três novos atores foram escalados para o elenco de 'A Ilha do Tesouro', novo projeto de Ridley Scott para a Sony Pictures.",
+      "publishedAt": "2026-12-17T16:08:41+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/07/carrie-a-estranha.webp",
+      "source": "CinePOP",
+      "topic": "Carrie",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "carrie:Elenco:2026-12-17"
+    },
     {
       "url": "https://cinepop.com.br/adam-scott-dublara-drone-em-star-wars-starfighter-779812/",
       "title": "ADAM SCOTT DUBLARÁ DROIDE EM ‘STAR WARS: STARFIGHTER’",
@@ -385,6 +397,18 @@
       "key": "marta:Trailer:2026-12-13"
     },
     {
+      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-primeiro-trailer-previsao-lancamento-jumanji",
+      "title": "THE LEGEND OF ZELDA | PRIMEIRO TRAILER DO LIVE-ACTION GANHA PREVISÃO DE LANÇAMENTO",
+      "summary": "Adaptação estreia em abril e será lançada pela Sony",
+      "publishedAt": "2026-12-17T16:53:29+00:00",
+      "imageUrl": "https://cdn.ome.lt/ZgIGaJehiH_sYD7hIPsHtZYZKa0=/1200x630/smart/filters:format(webp)/extras/conteudos/the-first-images-from-the-legend-of-zelda-movie-are-here-150309616.webp",
+      "source": "Omelete",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-17"
+    },
+    {
       "url": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
       "title": "ASLAN DE MERYL STREEP É ‘ASTONISHING’, DIZ ‘NARNIA’ DIRETOR GRETA GERWIG ENQUANTO TRAILER INFLAMA CASTING BACKLASH: ESSA VOZ É ‘A FONTE DE TUDO’",
       "summary": "",
@@ -505,18 +529,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "narnia:Trailer:2026-12-15|https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo"
-    },
-    {
-      "url": "https://cinepop.com.br/prepare-se-para-uma-aventura-magica-com-o-novo-trailer-de-narnia-o-sobrinho-do-mago-779552/",
-      "title": "PREPARE-SE PARA UMA AVENTURA MÁGICA COM O NOVO TRAILER DE ‘NÁRNIA: O SOBRINHO DO MAGO’",
-      "summary": "A Netflix divulgou o novo trailer oficial de 'Nárnia: O Sobrinho do Mago', nova adaptação dos livros de C.S.",
-      "publishedAt": "2026-12-15T13:05:55+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/narnia-5.jpg",
-      "source": "CinePOP",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-15|https://cinepop.com.br/prepare-se-para-uma-aventura-magica-com-o-novo-trailer-de-narnia-o-sobrinho-do-mago-779552/"
     }
   ],
   "streamingRanking": {
