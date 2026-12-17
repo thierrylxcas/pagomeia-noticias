@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:40:45.373413+00:00",
+  "updatedAt": "2026-12-17T01:02:58.146594+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 193,
-      "selected": 16
+      "recent": 212,
+      "selected": 17
     },
     {
       "source": "CinePOP",
@@ -45,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 6,
+      "recent": 7,
       "selected": 1
     },
     {
@@ -144,6 +144,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/star-wars-starfighter-adam-scott-droide-filme-ryan-gosling",
+      "title": "STAR WARS: STARFIGHTER | ADAM SCOTT SERÁ DRÓIDE NO FILME COM RYAN GOSLING",
+      "summary": "Fã da franquia, ator é o mais novo nome confirmado no elenco",
+      "publishedAt": "2026-12-16T20:55:51+00:00",
+      "imageUrl": "https://cdn.ome.lt/M6K_KvAY_vZ6RO4yHDDHrmkxey0=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-16_174627.png",
+      "source": "Omelete",
+      "topic": "Star Wars",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "star wars:Elenco:2026-12-16"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/superman-2-homem-do-amanha-david-corenswet-diz-que-sequencia-sera-melhor",
       "title": "SUPERMAN 2: HOMEM DO AMANHÃ | DAVID CORENSWET EXPLICA POR QUE SEQUÊNCIA SERÁ MELHOR QUE SUPERMAN",
