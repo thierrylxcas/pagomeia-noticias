@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T01:02:58.146594+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-17T07:03:52.657322+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 212,
+      "recent": 176,
       "selected": 17
     },
     {
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -83,8 +85,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 25,
-      "selected": 2
+      "recent": 21,
+      "selected": 1
     },
     {
       "source": "Adrenaline",
@@ -140,10 +142,22 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/adam-scott-dublara-drone-em-star-wars-starfighter-779812/",
+      "title": "ADAM SCOTT DUBLARÁ DROIDE EM ‘STAR WARS: STARFIGHTER’",
+      "summary": "De acordo com o Deadline, Adam Scott ('Ruptura') foi confirmado no elenco de 'Star Wars: Starfighter'.",
+      "publishedAt": "2026-12-17T03:04:26+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/star-wars-starfighter-adam-scott.jpg",
+      "source": "CinePOP",
+      "topic": "Star Wars",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "star wars:Elenco:2026-12-17"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/star-wars-starfighter-adam-scott-droide-filme-ryan-gosling",
       "title": "STAR WARS: STARFIGHTER | ADAM SCOTT SERÁ DRÓIDE NO FILME COM RYAN GOSLING",
@@ -359,18 +373,6 @@
       "key": "harry potter:Estreia:2026-12-13"
     },
     {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/12/resident-evil-requiem-dlc-fragments-antologia-animada-mappa-wit-studio-orange",
-      "title": "RESIDENT EVIL REQUIEM GANHARÁ DLC, BEM COMO ANTOLOGIA DE CURTAS ANIMADOS PELOS ESTÚDIOS MAPPA, WIT STUDIO E ORANGE",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-12T19:15:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Resident Evil",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "resident evil:Estreia:2026-12-12"
-    },
-    {
       "url": "https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado",
       "title": "MARTA | ALICE CARVALHO É RAINHA DO FUTEBOL EM TRAILER DA CINEBIOGRAFIA, ASSISTA",
       "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
@@ -381,6 +383,20 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "marta:Trailer:2026-12-13"
+    },
+    {
+      "url": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
+      "title": "ASLAN DE MERYL STREEP É ‘ASTONISHING’, DIZ ‘NARNIA’ DIRETOR GRETA GERWIG ENQUANTO TRAILER INFLAMA CASTING BACKLASH: ESSA VOZ É ‘A FONTE DE TUDO’",
+      "summary": "",
+      "publishedAt": "2026-12-17T06:07:35+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Lucas-Museum-Of-Narrative-Art-Opening-Night-1000.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "originalTitle": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
+      "translationKey": "11d4b2292e31a10c15655167dbe7880193ea3b416b438165544205d2cef47652",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-17"
     },
     {
       "url": "https://cinepop.com.br/novo-trailer-legendado-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-779768/",
@@ -501,18 +517,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "narnia:Trailer:2026-12-15|https://cinepop.com.br/prepare-se-para-uma-aventura-magica-com-o-novo-trailer-de-narnia-o-sobrinho-do-mago-779552/"
-    },
-    {
-      "url": "https://cinepop.com.br/marvel-presta-homenagem-a-patrick-stewart-com-novo-teaser-de-vingadores-doutor-destino-confira-779512/",
-      "title": "MARVEL PRESTA HOMENAGEM A PATRICK STEWART COM NOVO TEASER DE ‘VINGADORES: DOUTOR DESTINO’; CONFIRA!",
-      "summary": "A Marvel Studios divulgou um novo teaser oficial de 'Vingadores: Doutor Destino', filme que dá início à conclusão da Saga do Multiverso do MCU.",
-      "publishedAt": "2026-12-15T08:29:46+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/patrick-stewart-2-1000-16x9-1.webp",
-      "source": "CinePOP",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-15"
     }
   ],
   "streamingRanking": {
