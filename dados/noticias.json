@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:03:52.657322+00:00",
+  "updatedAt": "2026-12-17T14:10:43.383718+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 176,
+      "recent": 181,
       "selected": 17
     },
     {
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -61,8 +59,10 @@
     {
       "source": "Observatório do Cinema",
       "url": "https://observatoriodocinema.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "read": 10,
+      "recent": 10,
+      "selected": 0
     },
     {
       "source": "Pipoca Moderna",
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 21,
+      "recent": 23,
       "selected": 1
     },
     {
