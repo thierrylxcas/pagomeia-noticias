@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:15:58.863526+00:00",
+  "updatedAt": "2026-12-18T13:56:29.267294+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 201,
-      "selected": 10
+      "recent": 209,
+      "selected": 11
     },
     {
       "source": "CinePOP",
@@ -56,7 +56,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Observatório do Cinema",
@@ -118,7 +118,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Deadline",
@@ -126,7 +126,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -134,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -146,6 +146,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-tem-maior-pre-estreia-da-historia-da-bilheteria-dos-eua",
+      "title": "VINGADORES: DOUTOR DESTINO TEM MAIOR PRÉ-ESTREIA DA HISTÓRIA DA BILHETERIA DOS EUA",
+      "summary": "Duna: Parte 3 também foi um sucesso, superando os números da Parte 2",
+      "publishedAt": "2026-12-18T12:15:17+00:00",
+      "imageUrl": "https://cdn.ome.lt/AxnwrDr8Q8R22z67VEHa9LI4H-M=/1200x630/smart/filters:format(webp)/extras/conteudos/image_2mFlQPX.png",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "vingadores:Bilheteria:2026-12-18"
+    },
     {
       "url": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
       "title": "‘DIGGER’ ESTÁ DE VOLTA DOS MORTOS? CINCO LISTAS DE OSCAR TÊM TOM CRUISE’S BOX OFFICE BOMBA NA MELHOR CONVERSA DE IMAGEM",
@@ -161,23 +173,11 @@
       "key": "oscar:Premiação:2026-12-17"
     },
     {
-      "url": "https://ovicio.com.br/20-detalhes-referencias-e-easter-eggs-de-vingadores-doutor-destino/",
-      "title": "20 DETALHES, REFERÊNCIAS E EASTER-EGGS DE VINGADORES: DOUTOR DESTINO",
-      "summary": "Confira 20 easter eggs e referências de Vingadores: Doutor Destino e suas conexões com os quadrinhos e Vingadores: Guerras Secretas.",
-      "publishedAt": "2026-12-17T23:09:02+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261217-destino-doom.jpg",
-      "source": "O Vício",
-      "topic": "Vingadores",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "vingadores:Pôster:2026-12-17"
-    },
-    {
       "url": "https://cinepop.com.br/a-ilha-do-tesouro-estrela-de-carrie-a-estranha-e-escalada-para-o-novo-projeto-de-ridley-scott-779843/",
       "title": "‘A ILHA DO TESOURO’: ESTRELA DE ‘CARRIE, A ESTRANHA’ É ESCALADA PARA O NOVO PROJETO DE RIDLEY SCOTT",
-      "summary": "Segundo o Deadline, três novos atores foram escalados para o elenco de 'A Ilha do Tesouro', novo projeto de Ridley Scott para a Sony Pictures.",
+      "summary": "Segundo o Deadline, três novos atores foram escalados para o elenco de ‘A Ilha do Tesouro’, novo projeto de Ridley Scott para a Sony Pictures.",
       "publishedAt": "2026-12-17T16:08:41+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/07/carrie-a-estranha.webp",
+      "imageUrl": "",
       "source": "CinePOP",
       "topic": "Carrie",
       "category": "Elenco",
@@ -363,6 +363,30 @@
       "key": "gta:Produção:2026-12-14"
     },
     {
+      "url": "https://ovicio.com.br/pokemon-nova-temporada-do-anime-ganha-teaser-e-confirma-previsao-para-outubro-de-2027/",
+      "title": "POKÉMON: NOVA TEMPORADA DO ANIME GANHA TEASER E CONFIRMA PREVISÃO PARA OUTUBRO DE 2027",
+      "summary": "Com a conclusão de mais um arco de Pokémon: Horizontes na TV japonesa, foi divulgado o teaser da nova temporada do anime.",
+      "publishedAt": "2026-12-18T12:14:43+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261218-pokemon-capitao-pikachu-ovicio.webp",
+      "source": "O Vício",
+      "topic": "Pokémon",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "pokemon:Trailer:2026-12-18"
+    },
+    {
+      "url": "https://www.gamevicio.com/noticias/2026/12/injustice-3-novidades-janeiro-2027/",
+      "title": "NETHERREALM DIVULGA NOVO TEASER DE INJUSTICE 3 E PROMETE NOVIDADES PARA JANEIRO",
+      "summary": "NetherRealm divulga teaser de Injustice 3 e anuncia novidades para janeiro de 2027.",
+      "publishedAt": "2026-12-18T12:03:58+00:00",
+      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/injustice-3-apresentacao-janeiro-2027.jpg",
+      "source": "GameVicio",
+      "topic": "Batman",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "batman:Trailer:2026-12-18"
+    },
+    {
       "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
       "title": "‘NARNIA’ TRAILER FAÍSCAS OUTRA PETIÇÃO PARA REFORMULAR MERYL STREEP’S ASLAN COM “ATOR VOZ MALE”",
       "summary": "Apesar de um selo de aprovação de sua antecessora, Meryl Streep está enfrentando uma reação contínua sobre seu elenco como a nova voz de Aslan.",
@@ -485,30 +509,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "o senhor dos aneis:Trailer:2026-12-15"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/narnia-o-sobrinho-do-mago-ganha-novo-trailer-com-a-voz-de-aslan.html",
-      "title": "NÁRNIA: O SOBRINHO DO MAGO GANHA NOVO TRAILER COM A VOZ DE ASLAN",
-      "summary": "Meryl Streep dá voz ao leão na aventura de Greta Gerwig",
-      "publishedAt": "2026-12-15T14:07:20+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_R7pLFbnJtiIE.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-15|https://www.legiaodosherois.com.br/2026/narnia-o-sobrinho-do-mago-ganha-novo-trailer-com-a-voz-de-aslan.html"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo",
-      "title": "NÁRNIA | NOVO TRAILER MOSTRA ASLAN DESPERTANDO O MUNDO MÁGICO COM SEU CANTO",
-      "summary": "Você já viu um mundo nascer?”: prévia de Nárnia: O Sobrinho do Mago apresenta a voz de Aslan pela primeira vez e detalha mais seu…",
-      "publishedAt": "2026-12-15T13:20:00+00:00",
-      "imageUrl": "https://cdn.ome.lt/nm3z_swZwBgwqd53xuh3vf9bsY8=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-15_102222.png",
-      "source": "Omelete",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-15|https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo"
     }
   ],
   "streamingRanking": {
