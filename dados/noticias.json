@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:56:29.267294+00:00",
+  "updatedAt": "2026-12-18T18:33:07.888514+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 209,
-      "selected": 11
+      "recent": 227,
+      "selected": 14
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -30,8 +30,8 @@
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
-      "read": 40,
-      "recent": 2,
+      "read": 41,
+      "recent": 3,
       "selected": 1
     },
     {
@@ -40,14 +40,14 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Café com Nerd",
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 7,
+      "recent": 8,
       "selected": 1
     },
     {
@@ -56,7 +56,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Observatório do Cinema",
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 27,
+      "recent": 30,
       "selected": 1
     },
     {
@@ -134,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -142,10 +142,100 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     }
   ],
   "items": [
+    {
+      "url": "https://deadline.com/2026/12/indie-fillms-opening-la-gradiva-to-hold-a-mountain-tutu-1237254338/",
+      "title": "CANNES PRÊMIO VENCEDOR ‘LA GRADIVA’, OSCAR LISTADO COMO ‘PARA SEGURAR UMA MONTANHA’ ABERTO EM LANÇAMENTO LIMITADO NO MEIO DE FÉRIAS TENTPOLE ESMAGAMENTO – VISUALIZAÇÃO ESPECIAL",
+      "summary": "'La Gradiva', 'To Hold A Mountain', 'Tutu' são novos filmes indie que se abrem num fim de semana 'Avengers' e 'Dune'. 'The Debut' mantém-se em cinco telas.",
+      "publishedAt": "2026-12-18T18:30:00+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/La-Gradiva-and-To-Hold-A-Mountain.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "Cannes Prize Winner ‘La Gradiva’, Oscar Shortlisted ‘To Hold a Mountain’ Open in Limited Release Amid Holiday Tentpole Crush – Specialty Preview",
+      "translationKey": "465e0a173127ff2858fd0a65f7a14dce8c0ab4d5c948637a345042dc757fd719",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-18"
+    },
+    {
+      "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+      "title": "‘DUNE: PARTE TRÊS’ CHINA ADVANCE SCREENINGS CANCELADO EM MEIO À CONTROVÉRSIA DE DALAI LAMA",
+      "summary": "Pré-visualizações de fim de semana de 'Dune: Part Three' em Pequim, Xangai e Shenzhen foram tiradas após o figurinista citar o Dalai Lama.",
+      "publishedAt": "2026-12-18T17:30:18+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/DUN3-24749-1.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Duna",
+      "category": "Cancelamento",
+      "originalTitle": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+      "translationKey": "1983a9a492aff4338bab763cbcb384b205a1f60a01ec2209248f9c81117a139e",
+      "language": "pt-BR",
+      "key": "duna:Cancelamento:2026-12-18"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/the-pitt-serie-hbo-max-3a-temporada-poster",
+      "title": "THE PITT | HBO MAX DIVULGA PÔSTER DA 3ª TEMPORADA; CONFIRA",
+      "summary": "Novos episódios da série vencedora do Emmy estreiam em janeiro na plataforma",
+      "publishedAt": "2026-12-18T16:49:11+00:00",
+      "imageUrl": "https://cdn.ome.lt/Zi-AyCSNlM2cp-d3SuXEITcFYKw=/1200x630/smart/filters:format(webp)/extras/conteudos/the-pitt_1.webp",
+      "source": "Omelete",
+      "topic": "The Pitt",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "the pitt:Pôster:2026-12-18"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/duna-parte-3-lancamento-china-polemica-figurinista-dalai-lama",
+      "title": "DUNA: PARTE 3 | LANÇAMENTO NA CHINA ESTÁ EM RISCO APÓS DECLARAÇÃO DE FIGURINISTA",
+      "summary": "Pré-estreias do filme estão sendo canceladas no país após Jacqueline West citar o Dalai Lama como inspiração para o visual de Paul Atreides; entenda",
+      "publishedAt": "2026-12-18T16:27:44+00:00",
+      "imageUrl": "https://cdn.ome.lt/nMLl73ZGfh4pKJQcFuTYAIYUmFw=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-18T134104.833.webp",
+      "source": "Omelete",
+      "topic": "Duna",
+      "category": "Cancelamento",
+      "language": "pt-BR",
+      "key": "duna:Cancelamento:2026-12-18|https://www.omelete.com.br/filmes/duna-parte-3-lancamento-china-polemica-figurinista-dalai-lama"
+    },
+    {
+      "url": "https://ovicio.com.br/duna-parte-3-tem-sessoes-canceladas-na-china-apos-polemica-com-figurinista/",
+      "title": "DUNA: PARTE 3 TEM SESSÕES CANCELADAS NA CHINA APÓS POLÊMICA COM FIGURINISTA",
+      "summary": "A China cancelou sessões antecipadas de Duna: Parte 3 após polêmica de figurinista.",
+      "publishedAt": "2026-12-18T16:13:59+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/10/20261029-paul-atreides-em-duna-3.jpg",
+      "source": "O Vício",
+      "topic": "Duna",
+      "category": "Cancelamento",
+      "language": "pt-BR",
+      "key": "duna:Cancelamento:2026-12-18|https://ovicio.com.br/duna-parte-3-tem-sessoes-canceladas-na-china-apos-polemica-com-figurinista/"
+    },
+    {
+      "url": "https://variety.com/2026/tv/global/clayface-star-tom-rhys-harries-joins-afonsos-smile-film-1236978473/",
+      "title": "‘CLAYFACE’ BREAKOUT STAR TOM RHYS HARRIES JUNTA-SE AO ELENCO PRINCIPAL DE JOÃO PEDRO RODRIGUES’ ‘AFONSO’S SMILE’ (EXCLUSIVE)",
+      "summary": "O Director Português João Pedro Rodrigues lançou o \"Clayface Brockout\" Tom Rhys Harries no Sorriso de Afonso, um drama gay que se passa na década de 1970 em Lisboa",
+      "publishedAt": "2026-12-18T14:30:00+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/tom-rhys-harries.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Batman",
+      "category": "Elenco",
+      "originalTitle": "‘Clayface’ Breakout Star Tom Rhys Harries Joins Lead Cast of Joao Pedro Rodrigues’ ‘Afonso’s Smile’ (EXCLUSIVE)",
+      "translationKey": "41cca9413d8cab968d5740d1fb8804706afd7de165d8ef580f2d661022a762cb",
+      "language": "pt-BR",
+      "key": "batman:Elenco:2026-12-18"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-anuncio-nintendo-direct-dez-trailer",
+      "title": "THE LEGEND OF ZELDA | TRAILER DO FILME LIVE-ACTION GANHA DATA DE LANÇAMENTO",
+      "summary": "Nintendo realizará uma apresentação Direct na próxima semana, com as primeiras cenas da adaptação cinematográfica",
+      "publishedAt": "2026-12-18T14:12:12+00:00",
+      "imageUrl": "https://cdn.ome.lt/YSqCB4msIMhoZqQH5dj6pp8_kHI=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-18T111240.736.webp",
+      "source": "Omelete",
+      "topic": "Zelda",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "zelda:Estreia:2026-12-18"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-tem-maior-pre-estreia-da-historia-da-bilheteria-dos-eua",
       "title": "VINGADORES: DOUTOR DESTINO TEM MAIOR PRÉ-ESTREIA DA HISTÓRIA DA BILHETERIA DOS EUA",
@@ -363,6 +453,56 @@
       "key": "gta:Produção:2026-12-14"
     },
     {
+      "url": "https://deadline.com/2026/12/james-gunn-update-man-of-tomorrow-trailer-release-1237254485/",
+      "title": "JAMES GUNN COMPARTILHA ATUALIZAÇÃO SOBRE ‘HOMEM DE AMANHÃ’ TRAILER RELEASE",
+      "summary": "James Gunn enrolou a fotografia principal para a sequência do Superman Man of Tomorrow, e os fãs estão ansiosos para ver o trailer.",
+      "publishedAt": "2026-12-18T18:27:50+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2025/07/james-gunn-superman.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "DC",
+      "category": "Trailer",
+      "originalTitle": "James Gunn Shares Update On ‘Man Of Tomorrow’ Trailer Release",
+      "translationKey": "8c07d6be5daff7e0fcd80c5929b7447986824e321de9461c3c890d37b4e97495",
+      "language": "pt-BR",
+      "key": "dc:Trailer:2026-12-18"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/a-lenda-de-zelda-veja-quando-saem-as-primeiras-cenas-do-filme.html",
+      "title": "A LENDA DE ZELDA: VEJA QUANDO SAEM AS PRIMEIRAS CENAS DO FILME",
+      "summary": "Terça é dia de ver Hyrule em movimento",
+      "publishedAt": "2026-12-18T16:29:14+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_yu3aL0RUizwT-scaled.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "Zelda",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "zelda:Primeiras cenas:2026-12-18"
+    },
+    {
+      "url": "https://cinepop.com.br/video-nos-leva-aos-bastidores-de-harry-potter-e-a-pedra-filosofal-nova-serie-da-hbo-779975/",
+      "title": "VÍDEO NOS LEVA AOS BASTIDORES DE ‘HARRY POTTER E A PEDRA FILOSOFAL’, NOVA SÉRIE DA HBO",
+      "summary": "A HBO divulgou o novo vídeo promocional da 1ª temporada de ‘Harry Potter’, adaptação da saga de romances best-seller de J.K.",
+      "publishedAt": "2026-12-18T16:17:32+00:00",
+      "imageUrl": "",
+      "source": "CinePOP",
+      "topic": "Harry Potter",
+      "category": "Bastidores",
+      "language": "pt-BR",
+      "key": "harry potter:Bastidores:2026-12-18"
+    },
+    {
+      "url": "https://cinepop.com.br/elizabeth-banks-tem-sua-paciencia-testada-no-teaser-de-shes-fine-nova-comedia-do-apple-tv-779959/",
+      "title": "ELIZABETH BANKS TEM SUA PACIÊNCIA TESTADA NO TEASER DE ‘SHE’S FINE’, NOVA COMÉDIA DO APPLE TV",
+      "summary": "O Apple TV divulgou o primeiro teaser promocional de ‘She’s Fine’, nova série de comédia estrelada por Elizabeth Banks (‘Jogos Vorazes’).",
+      "publishedAt": "2026-12-18T15:37:09+00:00",
+      "imageUrl": "",
+      "source": "CinePOP",
+      "topic": "Jogos Vorazes",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "jogos vorazes:Trailer:2026-12-18"
+    },
+    {
       "url": "https://ovicio.com.br/pokemon-nova-temporada-do-anime-ganha-teaser-e-confirma-previsao-para-outubro-de-2027/",
       "title": "POKÉMON: NOVA TEMPORADA DO ANIME GANHA TEASER E CONFIRMA PREVISÃO PARA OUTUBRO DE 2027",
       "summary": "Com a conclusão de mais um arco de Pokémon: Horizontes na TV japonesa, foi divulgado o teaser da nova temporada do anime.",
@@ -373,18 +513,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "pokemon:Trailer:2026-12-18"
-    },
-    {
-      "url": "https://www.gamevicio.com/noticias/2026/12/injustice-3-novidades-janeiro-2027/",
-      "title": "NETHERREALM DIVULGA NOVO TEASER DE INJUSTICE 3 E PROMETE NOVIDADES PARA JANEIRO",
-      "summary": "NetherRealm divulga teaser de Injustice 3 e anuncia novidades para janeiro de 2027.",
-      "publishedAt": "2026-12-18T12:03:58+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/injustice-3-apresentacao-janeiro-2027.jpg",
-      "source": "GameVicio",
-      "topic": "Batman",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "batman:Trailer:2026-12-18"
     },
     {
       "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
@@ -473,42 +601,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "harry potter:Trailer:2026-12-16"
-    },
-    {
-      "url": "https://pipocamoderna.com.br/2026/12/narnia-trailer-rolling-stones/",
-      "title": "NOVO TRAILER DE NÁRNIA REVELA ASLAN AO SOM DOS ROLLING STONES",
-      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
-      "publishedAt": "2026-12-16T04:38:44+00:00",
-      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Aslam-Narnia-Chronicles-The-Magicians-Nephew.jpg",
-      "source": "Pipoca Moderna",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-16"
-    },
-    {
-      "url": "https://seriemaniacos.tv/netflix-e-sony-pictures-liberam-novo-trailer-para-narnia-o-sobrinho-do-mago/",
-      "title": "NETFLIX E SONY PICTURES LIBERAM NOVO TRAILER PARA ‘NÁRNIA: O SOBRINHO DO MAGO’",
-      "summary": "A Netflix e Sony Pictures liberaram um novo trailer para Nárnia: O Sobrinho do Mago, nova adaptação do clássico As Crônicas de Nárnia.",
-      "publishedAt": "2026-12-15T19:39:16+00:00",
-      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/sfasdfasd.jpg",
-      "source": "Série Maníacos",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-15"
-    },
-    {
-      "url": "https://www.comboinfinito.com.br/principal/the-lord-of-the-rings-the-hunt-for-gollum-primeiro-trailer/",
-      "title": "THE LORD OF THE RINGS: THE HUNT FOR GOLLUM GANHA PRIMEIRO TRAILER",
-      "summary": "com Jamie Dornan como Aragorn e o retorno de Ian McKellen como Gandalf.",
-      "publishedAt": "2026-12-15T18:52:45+00:00",
-      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2026/12/Lords-of-the-rings-1200x628-1.jpg",
-      "source": "Combo Infinito",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-15"
     }
   ],
   "streamingRanking": {
