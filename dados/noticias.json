@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:40:27.499749+00:00",
+  "updatedAt": "2026-12-18T01:45:34.548968+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 222,
+      "recent": 232,
       "selected": 16
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 8,
+      "recent": 9,
       "selected": 1
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -132,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -144,6 +144,20 @@
     }
   ],
   "items": [
+    {
+      "url": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+      "title": "‘DIGGER’ ESTÁ DE VOLTA DOS MORTOS? CINCO LISTAS DE OSCAR TÊM TOM CRUISE’S BOX OFFICE BOMBA NA MELHOR CONVERSA DE IMAGEM",
+      "summary": "Tom Cruise e Alejandro G.",
+      "publishedAt": "2026-12-17T23:46:58+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/digger-2.jpg?crop=0px%2C1px%2C1000px%2C562px&resize=1000%2C563",
+      "source": "Variety",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+      "translationKey": "dd3e79f3e9494760a05ed0667a9e3b420551e3a4a4ccd1c3ecf5fa16a61da12c",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-17"
+    },
     {
       "url": "https://cinepop.com.br/a-ilha-do-tesouro-estrela-de-carrie-a-estranha-e-escalada-para-o-novo-projeto-de-ridley-scott-779843/",
       "title": "‘A ILHA DO TESOURO’: ESTRELA DE ‘CARRIE, A ESTRANHA’ É ESCALADA PARA O NOVO PROJETO DE RIDLEY SCOTT",
@@ -395,6 +409,20 @@
       "key": "marta:Trailer:2026-12-13"
     },
     {
+      "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
+      "title": "‘NARNIA’ TRAILER FAÍSCAS OUTRA PETIÇÃO PARA REFORMULAR MERYL STREEP’S ASLAN COM “ATOR VOZ MALE”",
+      "summary": "Apesar de um selo de aprovação de sua antecessora, Meryl Streep está enfrentando uma reação contínua sobre seu elenco como a nova voz de Aslan.",
+      "publishedAt": "2026-12-17T23:19:51+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Aslan-Meryl-Streep-2-shot.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "originalTitle": "‘Narnia’ Trailer Sparks Another Petition To Recast Meryl Streep’s Aslan With “Male Voice Actor”",
+      "translationKey": "57abe0fce5fe284906fab9ef273a778d57ed39f2a3d8b119435fcb97d7828bf4",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-17"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-primeiro-trailer-previsao-lancamento-jumanji",
       "title": "THE LEGEND OF ZELDA | PRIMEIRO TRAILER DO LIVE-ACTION GANHA PREVISÃO DE LANÇAMENTO",
       "summary": "Adaptação estreia em abril e será lançada pela Sony",
@@ -418,7 +446,7 @@
       "originalTitle": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
       "translationKey": "11d4b2292e31a10c15655167dbe7880193ea3b416b438165544205d2cef47652",
       "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-17"
+      "key": "narnia:Trailer:2026-12-17|https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/"
     },
     {
       "url": "https://cinepop.com.br/novo-trailer-legendado-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-779768/",
@@ -515,18 +543,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "narnia:Trailer:2026-12-15|https://www.legiaodosherois.com.br/2026/narnia-o-sobrinho-do-mago-ganha-novo-trailer-com-a-voz-de-aslan.html"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo",
-      "title": "NÁRNIA | NOVO TRAILER MOSTRA ASLAN DESPERTANDO O MUNDO MÁGICO COM SEU CANTO",
-      "summary": "Você já viu um mundo nascer?”: prévia de Nárnia: O Sobrinho do Mago apresenta a voz de Aslan pela primeira vez e detalha mais seu…",
-      "publishedAt": "2026-12-15T13:20:00+00:00",
-      "imageUrl": "https://cdn.ome.lt/nm3z_swZwBgwqd53xuh3vf9bsY8=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-15_102222.png",
-      "source": "Omelete",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-15|https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo"
     }
   ],
   "streamingRanking": {
