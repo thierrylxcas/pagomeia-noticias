@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:33:07.888514+00:00",
+  "updatedAt": "2026-12-18T22:22:09.384421+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 227,
+      "recent": 238,
       "selected": 14
     },
     {
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 4
     },
     {
       "source": "O Vício",
@@ -24,14 +24,14 @@
       "ok": true,
       "read": 14,
       "recent": 14,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
-      "read": 41,
-      "recent": 3,
+      "read": 42,
+      "recent": 4,
       "selected": 1
     },
     {
@@ -47,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 8,
+      "recent": 10,
       "selected": 1
     },
     {
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 30,
+      "recent": 32,
       "selected": 1
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Combo Infinito",
@@ -126,7 +126,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -142,21 +142,45 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     }
   ],
   "items": [
     {
+      "url": "https://www.adrenaline.com.br/games/primeiro-trailer-do-filme-de-the-legend-of-zelda-ganha-data-de-estreia/",
+      "title": "PRIMEIRO TRAILER DO FILME DE THE LEGEND OF ZELDA GANHA DATA DE ESTREIA",
+      "summary": "O filme de The Legend of Zelda vai receber uma transmissão Direct totalmente direcionada a ele",
+      "publishedAt": "2026-12-18T21:01:51+00:00",
+      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Trailer-Zelda-Direct-Nintendo.jpeg",
+      "source": "Adrenaline",
+      "topic": "Zelda",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "zelda:Estreia:2026-12-18"
+    },
+    {
+      "url": "https://seriemaniacos.tv/seu-amigao-da-vizinhanca-homem-aranha-disney-divulga-data-de-estreia-da-segunda-temporada-da-serie-animada/",
+      "title": "‘SEU AMIGÃO DA VIZINHANÇA HOMEM-ARANHA’: DISNEY+ DIVULGA DATA DE ESTREIA DA SEGUNDA TEMPORADA DA SÉRIE ANIMADA",
+      "summary": "O Disney+ divulgou a data de estreia da segunda temporada da série animada Seu Amigão da Vizinhança Homem-Aranha, da Marvel Animation.",
+      "publishedAt": "2026-12-18T20:46:49+00:00",
+      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/sfsfs.jpg",
+      "source": "Série Maníacos",
+      "topic": "Homem-Aranha",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "homem-aranha:Estreia:2026-12-18"
+    },
+    {
       "url": "https://deadline.com/2026/12/indie-fillms-opening-la-gradiva-to-hold-a-mountain-tutu-1237254338/",
-      "title": "CANNES PRÊMIO VENCEDOR ‘LA GRADIVA’, OSCAR LISTADO COMO ‘PARA SEGURAR UMA MONTANHA’ ABERTO EM LANÇAMENTO LIMITADO NO MEIO DE FÉRIAS TENTPOLE ESMAGAMENTO – VISUALIZAÇÃO ESPECIAL",
+      "title": "CANNES PRÊMIO VENCEDOR ‘LA GRADIVA’, OSCAR-SHORTLIST ‘PARA SEGURAR UMA MONTANHA’ ABERTO EM LANÇAMENTO LIMITADO EM MEIO A FÉRIAS TENTPOLE ESMAGAMENTO – VISUALIZAÇÃO ESPECIAL",
       "summary": "'La Gradiva', 'To Hold A Mountain', 'Tutu' são novos filmes indie que se abrem num fim de semana 'Avengers' e 'Dune'. 'The Debut' mantém-se em cinco telas.",
       "publishedAt": "2026-12-18T18:30:00+00:00",
       "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/La-Gradiva-and-To-Hold-A-Mountain.jpg?w=1024",
       "source": "Deadline",
       "topic": "Oscar",
       "category": "Premiação",
-      "originalTitle": "Cannes Prize Winner ‘La Gradiva’, Oscar Shortlisted ‘To Hold a Mountain’ Open in Limited Release Amid Holiday Tentpole Crush – Specialty Preview",
-      "translationKey": "465e0a173127ff2858fd0a65f7a14dce8c0ab4d5c948637a345042dc757fd719",
+      "originalTitle": "Cannes Prize Winner ‘La Gradiva’, Oscar-Shortlisted ‘To Hold A Mountain’ Open In Limited Release Amid Holiday Tentpole Crush – Specialty Preview",
+      "translationKey": "64bc83cf9892a0b9ffd2214c7c7caa615d4ef7f328a513fe016e329197b122d9",
       "language": "pt-BR",
       "key": "oscar:Premiação:2026-12-18"
     },
@@ -234,7 +258,7 @@
       "topic": "Zelda",
       "category": "Estreia",
       "language": "pt-BR",
-      "key": "zelda:Estreia:2026-12-18"
+      "key": "zelda:Estreia:2026-12-18|https://www.omelete.com.br/filmes/the-legend-of-zelda-anuncio-nintendo-direct-dez-trailer"
     },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-tem-maior-pre-estreia-da-historia-da-bilheteria-dos-eua",
@@ -453,6 +477,30 @@
       "key": "gta:Produção:2026-12-14"
     },
     {
+      "url": "https://cinepop.com.br/peter-parker-enfrenta-nova-ameaca-no-trailer-dublado-da-2a-temporada-de-seu-amigao-da-vizinhanca-homem-aranha-779991/",
+      "title": "PETER PARKER ENFRENTA NOVA AMEAÇA NO TRAILER DUBLADO DA 2ª TEMPORADA DE ‘SEU AMIGÃO DA VIZINHANÇA: HOMEM-ARANHA’",
+      "summary": "A Marvel Studios e o Disney+ divulgaram o trailer dublado da 2ª temporada da aclamada série animada ‘Seu Amigão da Vizinhança: Homem-Aranha‘.",
+      "publishedAt": "2026-12-18T21:52:04+00:00",
+      "imageUrl": "",
+      "source": "CinePOP",
+      "topic": "Homem-Aranha",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "homem-aranha:Trailer:2026-12-18"
+    },
+    {
+      "url": "https://cinepop.com.br/novo-trailer-dublado-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-779989/",
+      "title": "NOVO TRAILER DUBLADO DE ‘KARŌSHI: CÓDIGO DE HONRA’ PROMETE MUITA AÇÃO ESTILO ‘JOHN WICK’",
+      "summary": "A Paris Filmes divulgou o novo trailer dublado de ‘Karōshi: Código de Honra‘, novo thriller de ação produzido pelo Chad Stahelski – criador da franquia…",
+      "publishedAt": "2026-12-18T21:49:02+00:00",
+      "imageUrl": "",
+      "source": "CinePOP",
+      "topic": "John Wick",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "john wick:Trailer:2026-12-18"
+    },
+    {
       "url": "https://deadline.com/2026/12/james-gunn-update-man-of-tomorrow-trailer-release-1237254485/",
       "title": "JAMES GUNN COMPARTILHA ATUALIZAÇÃO SOBRE ‘HOMEM DE AMANHÃ’ TRAILER RELEASE",
       "summary": "James Gunn enrolou a fotografia principal para a sequência do Superman Man of Tomorrow, e os fãs estão ansiosos para ver o trailer.",
@@ -577,30 +625,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "star wars:Trailer:2026-12-16"
-    },
-    {
-      "url": "https://cinepop.com.br/neuromancer-serie-cyberpunk-com-callum-turner-ganha-novo-teaser-misterioso-confira-779728/",
-      "title": "‘NEUROMANCER’: SÉRIE CYBERPUNK COM CALLUM TURNER GANHA NOVO TEASER MISTERIOSO; CONFIRA!",
-      "summary": "O Apple TV divulgou o novo teaser oficial de 'Neuromancer', adaptação baseada no aclamado romance cyberpunk escrito por William Gibson em 1984.",
-      "publishedAt": "2026-12-16T14:05:25+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/07/neuromancer.avif",
-      "source": "CinePOP",
-      "topic": "Neuromancer",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "neuromancer:Trailer:2026-12-16"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-serie-ganha-trailer-com-quadribol-snape-e-mais",
-      "title": "HARRY POTTER E A PEDRA FILOSOFAL | SÉRIE GANHA TRAILER COM QUADRIBOL, SNAPE E MAIS",
-      "summary": "Série da HBO estreia no Natal deste ano",
-      "publishedAt": "2026-12-16T10:49:21+00:00",
-      "imageUrl": "https://cdn.ome.lt/iOHzraMOT0Zppf3Wl9lbwNBRqyY=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_Tela_2026-12-16_at_07.40.14.png",
-      "source": "Omelete",
-      "topic": "Harry Potter",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "harry potter:Trailer:2026-12-16"
     }
   ],
   "streamingRanking": {
