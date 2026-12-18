@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T01:45:34.548968+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-18T07:15:58.863526+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 232,
-      "selected": 16
+      "recent": 201,
+      "selected": 10
     },
     {
       "source": "CinePOP",
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -45,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 9,
+      "recent": 7,
       "selected": 1
     },
     {
@@ -83,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 30,
+      "recent": 27,
       "selected": 1
     },
     {
@@ -157,6 +159,18 @@
       "translationKey": "dd3e79f3e9494760a05ed0667a9e3b420551e3a4a4ccd1c3ecf5fa16a61da12c",
       "language": "pt-BR",
       "key": "oscar:Premiação:2026-12-17"
+    },
+    {
+      "url": "https://ovicio.com.br/20-detalhes-referencias-e-easter-eggs-de-vingadores-doutor-destino/",
+      "title": "20 DETALHES, REFERÊNCIAS E EASTER-EGGS DE VINGADORES: DOUTOR DESTINO",
+      "summary": "Confira 20 easter eggs e referências de Vingadores: Doutor Destino e suas conexões com os quadrinhos e Vingadores: Guerras Secretas.",
+      "publishedAt": "2026-12-17T23:09:02+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261217-destino-doom.jpg",
+      "source": "O Vício",
+      "topic": "Vingadores",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "vingadores:Pôster:2026-12-17"
     },
     {
       "url": "https://cinepop.com.br/a-ilha-do-tesouro-estrela-de-carrie-a-estranha-e-escalada-para-o-novo-projeto-de-ridley-scott-779843/",
@@ -349,66 +363,6 @@
       "key": "gta:Produção:2026-12-14"
     },
     {
-      "url": "https://www.omelete.com.br/filmes/marta-cinebiografia-poster-oficial",
-      "title": "MARTA | CINEBIOGRAFIA DA RAINHA DO FUTEBOL GANHA PÔSTER OFICIAL",
-      "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
-      "publishedAt": "2026-12-13T21:32:01+00:00",
-      "imageUrl": "https://cdn.ome.lt/xc8k3drigiXQ0LMbGAv5sTJ6bOg=/1200x630/smart/filters:format(webp)/extras/conteudos/images_1_BWqM65X.webp",
-      "source": "Omelete",
-      "topic": "Marta",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "marta:Pôster:2026-12-13"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-maior-bilheteria-pre-venda-estreia-historia-eua",
-      "title": "VINGADORES: DOUTOR DESTINO TEM MAIOR BILHETERIA DE PRÉ-VENDA DE ESTREIA DA HISTÓRIA DOS ESTADOS UNIDOS",
-      "summary": "O longa chega aos cinemas brasileiros em 16 de dezembro",
-      "publishedAt": "2026-12-13T18:19:36+00:00",
-      "imageUrl": "https://cdn.ome.lt/fh6GAGS9rNOfWO8ap9W8PT9IFzs=/1200x630/smart/filters:format(webp)/extras/conteudos/doom_sSdatt5.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-13"
-    },
-    {
-      "url": "https://ovicio.com.br/godzilla-minus-zero-quebra-recorde-de-bilheteria-nos-eua/",
-      "title": "GODZILLA MINUS ZERO QUEBRA RECORDE DE BILHETERIA NOS EUA",
-      "summary": "Godzilla Minus Zero superou Godzilla Minus One para se tornar a maior bilheteria de uma produção japonesa em live-action nos Estados Unidos",
-      "publishedAt": "2026-12-13T17:38:04+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261213-godzilla-minus-zero-sequencia-de-minus-one-estreia-nos-cinemas.webp",
-      "source": "O Vício",
-      "topic": "Godzilla",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "godzilla:Bilheteria:2026-12-13"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-divulgacao-serie-hbo-rio-de-janeiro",
-      "title": "HARRY POTTER E A PEDRA FILOSOFAL | DIVULGAÇÃO DA SÉRIE DA HBO CHEGA AO RIO DE JANEIRO",
-      "summary": "A produção estreia em 25 de dezembro na HBO Max",
-      "publishedAt": "2026-12-13T15:13:15+00:00",
-      "imageUrl": "https://cdn.ome.lt/NZVFXEPQrFxu59Y5m6GnPZD4aPI=/1200x630/smart/filters:format(webp)/extras/conteudos/hbo_GYsz8Zm.webp",
-      "source": "Omelete",
-      "topic": "Harry Potter",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "harry potter:Estreia:2026-12-13"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/marta-primeiro-trailer-cinebiografia-rainha-futebol-divulgado",
-      "title": "MARTA | ALICE CARVALHO É RAINHA DO FUTEBOL EM TRAILER DA CINEBIOGRAFIA, ASSISTA",
-      "summary": "O longa chega aos cinemas brasileiros em 8 de abril de 2027",
-      "publishedAt": "2026-12-13T21:55:55+00:00",
-      "imageUrl": "https://cdn.ome.lt/tCUYpWiU5OKJG5e2psmpAcYD7cQ=/1200x630/smart/filters:format(webp)/extras/conteudos/marta_wcqK7hP.webp",
-      "source": "Omelete",
-      "topic": "Marta",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "marta:Trailer:2026-12-13"
-    },
-    {
       "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
       "title": "‘NARNIA’ TRAILER FAÍSCAS OUTRA PETIÇÃO PARA REFORMULAR MERYL STREEP’S ASLAN COM “ATOR VOZ MALE”",
       "summary": "Apesar de um selo de aprovação de sua antecessora, Meryl Streep está enfrentando uma reação contínua sobre seu elenco como a nova voz de Aslan.",
@@ -543,6 +497,18 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "narnia:Trailer:2026-12-15|https://www.legiaodosherois.com.br/2026/narnia-o-sobrinho-do-mago-ganha-novo-trailer-com-a-voz-de-aslan.html"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo",
+      "title": "NÁRNIA | NOVO TRAILER MOSTRA ASLAN DESPERTANDO O MUNDO MÁGICO COM SEU CANTO",
+      "summary": "Você já viu um mundo nascer?”: prévia de Nárnia: O Sobrinho do Mago apresenta a voz de Aslan pela primeira vez e detalha mais seu…",
+      "publishedAt": "2026-12-15T13:20:00+00:00",
+      "imageUrl": "https://cdn.ome.lt/nm3z_swZwBgwqd53xuh3vf9bsY8=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-15_102222.png",
+      "source": "Omelete",
+      "topic": "Nárnia",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "narnia:Trailer:2026-12-15|https://www.omelete.com.br/filmes/narnia-novo-trailer-netflix-greta-gerwig-aslan-criacao-mundo"
     }
   ],
   "streamingRanking": {
