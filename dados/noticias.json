@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:18:43.777139+00:00",
+  "updatedAt": "2026-12-19T23:09:57.230410+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 230,
+      "recent": 233,
       "selected": 12
     },
     {
