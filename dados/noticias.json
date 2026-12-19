@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:17:34.918036+00:00",
+  "updatedAt": "2026-12-19T20:18:43.777139+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 223,
-      "selected": 10
+      "recent": 230,
+      "selected": 12
     },
     {
       "source": "CinePOP",
@@ -83,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 43,
+      "recent": 45,
       "selected": 1
     },
     {
@@ -144,6 +144,30 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/estreia-vingadores-doutor-duna-parte-3-maior-fim-de-semana-bilheteria-historia-eua",
+      "title": "ESTREIA DE VINGADORES: DOUTOR DESTINO E DUNA: PARTE 3 PODE CRIAR MAIOR FIM DE SEMANA DE BILHETERIA DA HISTÓRIA DOS EUA",
+      "summary": "O lançamento simultâneo dos dois blockbusters está sendo chamado de \"Dunesday\"",
+      "publishedAt": "2026-12-19T18:07:14+00:00",
+      "imageUrl": "https://cdn.ome.lt/FOnFeKm7cSUsCia3fz-hCeAQLe8=/1200x630/smart/filters:format(webp)/extras/conteudos/1797702892854496.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "vingadores:Bilheteria:2026-12-19"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-deve-superar-homem-aranha-maior-bilheteria-estreia-historia-eua",
+      "title": "VINGADORES: DOUTOR DESTINO DEVE SUPERAR HOMEM-ARANHA E SE TORNAR MAIOR BILHETERIA DE ESTREIA DA HISTÓRIA DOS EUA",
+      "summary": "O longa já superou a bilheteria de primeiro dia do filme mais recente de Peter Parker",
+      "publishedAt": "2026-12-19T17:51:19+00:00",
+      "imageUrl": "https://cdn.ome.lt/qk8qQ2U7u4lvRYToY7cehik4Reg=/1200x630/smart/filters:format(webp)/extras/conteudos/doom_A15d6Vs.webp",
+      "source": "Omelete",
+      "topic": "Homem-Aranha",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "homem-aranha:Bilheteria:2026-12-19"
+    },
     {
       "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
       "title": "‘DUNE: PARTE TRÊS’ CHINA ADVANCE SCREENINGS CANCELADO EM MEIO À CONTROVÉRSIA DE DALAI LAMA",
