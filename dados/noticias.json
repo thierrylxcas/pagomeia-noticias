@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:22:09.384421+00:00",
+  "updatedAt": "2026-12-19T01:26:00.384977+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 238,
+      "recent": 247,
       "selected": 14
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 4,
+      "recent": 6,
       "selected": 1
     },
     {
@@ -70,7 +70,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Série Maníacos",
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 32,
+      "recent": 33,
       "selected": 1
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 2
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -134,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
