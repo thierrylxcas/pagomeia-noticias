@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T12:43:53.993725+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-19T17:17:34.918036+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 208,
+      "recent": 223,
       "selected": 10
     },
     {
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -40,7 +38,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Café com Nerd",
@@ -85,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 33,
+      "recent": 43,
       "selected": 1
     },
     {
