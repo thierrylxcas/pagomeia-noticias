@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T20:47:02.041061+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-20T23:55:17.128160+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 215,
+      "recent": 218,
       "selected": 10
     },
     {
@@ -21,17 +21,15 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 2,
+      "recent": 3,
       "selected": 0
     },
     {
