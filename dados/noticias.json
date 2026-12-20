@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:51:48.125841+00:00",
+  "updatedAt": "2026-12-20T07:11:09.202318+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 233,
-      "selected": 12
+      "recent": 186,
+      "selected": 9
     },
     {
       "source": "CinePOP",
@@ -29,7 +29,7 @@
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 3,
+      "recent": 2,
       "selected": 0
     },
     {
@@ -75,7 +75,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 10,
+      "recent": 7,
       "selected": 1
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 45,
+      "recent": 39,
       "selected": 1
     },
     {
@@ -132,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -367,72 +367,6 @@
       "category": "Estreia",
       "language": "pt-BR",
       "key": "dc:Estreia:2026-12-16"
-    },
-    {
-      "url": "https://variety.com/lists/2027-oscars-predictions/",
-      "title": "PREDIÇÕES OSCAR: O ESTADO DA CORRIDA APÓS SHORTLISTS EM TODAS AS 24 CATEGORIAS",
-      "summary": "2027 Predições de Oscar em cada categoria incluem \"Dune 3\", \"The Odyssey\", \"You Can See Everything\", \"La Bola Negra\", \"Wild Horse Nine\" e muito mais.",
-      "publishedAt": "2026-12-15T22:05:00+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/03/toy-story-5.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "Oscar Predictions: The State of the Race After Shortlists in All 24 Categories",
-      "translationKey": "720ae76aa2fd2dfcd752429ae056e5c0d19faaec379d2b3092fd3742f40a58da",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-15"
-    },
-    {
-      "url": "https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/",
-      "title": "OSCAR SHORTLISTS ANALYSIS: POR QUE ‘A ODISSEIA’ AINDA É A PESSOA A VENCER",
-      "summary": "O colunista Pete Hammond, do Deadline's Awards, olha mais profundamente para as listas curtas da Academia de Cinema em 12 categorias para o 99o Oscar em março de 2027.",
-      "publishedAt": "2026-12-15T20:46:49+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-2999807.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "Oscar Shortlists Analysis: Why ‘The Odyssey’ Is Still The One To Beat",
-      "translationKey": "04c44ac79358cfac9c41d1275e55c6fc08fefeaf673363476178fd98c408cc5b",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-15|https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/"
-    },
-    {
-      "url": "https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/",
-      "title": "‘VOCÊ PODE VER TUDO’ PONTUA PONTO NA LISTA DOCUMENTÁRIA OSCAR, MAS ALGUNS GRANDES NOMES SÃO ESNOBADOS",
-      "summary": "O documentário de Elizabeth Holmes 'You Can See Everything' fez a lista curta Oscar, mas alguns grandes nomes foram esnobados.",
-      "publishedAt": "2026-12-15T20:27:52+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/You-Can-See-Everything-Rehearsals-for-a-Revolution-American-Doctor-and-NAZA.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "‘You Can See Everything’ Scores Spot On Oscar Documentary Shortlist, But Some Big Names Are Snubbed",
-      "translationKey": "13ad1e9eadad92a43c556a58fff55f569180f8b4d87670d6ff9a8678e7e6db06",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-15|https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/oscar-2027-tudo-pode-ser-visto-aparece-em-3-categorias-na-shortlist",
-      "title": "OSCAR 2027 | TUDO PODE SER VISTO APARECE EM 3 CATEGORIAS NA SHORTLIST",
-      "summary": "Filme de Nathan Fielder e Lance Oppenheim é uma das grandes apostas na temporada de premiações",
-      "publishedAt": "2026-12-15T19:23:46+00:00",
-      "imageUrl": "https://cdn.ome.lt/2CMohwpa7HKgHqO8ZqWtoI3qh8U=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-15_162330867.png",
-      "source": "Omelete",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-15|https://www.omelete.com.br/filmes/oscar-2027-tudo-pode-ser-visto-aparece-em-3-categorias-na-shortlist"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/narnia-o-sobrinho-do-mago-netflix-greta-gerwig-novo-poster-aslan-digory-polly",
-      "title": "NÁRNIA: O SOBRINHO DO MAGO | FILME DA NETFLIX GANHA NOVO PÔSTER BELÍSSIMO COM ASLAN E AS CRIANÇAS DIGORY E POLLY",
-      "summary": "Filme de Greta Gerwig estreia em fevereiro nos cinemas e depois chegará a Netflix",
-      "publishedAt": "2026-12-15T13:54:03+00:00",
-      "imageUrl": "https://cdn.ome.lt/1Iw7ndloUyie1GbP-5vY8nSIydk=/1200x630/smart/filters:format(webp)/extras/conteudos/AAAAQa3_0PTX3fspKewQj3wTWVdeZkinQcSH6YFyKrm2iOFJTLteWH0J6hv9eIaS4sK_sY8cjMjodOXiMZhNVBtuDVL_iZMpUqI0VqD8HjrkAcRE63BC_sz3p374SnCPNTHpZnKeBggv_7_vEiT7CTXZf3ig_1.webp",
-      "source": "Omelete",
-      "topic": "Nárnia",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "narnia:Pôster:2026-12-15"
     },
     {
       "url": "https://cinepop.com.br/peter-parker-enfrenta-nova-ameaca-no-trailer-dublado-da-2a-temporada-de-seu-amigao-da-vizinhanca-homem-aranha-779991/",
