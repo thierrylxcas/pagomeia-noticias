@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T13:15:07.934720+00:00",
-  "availableSources": 13,
+  "updatedAt": "2026-12-20T17:47:05.907273+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 189,
-      "selected": 9
+      "recent": 204,
+      "selected": 10
     },
     {
       "source": "CinePOP",
@@ -27,8 +27,10 @@
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 42,
+      "recent": 2,
+      "selected": 0
     },
     {
       "source": "Legião dos Heróis",
@@ -36,7 +38,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Café com Nerd",
@@ -81,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 41,
+      "recent": 50,
       "selected": 2
     },
     {
@@ -130,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -143,6 +145,44 @@
   ],
   "items": [
     {
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+      "title": "BILHETERIA: ‘VINGADORES: DIA DO JUÍZO FINAL’ QUEBRA ABRINDO RECORDES DE FIM DE SEMANA COM US$ 365 MILHÕES, ‘DUNE 3’ LANÇA PARA US$ 78 MILHÕES",
+      "summary": "\"Avengers: Doomsday\" ganhou a maior estreia na história de bilheteria, ultrapassando o recorde de \"Homem-Aranha: Brand New Day\".",
+      "publishedAt": "2026-12-20T16:38:43+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg?w=1000&h=562&crop=1",
+      "source": "Variety",
+      "topic": "Vingadores",
+      "category": "Bilheteria",
+      "originalTitle": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
+      "translationKey": "05071d0e6536b129ccc86d3346844733fec0b7d6132d41ed085695981a1ecc1f",
+      "language": "pt-BR",
+      "key": "vingadores:Bilheteria:2026-12-20"
+    },
+    {
+      "url": "https://www.legiaodosherois.com.br/2026/one-piece-film-god-valley-ganha-teaser-e-data-de-estreia-assista.html",
+      "title": "ONE PIECE FILM: GOD VALLEY GANHA TEASER E DATA DE ESTREIA; ASSISTA",
+      "summary": "O teaser traz desenhos novos de Oda",
+      "publishedAt": "2026-12-20T13:40:34+00:00",
+      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_HjLTy0v5elth.jpg.webp",
+      "source": "Legião dos Heróis",
+      "topic": "One Piece",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "one piece:Estreia:2026-12-20"
+    },
+    {
+      "url": "https://www.omelete.com.br/mangas-animes/one-piece-film-god-valley-novo-teaser-poster-data",
+      "title": "ONE PIECE FILM: GOD VALLEY GANHA NOVO TEASER, PÔSTER E DATA DE LANÇAMENTO",
+      "summary": "Longa adapta o Incidente de God Valley, ocorrido 38 anos antes do início da jornada de Luffy e da Era dos Grandes Piratas",
+      "publishedAt": "2026-12-20T13:10:38+00:00",
+      "imageUrl": "https://cdn.ome.lt/bXfu2BJyujJCYoy11h30of5tYRo=/1200x630/smart/filters:format(webp)/extras/conteudos/5a68f3a51aed0942ba860fc0b0e59b7121de21aeb6a140c5be259dc1d69118be.webp",
+      "source": "Omelete",
+      "topic": "One Piece",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "one piece:Pôster:2026-12-20"
+    },
+    {
       "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer",
       "title": "ONE PIECE FILM GOD VALLEY REVELA DATA DE LANÇAMENTO NO JAPÃO",
       "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
@@ -152,7 +192,7 @@
       "topic": "One Piece",
       "category": "Estreia",
       "language": "pt-BR",
-      "key": "one piece:Estreia:2026-12-20"
+      "key": "one piece:Estreia:2026-12-20|https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer"
     },
     {
       "url": "https://www.omelete.com.br/filmes/estreia-vingadores-doutor-duna-parte-3-maior-fim-de-semana-bilheteria-historia-eua",
