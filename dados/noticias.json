@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:09:57.230410+00:00",
+  "updatedAt": "2026-12-20T01:51:48.125841+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -132,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Variety",
