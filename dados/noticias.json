@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T07:11:09.202318+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-20T13:15:07.934720+00:00",
+  "availableSources": 13,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 186,
+      "recent": 189,
       "selected": 9
     },
     {
@@ -27,10 +27,8 @@
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
-      "ok": true,
-      "read": 42,
-      "recent": 2,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Legião dos Heróis",
@@ -83,8 +81,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 39,
-      "selected": 1
+      "recent": 41,
+      "selected": 2
     },
     {
       "source": "Adrenaline",
@@ -144,6 +142,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer",
+      "title": "ONE PIECE FILM GOD VALLEY REVELA DATA DE LANÇAMENTO NO JAPÃO",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-20T12:35:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "One Piece",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "one piece:Estreia:2026-12-20"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/estreia-vingadores-doutor-duna-parte-3-maior-fim-de-semana-bilheteria-historia-eua",
       "title": "ESTREIA DE VINGADORES: DOUTOR DESTINO E DUNA: PARTE 3 PODE CRIAR MAIOR FIM DE SEMANA DE BILHETERIA DA HISTÓRIA DOS EUA",
