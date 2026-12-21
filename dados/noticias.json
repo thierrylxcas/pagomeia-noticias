@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T02:58:55.238153+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-21T10:07:31.468048+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 218,
-      "selected": 10
+      "recent": 169,
+      "selected": 8
     },
     {
       "source": "CinePOP",
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -45,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 8,
+      "recent": 5,
       "selected": 0
     },
     {
@@ -75,7 +77,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 7,
+      "recent": 3,
       "selected": 1
     },
     {
@@ -132,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -407,30 +409,6 @@
       "key": "star wars:Elenco:2026-12-17"
     },
     {
-      "url": "https://www.omelete.com.br/filmes/star-wars-starfighter-adam-scott-droide-filme-ryan-gosling",
-      "title": "STAR WARS: STARFIGHTER | ADAM SCOTT SERÁ DRÓIDE NO FILME COM RYAN GOSLING",
-      "summary": "Fã da franquia, ator é o mais novo nome confirmado no elenco",
-      "publishedAt": "2026-12-16T20:55:51+00:00",
-      "imageUrl": "https://cdn.ome.lt/M6K_KvAY_vZ6RO4yHDDHrmkxey0=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-16_174627.png",
-      "source": "Omelete",
-      "topic": "Star Wars",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "star wars:Elenco:2026-12-16"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/superman-2-homem-do-amanha-david-corenswet-diz-que-sequencia-sera-melhor",
-      "title": "SUPERMAN 2: HOMEM DO AMANHÃ | DAVID CORENSWET EXPLICA POR QUE SEQUÊNCIA SERÁ MELHOR QUE SUPERMAN",
-      "summary": "Filme estreia em julho de 2027 nos cinemas",
-      "publishedAt": "2026-12-16T17:20:28+00:00",
-      "imageUrl": "https://cdn.ome.lt/9WCinFvqIe17mkSIR4IOzQAXu6g=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-16_142026.png",
-      "source": "Omelete",
-      "topic": "DC",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "dc:Estreia:2026-12-16"
-    },
-    {
       "url": "https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-novo-teaser-anuncio-trailer-completo-dezembro",
       "title": "THE PITT | 3ª TEMPORADA GANHA NOVO TEASER E ANUNCIA TRAILER PARA ESTA SEGUNDA (21)",
       "summary": "Série aclamada e premiada volta em janeiro com episódios inéditos",
@@ -567,18 +545,6 @@
       "translationKey": "11d4b2292e31a10c15655167dbe7880193ea3b416b438165544205d2cef47652",
       "language": "pt-BR",
       "key": "narnia:Trailer:2026-12-17|https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/"
-    },
-    {
-      "url": "https://cinepop.com.br/novo-trailer-legendado-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-779768/",
-      "title": "NOVO TRAILER LEGENDADO DE ‘KARŌSHI: CÓDIGO DE HONRA’ PROMETE MUITA AÇÃO ESTILO ‘JOHN WICK’",
-      "summary": "A Paris Filmes divulgou o novo trailer legendado de 'Karōshi: Código de Honra', novo thriller de ação produzido pelo Chad Stahelski – criador da franquia…",
-      "publishedAt": "2026-12-16T17:28:43+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/11/karoshi.jpg",
-      "source": "CinePOP",
-      "topic": "John Wick",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "john wick:Trailer:2026-12-16"
     }
   ],
   "streamingRanking": {
