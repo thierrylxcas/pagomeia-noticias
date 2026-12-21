@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:07:31.468048+00:00",
+  "updatedAt": "2026-12-21T19:47:23.334259+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 169,
-      "selected": 8
+      "recent": 201,
+      "selected": 12
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
@@ -24,7 +24,7 @@
       "ok": true,
       "read": 14,
       "recent": 14,
-      "selected": 0
+      "selected": 2
     },
     {
       "source": "Cinema com Rapadura",
@@ -47,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 5,
+      "recent": 6,
       "selected": 0
     },
     {
@@ -70,14 +70,14 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Série Maníacos",
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 3,
+      "recent": 4,
       "selected": 1
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Combo Infinito",
@@ -126,7 +126,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -146,6 +146,30 @@
     }
   ],
   "items": [
+    {
+      "url": "https://cinepop.com.br/jason-esta-de-volta-confira-as-primeiras-imagens-do-novo-sexta-feira-13-780189/",
+      "title": "JASON ESTÁ DE VOLTA! CONFIRA AS PRIMEIRAS IMAGENS DO NOVO ‘SEXTA-FEIRA 13’",
+      "summary": "O site EW divulgou as primeiras imagens oficiais do novo filme da franquia 'Sexta-Feira 13', intitulado 'Jason'.",
+      "publishedAt": "2026-12-21T16:44:37+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/10/sexta-feira-13.webp",
+      "source": "CinePOP",
+      "topic": "Crystal Lake",
+      "category": "Primeiras imagens",
+      "language": "pt-BR",
+      "key": "crystal lake:Primeiras imagens:2026-12-21"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/jason-primeiras-imagens-13o-filme-sexta-feira-13",
+      "title": "JASON | 13º FILME DE SEXTA-FEIRA 13 GANHA PRIMEIRAS IMAGENS; CONFIRA",
+      "summary": "Saiba quem interpretará o novo Jason Voorhees; ator promete que filme será o mais assustador da franquia",
+      "publishedAt": "2026-12-21T16:09:04+00:00",
+      "imageUrl": "https://cdn.ome.lt/s7Efh1Wj-Kgtm56JSjWWqGXyMso=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-21_131913.png",
+      "source": "Omelete",
+      "topic": "Crystal Lake",
+      "category": "Primeiras imagens",
+      "language": "pt-BR",
+      "key": "crystal lake:Primeiras imagens:2026-12-21|https://www.omelete.com.br/filmes/jason-primeiras-imagens-13o-filme-sexta-feira-13"
+    },
     {
       "url": "https://cinepop.com.br/noah-wyle-e-destaque-no-cartaz-inedito-da-3a-temporada-de-the-pitt-confira-780080/",
       "title": "NOAH WYLE É DESTAQUE NO CARTAZ INÉDITO DA 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
@@ -409,6 +433,116 @@
       "key": "star wars:Elenco:2026-12-17"
     },
     {
+      "url": "https://pipocamoderna.com.br/2026/12/the-pitt-trailer-3-temporada-robby-retorno/",
+      "title": "TRAILER DE THE PITT TRAZ ROBBY DE VOLTA AO PRONTO-SOCORRO",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-21T19:21:23+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/08/noah-wyle_THE-PITT.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "The Pitt",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the pitt:Trailer:2026-12-21"
+    },
+    {
+      "url": "https://ovicio.com.br/the-pitt-ganha-trailer-oficial-para-a-3a-temporada-assista/",
+      "title": "THE PITT GANHA TRAILER OFICIAL PARA A 3ª TEMPORADA; ASSISTA",
+      "summary": "Com a estreia confirmada para 7 de janeiro na HBO Max, a terceira temporada de The Pitt recebeu seu trailer oficial",
+      "publishedAt": "2026-12-21T17:38:22+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261221-ovicio-the-pitt-hbo.jpg",
+      "source": "O Vício",
+      "topic": "The Pitt",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the pitt:Trailer:2026-12-21|https://ovicio.com.br/the-pitt-ganha-trailer-oficial-para-a-3a-temporada-assista/"
+    },
+    {
+      "url": "https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668/",
+      "title": "'THE PITT' SEASON 3 TRAILER: ROBBY ESTÁ DE VOLTA E UM NOVO TURNO CAÓTICO E INTENSO ER COMEÇA",
+      "summary": "HBO Max deixou cair o trailer oficial para a 3a temporada de 'The Pitt', que vê o retorno de Robby (Noah Wyle) após um período de quatro meses sabático.",
+      "publishedAt": "2026-12-21T16:58:05+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/The-pitt-season-3-noah.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "The Pitt",
+      "category": "Trailer",
+      "originalTitle": "‘The Pitt’ Season 3 Trailer: Robby Is Back & A New Chaotic & Intense ER Shift Begins",
+      "translationKey": "66740ba527a62ab347ac09199ac59ecaebdc48e9173991cdb5516856cba80020",
+      "language": "pt-BR",
+      "key": "the pitt:Trailer:2026-12-21|https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668/"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-trailer-completo",
+      "title": "THE PITT | 3ª TEMPORADA GANHA TRAILER COMPLETO COM RETORNO DE ROBBY; ASSISTA",
+      "summary": "Novo ano estreia em janeiro na HBO Max",
+      "publishedAt": "2026-12-21T16:14:31+00:00",
+      "imageUrl": "https://cdn.ome.lt/8B434mSGO7r8kPHoK8UeBMQrOfI=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-21_130819.png",
+      "source": "Omelete",
+      "topic": "The Pitt",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the pitt:Trailer:2026-12-21|https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-trailer-completo"
+    },
+    {
+      "url": "https://cinepop.com.br/noah-wyle-esta-de-volta-no-instigante-trailer-da-3a-temporada-de-the-pitt-confira-780179/",
+      "title": "NOAH WYLE ESTÁ DE VOLTA NO INSTIGANTE TRAILER DA 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
+      "summary": "A HBO Max divulgou o trailer oficial da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
+      "publishedAt": "2026-12-21T16:05:30+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-pitt.jpg",
+      "source": "CinePOP",
+      "topic": "The Pitt",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the pitt:Trailer:2026-12-21|https://cinepop.com.br/noah-wyle-esta-de-volta-no-instigante-trailer-da-3a-temporada-de-the-pitt-confira-780179/"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-ganha-video-de-bastidores-mostrando-locacoes-no-bahrein",
+      "title": "VINGADORES: DOUTOR DESTINO GANHA VÍDEO DE BASTIDORES MOSTRANDO LOCAÇÕES NO BAHREIN",
+      "summary": "Filme está em cartaz nos cinemas",
+      "publishedAt": "2026-12-21T15:29:56+00:00",
+      "imageUrl": "https://cdn.ome.lt/QyfTsUdQrPfrwWyD7TXqISI0LXw=/1200x630/smart/filters:format(webp)/extras/conteudos/doomsday-4f-wakanda.jpg",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Bastidores",
+      "language": "pt-BR",
+      "key": "vingadores:Bastidores:2026-12-21"
+    },
+    {
+      "url": "https://cinepop.com.br/video-inedito-nos-leva-aos-incriveis-bastidores-de-narnia-o-sobrinho-do-mago-novo-filme-de-greta-gerwig-780172/",
+      "title": "VÍDEO INÉDITO NOS LEVA AOS INCRÍVEIS BASTIDORES DE ‘NÁRNIA: O SOBRINHO DO MAGO’, NOVO FILME DE GRETA GERWIG",
+      "summary": "A Netflix divulgou um novo vídeo promocional nos levando aos bastidores de 'Nárnia: O Sobrinho do Mago', nova adaptação dos livros de C.S.",
+      "publishedAt": "2026-12-21T15:04:23+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/09/cronicasdenarniasobrinhodomagico_1.jpg",
+      "source": "CinePOP",
+      "topic": "Nárnia",
+      "category": "Bastidores",
+      "language": "pt-BR",
+      "key": "narnia:Bastidores:2026-12-21"
+    },
+    {
+      "url": "https://www.adrenaline.com.br/games/the-witcher-4-tem-segredos-da-escola-da-lince-escondidos-em-seu-trailer-mais-recente/",
+      "title": "THE WITCHER 4 TEM SEGREDOS DA ESCOLA DA LINCE ESCONDIDOS EM SEU TRAILER MAIS RECENTE",
+      "summary": "O diretor de The Witcher 4 comentou sobre seu trailer e sobre os novos monstros que a aventura vai trazer",
+      "publishedAt": "2026-12-21T14:46:55+00:00",
+      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/The-Witcher-4-Segredos-Trailer.jpg",
+      "source": "Adrenaline",
+      "topic": "The Witcher",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the witcher:Trailer:2026-12-21"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-teaser-anuncio-marvel-teoria",
+      "title": "VINGADORES GUERRAS SECRETAS VAI GANHAR UM TEASER AGORA? ENTENDA",
+      "summary": "Filme dará sequência aos eventos de Vingadores: Doutor Destino",
+      "publishedAt": "2026-12-21T14:41:45+00:00",
+      "imageUrl": "https://cdn.ome.lt/LtlAfgCYoi7E9gSXiCIPkIAHQ88=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-21T114557.506.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-21"
+    },
+    {
       "url": "https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-novo-teaser-anuncio-trailer-completo-dezembro",
       "title": "THE PITT | 3ª TEMPORADA GANHA NOVO TEASER E ANUNCIA TRAILER PARA ESTA SEGUNDA (21)",
       "summary": "Série aclamada e premiada volta em janeiro com episódios inéditos",
@@ -443,108 +577,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "john wick:Trailer:2026-12-18"
-    },
-    {
-      "url": "https://deadline.com/2026/12/james-gunn-update-man-of-tomorrow-trailer-release-1237254485/",
-      "title": "JAMES GUNN COMPARTILHA ATUALIZAÇÃO SOBRE ‘HOMEM DE AMANHÃ’ TRAILER RELEASE",
-      "summary": "James Gunn enrolou a fotografia principal para a sequência do Superman Man of Tomorrow, e os fãs estão ansiosos para ver o trailer.",
-      "publishedAt": "2026-12-18T18:27:50+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2025/07/james-gunn-superman.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "DC",
-      "category": "Trailer",
-      "originalTitle": "James Gunn Shares Update On ‘Man Of Tomorrow’ Trailer Release",
-      "translationKey": "8c07d6be5daff7e0fcd80c5929b7447986824e321de9461c3c890d37b4e97495",
-      "language": "pt-BR",
-      "key": "dc:Trailer:2026-12-18"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/a-lenda-de-zelda-veja-quando-saem-as-primeiras-cenas-do-filme.html",
-      "title": "A LENDA DE ZELDA: VEJA QUANDO SAEM AS PRIMEIRAS CENAS DO FILME",
-      "summary": "Terça é dia de ver Hyrule em movimento",
-      "publishedAt": "2026-12-18T16:29:14+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_yu3aL0RUizwT-scaled.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "Zelda",
-      "category": "Primeiras cenas",
-      "language": "pt-BR",
-      "key": "zelda:Primeiras cenas:2026-12-18"
-    },
-    {
-      "url": "https://cinepop.com.br/video-nos-leva-aos-bastidores-de-harry-potter-e-a-pedra-filosofal-nova-serie-da-hbo-779975/",
-      "title": "VÍDEO NOS LEVA AOS BASTIDORES DE ‘HARRY POTTER E A PEDRA FILOSOFAL’, NOVA SÉRIE DA HBO",
-      "summary": "A HBO divulgou o novo vídeo promocional da 1ª temporada de ‘Harry Potter’, adaptação da saga de romances best-seller de J.K.",
-      "publishedAt": "2026-12-18T16:17:32+00:00",
-      "imageUrl": "",
-      "source": "CinePOP",
-      "topic": "Harry Potter",
-      "category": "Bastidores",
-      "language": "pt-BR",
-      "key": "harry potter:Bastidores:2026-12-18"
-    },
-    {
-      "url": "https://cinepop.com.br/elizabeth-banks-tem-sua-paciencia-testada-no-teaser-de-shes-fine-nova-comedia-do-apple-tv-779959/",
-      "title": "ELIZABETH BANKS TEM SUA PACIÊNCIA TESTADA NO TEASER DE ‘SHE’S FINE’, NOVA COMÉDIA DO APPLE TV",
-      "summary": "O Apple TV divulgou o primeiro teaser promocional de ‘She’s Fine’, nova série de comédia estrelada por Elizabeth Banks (‘Jogos Vorazes’).",
-      "publishedAt": "2026-12-18T15:37:09+00:00",
-      "imageUrl": "",
-      "source": "CinePOP",
-      "topic": "Jogos Vorazes",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "jogos vorazes:Trailer:2026-12-18"
-    },
-    {
-      "url": "https://ovicio.com.br/pokemon-nova-temporada-do-anime-ganha-teaser-e-confirma-previsao-para-outubro-de-2027/",
-      "title": "POKÉMON: NOVA TEMPORADA DO ANIME GANHA TEASER E CONFIRMA PREVISÃO PARA OUTUBRO DE 2027",
-      "summary": "Com a conclusão de mais um arco de Pokémon: Horizontes na TV japonesa, foi divulgado o teaser da nova temporada do anime.",
-      "publishedAt": "2026-12-18T12:14:43+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261218-pokemon-capitao-pikachu-ovicio.webp",
-      "source": "O Vício",
-      "topic": "Pokémon",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "pokemon:Trailer:2026-12-18"
-    },
-    {
-      "url": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
-      "title": "‘NARNIA’ TRAILER FAÍSCAS OUTRA PETIÇÃO PARA REFORMULAR MERYL STREEP’S ASLAN COM “ATOR VOZ MALE”",
-      "summary": "Apesar de um selo de aprovação de sua antecessora, Meryl Streep está enfrentando uma reação contínua sobre seu elenco como a nova voz de Aslan.",
-      "publishedAt": "2026-12-17T23:19:51+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Aslan-Meryl-Streep-2-shot.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "originalTitle": "‘Narnia’ Trailer Sparks Another Petition To Recast Meryl Streep’s Aslan With “Male Voice Actor”",
-      "translationKey": "57abe0fce5fe284906fab9ef273a778d57ed39f2a3d8b119435fcb97d7828bf4",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-17"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-primeiro-trailer-previsao-lancamento-jumanji",
-      "title": "THE LEGEND OF ZELDA | PRIMEIRO TRAILER DO LIVE-ACTION GANHA PREVISÃO DE LANÇAMENTO",
-      "summary": "Adaptação estreia em abril e será lançada pela Sony",
-      "publishedAt": "2026-12-17T16:53:29+00:00",
-      "imageUrl": "https://cdn.ome.lt/ZgIGaJehiH_sYD7hIPsHtZYZKa0=/1200x630/smart/filters:format(webp)/extras/conteudos/the-first-images-from-the-legend-of-zelda-movie-are-here-150309616.webp",
-      "source": "Omelete",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-17"
-    },
-    {
-      "url": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
-      "title": "ASLAN DE MERYL STREEP É ‘ASTONISHING’, DIZ ‘NARNIA’ DIRETOR GRETA GERWIG ENQUANTO TRAILER INFLAMA CASTING BACKLASH: ESSA VOZ É ‘A FONTE DE TUDO’",
-      "summary": "",
-      "publishedAt": "2026-12-17T06:07:35+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Lucas-Museum-Of-Narrative-Art-Opening-Night-1000.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Nárnia",
-      "category": "Trailer",
-      "originalTitle": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
-      "translationKey": "11d4b2292e31a10c15655167dbe7880193ea3b416b438165544205d2cef47652",
-      "language": "pt-BR",
-      "key": "narnia:Trailer:2026-12-17|https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/"
     }
   ],
   "streamingRanking": {
