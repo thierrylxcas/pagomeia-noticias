@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T08:03:47.609997+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-22T15:46:25.891925+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 159,
-      "selected": 11
+      "recent": 179,
+      "selected": 14
     },
     {
       "source": "CinePOP",
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -70,7 +68,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Série Maníacos",
@@ -85,8 +83,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 49,
-      "selected": 2
+      "recent": 50,
+      "selected": 3
     },
     {
       "source": "Adrenaline",
@@ -94,7 +92,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "Combo Infinito",
@@ -102,7 +100,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Nintendo Blast",
@@ -110,7 +108,7 @@
       "ok": true,
       "read": 25,
       "recent": 25,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -147,18 +145,28 @@
   ],
   "items": [
     {
-      "url": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
-      "title": "JAMIE DORNAN DIZ IAN MCKELLEN SUSSURROU ‘VOCÊ É ARAGORN’ PARA ELE NO PRIMEIRO DIA DE ‘SENHOR DOS ANÉIS: A CAÇA AO GOLLUM’ FILMANDO: ‘ELE TEM UM JEITO BONITO SOBRE ELE’",
-      "summary": "Jamie Dornan abriu-se recentemente sobre sua experiência filmando \"O Senhor dos Anéis: A Caça ao Gollum\".",
-      "publishedAt": "2026-12-22T04:33:43+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Christophers-London-Premiere-Arrivals-12-12-12-Special-Screening-Arrivals-1000.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "O Senhor dos Anéis",
-      "category": "Elenco",
-      "originalTitle": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
-      "translationKey": "2942c7b958f6c5917c10809ef7efe33c400437d39fce8dfdc42e0ba6e87e6b3b",
+      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-poster-com-visual-completo-de-link-confira",
+      "title": "THE LEGEND OF ZELDA | FILME LIVE-ACTION GANHA PÔSTER COM VISUAL COMPLETO DE LINK; CONFIRA",
+      "summary": "Produção chega aos cinemas em abril",
+      "publishedAt": "2026-12-22T14:18:49+00:00",
+      "imageUrl": "https://cdn.ome.lt/DWXBue_OOQR3jx4IkuEjj4-wUTE=/1200x630/smart/filters:format(webp)/extras/conteudos/zelda_BrGaC5o.jpg",
+      "source": "Omelete",
+      "topic": "Zelda",
+      "category": "Pôster",
       "language": "pt-BR",
-      "key": "o senhor dos aneis:Elenco:2026-12-22"
+      "key": "zelda:Pôster:2026-12-22"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/homem-do-amanha-david-corenswet-rivalidade-superman-lex-luthor",
+      "title": "HOMEM DO AMANHÃ | DAVID CORENSWET REVELA QUE FILME VAI APROFUNDAR RIVALIDADE ENTRE SUPERMAN E LEX LUTHOR",
+      "summary": "Ator também elogiou a decisão de James Gunn de trazer Lex Luthor de volta como personagem central da sequência",
+      "publishedAt": "2026-12-22T13:46:19+00:00",
+      "imageUrl": "https://cdn.ome.lt/alFTFKFIjC16YT_pbMHd3nztIHw=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-22T104618.764.webp",
+      "source": "Omelete",
+      "topic": "DC",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "dc:Elenco:2026-12-22"
     },
     {
       "url": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
@@ -423,6 +431,68 @@
       "key": "vingadores:Bilheteria:2026-12-18"
     },
     {
+      "url": "https://pipocamoderna.com.br/2026/12/lenda-zelda-primeiro-trailer/",
+      "title": "A LENDA DE ZELDA GANHA PRIMEIRO TRAILER COM O MUNDO DE HYRULE",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-22T15:23:01+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Legend-of-Zelda.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-22"
+    },
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/22/filme-live-action-a-lenda-de-zelda-trailer-elenco-ganondorf",
+      "title": "FILME LIVE-ACTION DE A LENDA DE ZELDA GANHA SEU 1º TRAILER E ADIÇÕES AO SEU ELENCO",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-22T15:05:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-22|https://crunchyroll.com/pt-br/news/latest/2026/12/22/filme-live-action-a-lenda-de-zelda-trailer-elenco-ganondorf"
+    },
+    {
+      "url": "https://www.adrenaline.com.br/games/filme-de-the-legend-of-zelda-ganha-primeiro-trailer-confira-agora/",
+      "title": "FILME DE THE LEGEND OF ZELDA GANHA PRIMEIRO TRAILER; CONFIRA AGORA!",
+      "summary": "A adaptação live action de The Legend of Zelda promete preservar elementos de capítulos variados da série",
+      "publishedAt": "2026-12-22T14:52:35+00:00",
+      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Filme-Zelda-Primeiro-Trailer.jpg",
+      "source": "Adrenaline",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-22|https://www.adrenaline.com.br/games/filme-de-the-legend-of-zelda-ganha-primeiro-trailer-confira-agora/"
+    },
+    {
+      "url": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
+      "title": "‘LEGEND OF ZELDA’ TRAILER: LINK E EQUIPE DE ZELDA PARA DERROTAR GANONDORF EM ÉPICO PRIMEIRO OLHAR PARA O FILME DE VÍDEO-JOGO DE AÇÃO AO VIVO",
+      "summary": "O vídeo game 'The Legend of Zelda' da Nintendo ganhou vida no primeiro trailer para o filme da Sony.",
+      "publishedAt": "2026-12-22T14:07:13+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/09/zelda.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "originalTitle": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie",
+      "translationKey": "c652a0b55b5437789548c24ec5dfd115b703e46a24ccf4248541f99527fc4adf",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-22|https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-primeiro-trailer-assista",
+      "title": "THE LEGEND OF ZELDA | FILME LIVE-ACTION GANHA PRIMEIRO TRAILER; ASSISTA",
+      "summary": "Longa tem estreia prevista para 30 de abril",
+      "publishedAt": "2026-12-22T14:00:00+00:00",
+      "imageUrl": "https://cdn.ome.lt/SKtHzkEMpEPRveW5Y8nDcLKhoSk=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-22_101506654.png",
+      "source": "Omelete",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-22|https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-primeiro-trailer-assista"
+    },
+    {
       "url": "https://pipocamoderna.com.br/2026/12/the-pitt-trailer-3-temporada-robby-retorno/",
       "title": "TRAILER DE THE PITT TRAZ ROBBY DE VOLTA AO PRONTO-SOCORRO",
       "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
@@ -507,66 +577,6 @@
       "category": "Bastidores",
       "language": "pt-BR",
       "key": "narnia:Bastidores:2026-12-21"
-    },
-    {
-      "url": "https://www.adrenaline.com.br/games/the-witcher-4-tem-segredos-da-escola-da-lince-escondidos-em-seu-trailer-mais-recente/",
-      "title": "THE WITCHER 4 TEM SEGREDOS DA ESCOLA DA LINCE ESCONDIDOS EM SEU TRAILER MAIS RECENTE",
-      "summary": "O diretor de The Witcher 4 comentou sobre seu trailer e sobre os novos monstros que a aventura vai trazer",
-      "publishedAt": "2026-12-21T14:46:55+00:00",
-      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/The-Witcher-4-Segredos-Trailer.jpg",
-      "source": "Adrenaline",
-      "topic": "The Witcher",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "the witcher:Trailer:2026-12-21"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-teaser-anuncio-marvel-teoria",
-      "title": "VINGADORES GUERRAS SECRETAS VAI GANHAR UM TEASER AGORA? ENTENDA",
-      "summary": "Filme dará sequência aos eventos de Vingadores: Doutor Destino",
-      "publishedAt": "2026-12-21T14:41:45+00:00",
-      "imageUrl": "https://cdn.ome.lt/LtlAfgCYoi7E9gSXiCIPkIAHQ88=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-21T114557.506.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "vingadores:Trailer:2026-12-21"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-novo-teaser-anuncio-trailer-completo-dezembro",
-      "title": "THE PITT | 3ª TEMPORADA GANHA NOVO TEASER E ANUNCIA TRAILER PARA ESTA SEGUNDA (21)",
-      "summary": "Série aclamada e premiada volta em janeiro com episódios inéditos",
-      "publishedAt": "2026-12-20T18:09:41+00:00",
-      "imageUrl": "https://cdn.ome.lt/KmcsrroCfM7aZxLHm6HwotcMqtk=/1200x630/smart/filters:format(webp)/extras/conteudos/the-pitt_2.webp",
-      "source": "Omelete",
-      "topic": "The Pitt",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "the pitt:Trailer:2026-12-20"
-    },
-    {
-      "url": "https://cinepop.com.br/peter-parker-enfrenta-nova-ameaca-no-trailer-dublado-da-2a-temporada-de-seu-amigao-da-vizinhanca-homem-aranha-779991/",
-      "title": "PETER PARKER ENFRENTA NOVA AMEAÇA NO TRAILER DUBLADO DA 2ª TEMPORADA DE ‘SEU AMIGÃO DA VIZINHANÇA: HOMEM-ARANHA’",
-      "summary": "A Marvel Studios e o Disney+ divulgaram o trailer dublado da 2ª temporada da aclamada série animada 'Seu Amigão da Vizinhança: Homem-Aranha'.",
-      "publishedAt": "2026-12-18T21:52:04+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/homem-aranha.webp",
-      "source": "CinePOP",
-      "topic": "Homem-Aranha",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "homem-aranha:Trailer:2026-12-18"
-    },
-    {
-      "url": "https://cinepop.com.br/novo-trailer-dublado-de-karoshi-codigo-de-honra-promete-muita-acao-estilo-john-wick-779989/",
-      "title": "NOVO TRAILER DUBLADO DE ‘KARŌSHI: CÓDIGO DE HONRA’ PROMETE MUITA AÇÃO ESTILO ‘JOHN WICK’",
-      "summary": "A Paris Filmes divulgou o novo trailer dublado de 'Karōshi: Código de Honra', novo thriller de ação produzido pelo Chad Stahelski – criador da franquia…",
-      "publishedAt": "2026-12-18T21:49:02+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/karoshi.webp",
-      "source": "CinePOP",
-      "topic": "John Wick",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "john wick:Trailer:2026-12-18"
     }
   ],
   "streamingRanking": {
