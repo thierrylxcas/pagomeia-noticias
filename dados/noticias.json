@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:54:00.157697+00:00",
+  "updatedAt": "2026-12-22T08:03:47.609997+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 216,
-      "selected": 12
+      "recent": 159,
+      "selected": 11
     },
     {
       "source": "CinePOP",
@@ -47,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 6,
+      "recent": 4,
       "selected": 0
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 5,
+      "recent": 3,
       "selected": 1
     },
     {
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 50,
+      "recent": 49,
       "selected": 2
     },
     {
@@ -134,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -146,6 +146,20 @@
     }
   ],
   "items": [
+    {
+      "url": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+      "title": "JAMIE DORNAN DIZ IAN MCKELLEN SUSSURROU ‘VOCÊ É ARAGORN’ PARA ELE NO PRIMEIRO DIA DE ‘SENHOR DOS ANÉIS: A CAÇA AO GOLLUM’ FILMANDO: ‘ELE TEM UM JEITO BONITO SOBRE ELE’",
+      "summary": "Jamie Dornan abriu-se recentemente sobre sua experiência filmando \"O Senhor dos Anéis: A Caça ao Gollum\".",
+      "publishedAt": "2026-12-22T04:33:43+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Christophers-London-Premiere-Arrivals-12-12-12-Special-Screening-Arrivals-1000.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "O Senhor dos Anéis",
+      "category": "Elenco",
+      "originalTitle": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
+      "translationKey": "2942c7b958f6c5917c10809ef7efe33c400437d39fce8dfdc42e0ba6e87e6b3b",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Elenco:2026-12-22"
+    },
     {
       "url": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
       "title": "A REVISTA CENTRAL DE DISTRIBUIÇÃO ADQUIRE O EXAME DOS AGENTES DE GELO DE EMMA V.F. NO TRIBUNAL NYC, LISTADO COMO “REFRIGERADOR DE ÁGUA”",
@@ -407,44 +421,6 @@
       "category": "Bilheteria",
       "language": "pt-BR",
       "key": "vingadores:Bilheteria:2026-12-18"
-    },
-    {
-      "url": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
-      "title": "‘DIGGER’ ESTÁ DE VOLTA DOS MORTOS? CINCO LISTAS DE OSCAR TÊM TOM CRUISE’S BOX OFFICE BOMBA NA MELHOR CONVERSA DE IMAGEM",
-      "summary": "Tom Cruise e Alejandro G.",
-      "publishedAt": "2026-12-17T23:46:58+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/digger-2.jpg?crop=0px%2C1px%2C1000px%2C562px&resize=1000%2C563",
-      "source": "Variety",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
-      "translationKey": "dd3e79f3e9494760a05ed0667a9e3b420551e3a4a4ccd1c3ecf5fa16a61da12c",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-17"
-    },
-    {
-      "url": "https://cinepop.com.br/a-ilha-do-tesouro-estrela-de-carrie-a-estranha-e-escalada-para-o-novo-projeto-de-ridley-scott-779843/",
-      "title": "‘A ILHA DO TESOURO’: ESTRELA DE ‘CARRIE, A ESTRANHA’ É ESCALADA PARA O NOVO PROJETO DE RIDLEY SCOTT",
-      "summary": "Segundo o Deadline, três novos atores foram escalados para o elenco de ‘A Ilha do Tesouro’, novo projeto de Ridley Scott para a Sony Pictures.",
-      "publishedAt": "2026-12-17T16:08:41+00:00",
-      "imageUrl": "",
-      "source": "CinePOP",
-      "topic": "Carrie",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "carrie:Elenco:2026-12-17"
-    },
-    {
-      "url": "https://cinepop.com.br/adam-scott-dublara-drone-em-star-wars-starfighter-779812/",
-      "title": "ADAM SCOTT DUBLARÁ DROIDE EM ‘STAR WARS: STARFIGHTER’",
-      "summary": "De acordo com o Deadline, Adam Scott ('Ruptura') foi confirmado no elenco de 'Star Wars: Starfighter'.",
-      "publishedAt": "2026-12-17T03:04:26+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/star-wars-starfighter-adam-scott.jpg",
-      "source": "CinePOP",
-      "topic": "Star Wars",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "star wars:Elenco:2026-12-17"
     },
     {
       "url": "https://pipocamoderna.com.br/2026/12/the-pitt-trailer-3-temporada-robby-retorno/",
