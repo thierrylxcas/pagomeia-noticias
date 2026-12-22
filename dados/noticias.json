@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:47:23.334259+00:00",
+  "updatedAt": "2026-12-22T01:54:00.157697+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 201,
+      "recent": 216,
       "selected": 12
     },
     {
@@ -24,7 +24,7 @@
       "ok": true,
       "read": 14,
       "recent": 14,
-      "selected": 2
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -77,7 +77,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 4,
+      "recent": 5,
       "selected": 1
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -126,7 +126,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -146,6 +146,20 @@
     }
   ],
   "items": [
+    {
+      "url": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
+      "title": "A REVISTA CENTRAL DE DISTRIBUIÇÃO ADQUIRE O EXAME DOS AGENTES DE GELO DE EMMA V.F. NO TRIBUNAL NYC, LISTADO COMO “REFRIGERADOR DE ÁGUA”",
+      "summary": "O documentário \"Water Cooler\", dirigido por Emma V.F., foi adquirido pela revista Switchboard.",
+      "publishedAt": "2026-12-21T22:01:46+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/10/WATER-COOLER_Still-1_Credit-Emma-VF.jpg?w=1024",
+      "source": "Deadline",
+      "topic": "Oscar",
+      "category": "Premiação",
+      "originalTitle": "Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse",
+      "translationKey": "ca97a96b0548e978c08c9c3d3055f6d13c28ca2f29e123632c9e35745e7e3160",
+      "language": "pt-BR",
+      "key": "oscar:Premiação:2026-12-21"
+    },
     {
       "url": "https://cinepop.com.br/jason-esta-de-volta-confira-as-primeiras-imagens-do-novo-sexta-feira-13-780189/",
       "title": "JASON ESTÁ DE VOLTA! CONFIRA AS PRIMEIRAS IMAGENS DO NOVO ‘SEXTA-FEIRA 13’",
