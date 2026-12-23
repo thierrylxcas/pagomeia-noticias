@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:16:17.877651+00:00",
+  "updatedAt": "2026-12-23T14:56:03.649046+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 163,
+      "recent": 173,
       "selected": 15
     },
     {
@@ -56,7 +56,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Observatório do Cinema",
@@ -77,15 +77,15 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 3,
-      "selected": 1
+      "recent": 4,
+      "selected": 2
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 48,
+      "recent": 49,
       "selected": 2
     },
     {
@@ -102,7 +102,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Nintendo Blast",
@@ -118,7 +118,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -421,6 +421,30 @@
       "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
+      "url": "https://cinepop.com.br/um-novo-plantao-comeca-no-trailer-dublado-3a-temporada-de-the-pitt-confira-780465/",
+      "title": "UM NOVO PLANTÃO COMEÇA NO TRAILER DUBLADO 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
+      "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
+      "publishedAt": "2026-12-23T14:09:56+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-pitt.jpg",
+      "source": "CinePOP",
+      "topic": "The Pitt",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "the pitt:Trailer:2026-12-23"
+    },
+    {
+      "url": "https://seriemaniacos.tv/a-lenda-de-zelda-sony-pictures-divulga-trailer-oficial-do-longa-live-action/",
+      "title": "‘A LENDA DE ZELDA’: SONY PICTURES DIVULGA TRAILER OFICIAL DO LONGA LIVE-ACTION",
+      "summary": "A Sony Pictures e a Nintendo Co.",
+      "publishedAt": "2026-12-23T12:41:32+00:00",
+      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/ewrqwr.jpg",
+      "source": "Série Maníacos",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-23"
+    },
+    {
       "url": "https://www.omelete.com.br/series-tv/harry-potter-serie-documental-sobre-nova-adaptacao-ganha-trailer-e-data-veja",
       "title": "HARRY POTTER | SÉRIE DOCUMENTAL SOBRE NOVA ADAPTAÇÃO GANHA TRAILER E DATA; VEJA",
       "summary": "Série documental contará os bastidores da nova adaptação",
@@ -529,30 +553,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "zelda:Trailer:2026-12-22|https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-primeiro-trailer-assista"
-    },
-    {
-      "url": "https://pipocamoderna.com.br/2026/12/the-pitt-trailer-3-temporada-robby-retorno/",
-      "title": "TRAILER DE THE PITT TRAZ ROBBY DE VOLTA AO PRONTO-SOCORRO",
-      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
-      "publishedAt": "2026-12-21T19:21:23+00:00",
-      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/08/noah-wyle_THE-PITT.jpg",
-      "source": "Pipoca Moderna",
-      "topic": "The Pitt",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "the pitt:Trailer:2026-12-21"
-    },
-    {
-      "url": "https://ovicio.com.br/the-pitt-ganha-trailer-oficial-para-a-3a-temporada-assista/",
-      "title": "THE PITT GANHA TRAILER OFICIAL PARA A 3ª TEMPORADA; ASSISTA",
-      "summary": "Com a estreia confirmada para 7 de janeiro na HBO Max, a terceira temporada de The Pitt recebeu seu trailer oficial",
-      "publishedAt": "2026-12-21T17:38:22+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261221-ovicio-the-pitt-hbo.jpg",
-      "source": "O Vício",
-      "topic": "The Pitt",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "the pitt:Trailer:2026-12-21|https://ovicio.com.br/the-pitt-ganha-trailer-oficial-para-a-3a-temporada-assista/"
     }
   ],
   "streamingRanking": {
