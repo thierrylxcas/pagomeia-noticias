@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T14:56:03.649046+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-23T20:20:09.072408+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 173,
-      "selected": 15
+      "recent": 197,
+      "selected": 17
     },
     {
       "source": "CinePOP",
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -40,7 +38,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Café com Nerd",
@@ -77,7 +75,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 4,
+      "recent": 6,
       "selected": 2
     },
     {
@@ -85,8 +83,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 49,
-      "selected": 2
+      "recent": 50,
+      "selected": 3
     },
     {
       "source": "Adrenaline",
@@ -94,7 +92,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Combo Infinito",
@@ -146,6 +144,42 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/series-tv/rivalidade-ardente-2a-temporada-ganha-primeiras-imagens-confira",
+      "title": "RIVALIDADE ARDENTE | 2ª TEMPORADA GANHA PRIMEIRAS IMAGENS; CONFIRA",
+      "summary": "Novo ano estreia em 2027",
+      "publishedAt": "2026-12-23T17:39:17+00:00",
+      "imageUrl": "https://cdn.ome.lt/J5R7vaAWAnzqhP002R6aY72qVZM=/1200x630/smart/filters:format(webp)/extras/conteudos/heated-rivalry_vMyozhj.webp",
+      "source": "Omelete",
+      "topic": "Heated Rivalry",
+      "category": "Primeiras imagens",
+      "language": "pt-BR",
+      "key": "heated rivalry:Primeiras imagens:2026-12-23"
+    },
+    {
+      "url": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-dlc-echoes-of-spencer/",
+      "title": "PRODUTOR DE RESIDENT EVIL REQUIEM EXPLICA A ESCOLHA DE CANINO PARA O DLC ECOS DE SPENCER",
+      "summary": "que começa logo após os acontecimentos de Resident Evil Village.",
+      "publishedAt": "2026-12-23T17:16:38+00:00",
+      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-2-e1798046074545.png",
+      "source": "GameVicio",
+      "topic": "Resident Evil",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "resident evil:Estreia:2026-12-23"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-bate-novo-recorde-de-bilheteria-e-supera-homem-aranha",
+      "title": "VINGADORES: DOUTOR DESTINO BATE NOVO RECORDE DE BILHETERIA E SUPERA HOMEM-ARANHA",
+      "summary": "Filme estabeleceu marca específica nos cinemas norte-americanos",
+      "publishedAt": "2026-12-23T17:14:47+00:00",
+      "imageUrl": "https://cdn.ome.lt/67wc9G3F-NmaSY8jabWCOWdWaZg=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-23_141424556.png",
+      "source": "Omelete",
+      "topic": "Homem-Aranha",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "homem-aranha:Bilheteria:2026-12-23"
+    },
     {
       "url": "https://www.gamevicio.com/noticias/2026/12/star-wars-kotor-remake-game-pass/",
       "title": "CEO DA SABER CONFIRMA QUE STAR WARS: KOTOR REMAKE NÃO ESTREIARÁ NO GAME PASS",
@@ -421,6 +455,30 @@
       "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
+      "url": "https://www.omelete.com.br/games/a-lenda-de-zelda-trailer-do-filme-gerou-mais-de-700-mil-interacoes-nas-redes",
+      "title": "A LENDA DE ZELDA | TRAILER DO FILME GEROU MAIS DE 700 MIL INTERAÇÕES NAS REDES",
+      "summary": "Prévia acumulou 2,8 milhões de visualizações em apenas um dia",
+      "publishedAt": "2026-12-23T19:18:05+00:00",
+      "imageUrl": "https://cdn.ome.lt/7rr5I6q6JhtfR3uc7R4ex7Wpyj4=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-23_161751524.png",
+      "source": "Omelete",
+      "topic": "Zelda",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "zelda:Trailer:2026-12-23"
+    },
+    {
+      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/23/sonic-racing-crossworlds-evangelion-crossover-data-lancamento-trailer",
+      "title": "CROSSOVER DE SONIC RACING: CROSSWORLDS COM EVANGELION GANHA DATA EM NOVO TRAILER",
+      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
+      "publishedAt": "2026-12-23T18:58:00+00:00",
+      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
+      "source": "Crunchyroll Notícias",
+      "topic": "Sonic",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "sonic:Trailer:2026-12-23"
+    },
+    {
       "url": "https://cinepop.com.br/um-novo-plantao-comeca-no-trailer-dublado-3a-temporada-de-the-pitt-confira-780465/",
       "title": "UM NOVO PLANTÃO COMEÇA NO TRAILER DUBLADO 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
       "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
@@ -442,7 +500,7 @@
       "topic": "Zelda",
       "category": "Trailer",
       "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-23"
+      "key": "zelda:Trailer:2026-12-23|https://seriemaniacos.tv/a-lenda-de-zelda-sony-pictures-divulga-trailer-oficial-do-longa-live-action/"
     },
     {
       "url": "https://www.omelete.com.br/series-tv/harry-potter-serie-documental-sobre-nova-adaptacao-ganha-trailer-e-data-veja",
@@ -527,32 +585,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "zelda:Trailer:2026-12-22|https://www.adrenaline.com.br/games/filme-de-the-legend-of-zelda-ganha-primeiro-trailer-confira-agora/"
-    },
-    {
-      "url": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
-      "title": "‘LEGEND OF ZELDA’ TRAILER: LINK E EQUIPE DE ZELDA PARA DERROTAR GANONDORF EM ÉPICO PRIMEIRO OLHAR PARA O FILME DE VÍDEO-JOGO DE AÇÃO AO VIVO",
-      "summary": "O vídeo game 'The Legend of Zelda' da Nintendo ganhou vida no primeiro trailer para o filme da Sony.",
-      "publishedAt": "2026-12-22T14:07:13+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/09/zelda.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "originalTitle": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie",
-      "translationKey": "c652a0b55b5437789548c24ec5dfd115b703e46a24ccf4248541f99527fc4adf",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-22|https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-primeiro-trailer-assista",
-      "title": "THE LEGEND OF ZELDA | FILME LIVE-ACTION GANHA PRIMEIRO TRAILER; ASSISTA",
-      "summary": "Longa tem estreia prevista para 30 de abril",
-      "publishedAt": "2026-12-22T14:00:00+00:00",
-      "imageUrl": "https://cdn.ome.lt/SKtHzkEMpEPRveW5Y8nDcLKhoSk=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-22_101506654.png",
-      "source": "Omelete",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-22|https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-primeiro-trailer-assista"
     }
   ],
   "streamingRanking": {
