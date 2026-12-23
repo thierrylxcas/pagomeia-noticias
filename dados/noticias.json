@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T01:14:35.120727+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-23T07:16:17.877651+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 207,
-      "selected": 18
+      "recent": 163,
+      "selected": 15
     },
     {
       "source": "CinePOP",
@@ -16,20 +16,22 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 5,
+      "recent": 3,
       "selected": 1
     },
     {
@@ -45,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 7,
+      "recent": 4,
       "selected": 1
     },
     {
@@ -75,16 +77,16 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 4,
-      "selected": 2
+      "recent": 3,
+      "selected": 1
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 50,
-      "selected": 3
+      "recent": 48,
+      "selected": 2
     },
     {
       "source": "Adrenaline",
@@ -407,128 +409,16 @@
       "key": "duna:Cancelamento:2026-12-19"
     },
     {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/pokemon-horizontes-novo-teaser-temporada-outubro-2027",
-      "title": "POKÉMON HORIZONTES GANHA NOVO TEASER DA TEMPORADA QUE ESTREIA EM OUTUBRO DE 2027",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-19T01:35:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Pokémon",
-      "category": "Estreia",
+      "url": "https://cinepop.com.br/a-margem-do-rio-longa-pernambucano-ganha-novo-trailer-instigante-confira-780446/",
+      "title": "‘A MARGEM DO RIO’: LONGA PERNAMBUCANO GANHA NOVO TRAILER INSTIGANTE; CONFIRA!",
+      "summary": "A Vitrine Filmes divulgou o novo trailer oficial do elogiado longa brasileiro 'A Margem do Rio', dirigido por Matheus Farias e Enock Carvalho.",
+      "publishedAt": "2026-12-23T04:43:48+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/09/amargemdorio.jpg",
+      "source": "CinePOP",
+      "topic": "Cinema brasileiro",
+      "category": "Trailer",
       "language": "pt-BR",
-      "key": "pokemon:Estreia:2026-12-18"
-    },
-    {
-      "url": "https://www.adrenaline.com.br/games/primeiro-trailer-do-filme-de-the-legend-of-zelda-ganha-data-de-estreia/",
-      "title": "PRIMEIRO TRAILER DO FILME DE THE LEGEND OF ZELDA GANHA DATA DE ESTREIA",
-      "summary": "O filme de The Legend of Zelda vai receber uma transmissão Direct totalmente direcionada a ele",
-      "publishedAt": "2026-12-18T21:01:51+00:00",
-      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Trailer-Zelda-Direct-Nintendo.jpeg",
-      "source": "Adrenaline",
-      "topic": "Zelda",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "zelda:Estreia:2026-12-18"
-    },
-    {
-      "url": "https://seriemaniacos.tv/seu-amigao-da-vizinhanca-homem-aranha-disney-divulga-data-de-estreia-da-segunda-temporada-da-serie-animada/",
-      "title": "‘SEU AMIGÃO DA VIZINHANÇA HOMEM-ARANHA’: DISNEY+ DIVULGA DATA DE ESTREIA DA SEGUNDA TEMPORADA DA SÉRIE ANIMADA",
-      "summary": "O Disney+ divulgou a data de estreia da segunda temporada da série animada Seu Amigão da Vizinhança Homem-Aranha, da Marvel Animation.",
-      "publishedAt": "2026-12-18T20:46:49+00:00",
-      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/sfsfs.jpg",
-      "source": "Série Maníacos",
-      "topic": "Homem-Aranha",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "homem-aranha:Estreia:2026-12-18"
-    },
-    {
-      "url": "https://deadline.com/2026/12/indie-fillms-opening-la-gradiva-to-hold-a-mountain-tutu-1237254338/",
-      "title": "CANNES PRÊMIO VENCEDOR ‘LA GRADIVA’, OSCAR-SHORTLIST ‘PARA SEGURAR UMA MONTANHA’ ABERTO EM LANÇAMENTO LIMITADO EM MEIO A FÉRIAS TENTPOLE ESMAGAMENTO – VISUALIZAÇÃO ESPECIAL",
-      "summary": "'La Gradiva', 'To Hold A Mountain', 'Tutu' são novos filmes indie que se abrem num fim de semana 'Avengers' e 'Dune'. 'The Debut' mantém-se em cinco telas.",
-      "publishedAt": "2026-12-18T18:30:00+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/La-Gradiva-and-To-Hold-A-Mountain.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "Cannes Prize Winner ‘La Gradiva’, Oscar-Shortlisted ‘To Hold A Mountain’ Open In Limited Release Amid Holiday Tentpole Crush – Specialty Preview",
-      "translationKey": "64bc83cf9892a0b9ffd2214c7c7caa615d4ef7f328a513fe016e329197b122d9",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-18"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/the-pitt-serie-hbo-max-3a-temporada-poster",
-      "title": "THE PITT | HBO MAX DIVULGA PÔSTER DA 3ª TEMPORADA; CONFIRA",
-      "summary": "Novos episódios da série vencedora do Emmy estreiam em janeiro na plataforma",
-      "publishedAt": "2026-12-18T16:49:11+00:00",
-      "imageUrl": "https://cdn.ome.lt/Zi-AyCSNlM2cp-d3SuXEITcFYKw=/1200x630/smart/filters:format(webp)/extras/conteudos/the-pitt_1.webp",
-      "source": "Omelete",
-      "topic": "The Pitt",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "the pitt:Pôster:2026-12-18"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/duna-parte-3-lancamento-china-polemica-figurinista-dalai-lama",
-      "title": "DUNA: PARTE 3 | LANÇAMENTO NA CHINA ESTÁ EM RISCO APÓS DECLARAÇÃO DE FIGURINISTA",
-      "summary": "Pré-estreias do filme estão sendo canceladas no país após Jacqueline West citar o Dalai Lama como inspiração para o visual de Paul Atreides; entenda",
-      "publishedAt": "2026-12-18T16:27:44+00:00",
-      "imageUrl": "https://cdn.ome.lt/nMLl73ZGfh4pKJQcFuTYAIYUmFw=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-18T134104.833.webp",
-      "source": "Omelete",
-      "topic": "Duna",
-      "category": "Cancelamento",
-      "language": "pt-BR",
-      "key": "duna:Cancelamento:2026-12-18"
-    },
-    {
-      "url": "https://ovicio.com.br/duna-parte-3-tem-sessoes-canceladas-na-china-apos-polemica-com-figurinista/",
-      "title": "DUNA: PARTE 3 TEM SESSÕES CANCELADAS NA CHINA APÓS POLÊMICA COM FIGURINISTA",
-      "summary": "A China cancelou sessões antecipadas de Duna: Parte 3 após polêmica de figurinista.",
-      "publishedAt": "2026-12-18T16:13:59+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/10/20261029-paul-atreides-em-duna-3.jpg",
-      "source": "O Vício",
-      "topic": "Duna",
-      "category": "Cancelamento",
-      "language": "pt-BR",
-      "key": "duna:Cancelamento:2026-12-18|https://ovicio.com.br/duna-parte-3-tem-sessoes-canceladas-na-china-apos-polemica-com-figurinista/"
-    },
-    {
-      "url": "https://variety.com/2026/tv/global/clayface-star-tom-rhys-harries-joins-afonsos-smile-film-1236978473/",
-      "title": "‘CLAYFACE’ BREAKOUT STAR TOM RHYS HARRIES JUNTA-SE AO ELENCO PRINCIPAL DE JOÃO PEDRO RODRIGUES’ ‘AFONSO’S SMILE’ (EXCLUSIVE)",
-      "summary": "O Director Português João Pedro Rodrigues lançou o \"Clayface Brockout\" Tom Rhys Harries no Sorriso de Afonso, um drama gay que se passa na década de 1970 em Lisboa",
-      "publishedAt": "2026-12-18T14:30:00+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/tom-rhys-harries.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Batman",
-      "category": "Elenco",
-      "originalTitle": "‘Clayface’ Breakout Star Tom Rhys Harries Joins Lead Cast of Joao Pedro Rodrigues’ ‘Afonso’s Smile’ (EXCLUSIVE)",
-      "translationKey": "41cca9413d8cab968d5740d1fb8804706afd7de165d8ef580f2d661022a762cb",
-      "language": "pt-BR",
-      "key": "batman:Elenco:2026-12-18"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-anuncio-nintendo-direct-dez-trailer",
-      "title": "THE LEGEND OF ZELDA | TRAILER DO FILME LIVE-ACTION GANHA DATA DE LANÇAMENTO",
-      "summary": "Nintendo realizará uma apresentação Direct na próxima semana, com as primeiras cenas da adaptação cinematográfica",
-      "publishedAt": "2026-12-18T14:12:12+00:00",
-      "imageUrl": "https://cdn.ome.lt/YSqCB4msIMhoZqQH5dj6pp8_kHI=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-18T111240.736.webp",
-      "source": "Omelete",
-      "topic": "Zelda",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "zelda:Estreia:2026-12-18|https://www.omelete.com.br/filmes/the-legend-of-zelda-anuncio-nintendo-direct-dez-trailer"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-tem-maior-pre-estreia-da-historia-da-bilheteria-dos-eua",
-      "title": "VINGADORES: DOUTOR DESTINO TEM MAIOR PRÉ-ESTREIA DA HISTÓRIA DA BILHETERIA DOS EUA",
-      "summary": "Duna: Parte 3 também foi um sucesso, superando os números da Parte 2",
-      "publishedAt": "2026-12-18T12:15:17+00:00",
-      "imageUrl": "https://cdn.ome.lt/AxnwrDr8Q8R22z67VEHa9LI4H-M=/1200x630/smart/filters:format(webp)/extras/conteudos/image_2mFlQPX.png",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-18"
+      "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
       "url": "https://www.omelete.com.br/series-tv/harry-potter-serie-documental-sobre-nova-adaptacao-ganha-trailer-e-data-veja",
@@ -663,20 +553,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "the pitt:Trailer:2026-12-21|https://ovicio.com.br/the-pitt-ganha-trailer-oficial-para-a-3a-temporada-assista/"
-    },
-    {
-      "url": "https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668/",
-      "title": "'THE PITT' SEASON 3 TRAILER: ROBBY ESTÁ DE VOLTA E UM NOVO TURNO CAÓTICO E INTENSO ER COMEÇA",
-      "summary": "HBO Max deixou cair o trailer oficial para a 3a temporada de 'The Pitt', que vê o retorno de Robby (Noah Wyle) após um período de quatro meses sabático.",
-      "publishedAt": "2026-12-21T16:58:05+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/The-pitt-season-3-noah.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "The Pitt",
-      "category": "Trailer",
-      "originalTitle": "‘The Pitt’ Season 3 Trailer: Robby Is Back & A New Chaotic & Intense ER Shift Begins",
-      "translationKey": "66740ba527a62ab347ac09199ac59ecaebdc48e9173991cdb5516856cba80020",
-      "language": "pt-BR",
-      "key": "the pitt:Trailer:2026-12-21|https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668/"
     }
   ],
   "streamingRanking": {
