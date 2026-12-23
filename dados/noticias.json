@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:04:22.813818+00:00",
+  "updatedAt": "2026-12-23T01:14:35.120727+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 196,
+      "recent": 207,
       "selected": 18
     },
     {
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -29,7 +29,7 @@
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 4,
+      "recent": 5,
       "selected": 1
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 5,
+      "recent": 7,
       "selected": 1
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 2
     },
     {
       "source": "Observatório do Cinema",
@@ -116,7 +116,7 @@
       "ok": true,
       "read": 12,
       "recent": 12,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Deadline",
@@ -132,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -144,6 +144,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.gamevicio.com/noticias/2026/12/star-wars-kotor-remake-game-pass/",
+      "title": "CEO DA SABER CONFIRMA QUE STAR WARS: KOTOR REMAKE NÃO ESTREIARÁ NO GAME PASS",
+      "summary": "Matt Karch, CEO da Saber Interactive, descarta a estreia de Star Wars: Knights of the Old Republic Remake no Xbox Game Pass após vazamento de…",
+      "publishedAt": "2026-12-22T22:45:08+00:00",
+      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/11/bioware-crunch-kotor-jornadas-12-horas.jpg",
+      "source": "GameVicio",
+      "topic": "Star Wars",
+      "category": "Anúncio",
+      "language": "pt-BR",
+      "key": "star wars:Anúncio:2026-12-22"
+    },
     {
       "url": "https://cafecomnerd.com.br/a-lenda-de-zelda-nos-cinemas-quem-nunca-jogou-vai-se-perder-na-historia/",
       "title": "A LENDA DE ZELDA NOS CINEMAS: QUEM NUNCA JOGOU VAI SE PERDER NA HISTÓRIA?",
