@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:20:09.072408+00:00",
+  "updatedAt": "2026-12-24T00:30:10.519627+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 197,
+      "recent": 209,
       "selected": 17
     },
     {
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
@@ -68,7 +68,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "Série Maníacos",
@@ -145,6 +145,30 @@
   ],
   "items": [
     {
+      "url": "https://cinepop.com.br/hudson-williams-e-connor-storrie-retornam-na-imagem-da-2a-temporada-de-rivalidade-ardente-confira-780536/",
+      "title": "HUDSON WILLIAMS E CONNOR STORRIE RETORNAM NA IMAGEM DA 2ª TEMPORADA DE ‘RIVALIDADE ARDENTE’; CONFIRA!",
+      "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de 'Rivalidade Ardente' (Heated Rivalry).",
+      "publishedAt": "2026-12-23T20:31:13+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/12/Heated-Rivalry-1.jpg",
+      "source": "CinePOP",
+      "topic": "Heated Rivalry",
+      "category": "Primeiras imagens",
+      "language": "pt-BR",
+      "key": "heated rivalry:Primeiras imagens:2026-12-23"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/pre-estreias-de-duna-parte-3-sao-canceladas-na-china-entenda",
+      "title": "PRÉ-ESTREIAS DE DUNA: PARTE 3 SÃO CANCELADAS NA CHINA; ENTENDA",
+      "summary": "Sessões de 26 e 27 de dezembro foram retiradas do sistema, e a pré-estreia com Denis Villeneuve não foi remarcada",
+      "publishedAt": "2026-12-23T20:29:43+00:00",
+      "imageUrl": "https://cdn.ome.lt/heVG2qaH8M0MGPd-jzGGyotGL80=/1200x630/smart/filters:format(webp)/extras/conteudos/DUN3-T1-0050rv3.webp",
+      "source": "Omelete",
+      "topic": "Duna",
+      "category": "Cancelamento",
+      "language": "pt-BR",
+      "key": "duna:Cancelamento:2026-12-23"
+    },
+    {
       "url": "https://www.omelete.com.br/series-tv/rivalidade-ardente-2a-temporada-ganha-primeiras-imagens-confira",
       "title": "RIVALIDADE ARDENTE | 2ª TEMPORADA GANHA PRIMEIRAS IMAGENS; CONFIRA",
       "summary": "Novo ano estreia em 2027",
@@ -154,7 +178,7 @@
       "topic": "Heated Rivalry",
       "category": "Primeiras imagens",
       "language": "pt-BR",
-      "key": "heated rivalry:Primeiras imagens:2026-12-23"
+      "key": "heated rivalry:Primeiras imagens:2026-12-23|https://www.omelete.com.br/series-tv/rivalidade-ardente-2a-temporada-ganha-primeiras-imagens-confira"
     },
     {
       "url": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-dlc-echoes-of-spencer/",
