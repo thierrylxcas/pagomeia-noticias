@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:17:37.215844+00:00",
+  "updatedAt": "2026-12-24T20:00:19.449260+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 185,
-      "selected": 15
+      "recent": 206,
+      "selected": 16
     },
     {
       "source": "CinePOP",
@@ -24,7 +24,7 @@
       "ok": true,
       "read": 14,
       "recent": 14,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -56,7 +56,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Observatório do Cinema",
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 44,
+      "recent": 47,
       "selected": 3
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "read": 25,
       "recent": 25,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Deadline",
@@ -147,6 +147,18 @@
   ],
   "items": [
     {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria",
+      "title": "VINGADORES: DOUTOR DESTINO CHEGA AOS US$ 500 MILHÕES NOS EUA E QUEBRA (MAIS UM) RECORDE DE BILHETERIA",
+      "summary": "Filme empata com Homem-Aranha: Um Novo Dia em marca",
+      "publishedAt": "2026-12-24T19:43:50+00:00",
+      "imageUrl": "https://cdn.ome.lt/fFFpqjzHf552_9GOjG8mgdARrSk=/1200x630/smart/filters:format(webp)/extras/conteudos/doomsday-mascara_WGziDQh.png",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "vingadores:Bilheteria:2026-12-24"
+    },
+    {
       "url": "https://cinepop.com.br/hudson-williams-e-connor-storrie-retornam-na-imagem-da-2a-temporada-de-rivalidade-ardente-confira-780536/",
       "title": "HUDSON WILLIAMS E CONNOR STORRIE RETORNAM NA IMAGEM DA 2ª TEMPORADA DE ‘RIVALIDADE ARDENTE’; CONFIRA!",
       "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de 'Rivalidade Ardente' (Heated Rivalry).",
@@ -181,18 +193,6 @@
       "category": "Primeiras imagens",
       "language": "pt-BR",
       "key": "heated rivalry:Primeiras imagens:2026-12-23|https://www.omelete.com.br/series-tv/rivalidade-ardente-2a-temporada-ganha-primeiras-imagens-confira"
-    },
-    {
-      "url": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-dlc-echoes-of-spencer/",
-      "title": "PRODUTOR DE RESIDENT EVIL REQUIEM EXPLICA A ESCOLHA DE CANINO PARA O DLC ECOS DE SPENCER",
-      "summary": "que começa logo após os acontecimentos de Resident Evil Village.",
-      "publishedAt": "2026-12-23T17:16:38+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-2-e1798046074545.png",
-      "source": "GameVicio",
-      "topic": "Resident Evil",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "resident evil:Estreia:2026-12-23"
     },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-bate-novo-recorde-de-bilheteria-e-supera-homem-aranha",
@@ -443,6 +443,18 @@
       "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
+      "url": "https://ovicio.com.br/a-lenda-de-zelda-traz-o-mesmo-cenario-de-o-senhor-dos-aneis-em-trailer-oficial-confira/",
+      "title": "A LENDA DE ZELDA TRAZ O MESMO CENÁRIO DE O SENHOR DOS ANÉIS EM TRAILER OFICIAL; CONFIRA",
+      "summary": "Desenvolvido em colaboração entre Sony Pictures e Nintendo, A Lenda de Zelda teve suas filmagens conduzidas na Nova Zelândia",
+      "publishedAt": "2026-12-24T17:17:29+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261224-ovicio-zelda-filme-4k.jpg",
+      "source": "O Vício",
+      "topic": "O Senhor dos Anéis",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "o senhor dos aneis:Trailer:2026-12-24"
+    },
+    {
       "url": "https://www.omelete.com.br/games/a-lenda-de-zelda-trailer-do-filme-gerou-mais-de-700-mil-interacoes-nas-redes",
       "title": "A LENDA DE ZELDA | TRAILER DO FILME GEROU MAIS DE 700 MIL INTERAÇÕES NAS REDES",
       "summary": "Prévia acumulou 2,8 milhões de visualizações em apenas um dia",
@@ -561,18 +573,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "zelda:Trailer:2026-12-22|https://crunchyroll.com/pt-br/news/latest/2026/12/22/filme-live-action-a-lenda-de-zelda-trailer-elenco-ganondorf"
-    },
-    {
-      "url": "https://www.adrenaline.com.br/games/filme-de-the-legend-of-zelda-ganha-primeiro-trailer-confira-agora/",
-      "title": "FILME DE THE LEGEND OF ZELDA GANHA PRIMEIRO TRAILER; CONFIRA AGORA!",
-      "summary": "A adaptação live action de The Legend of Zelda promete preservar elementos de capítulos variados da série",
-      "publishedAt": "2026-12-22T14:52:35+00:00",
-      "imageUrl": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Filme-Zelda-Primeiro-Trailer.jpg",
-      "source": "Adrenaline",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-22|https://www.adrenaline.com.br/games/filme-de-the-legend-of-zelda-ganha-primeiro-trailer-confira-agora/"
     }
   ],
   "streamingRanking": {
