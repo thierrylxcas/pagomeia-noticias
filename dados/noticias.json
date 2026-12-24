@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T20:00:19.449260+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-24T23:58:31.579487+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -85,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 47,
+      "recent": 49,
       "selected": 3
     },
     {
