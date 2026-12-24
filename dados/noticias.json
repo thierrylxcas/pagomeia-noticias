@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T00:30:10.519627+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-24T06:34:56.663770+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 209,
-      "selected": 17
+      "recent": 178,
+      "selected": 15
     },
     {
       "source": "CinePOP",
@@ -21,15 +21,17 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 3,
+      "recent": 4,
       "selected": 1
     },
     {
@@ -83,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 50,
+      "recent": 44,
       "selected": 3
     },
     {
@@ -427,44 +429,6 @@
       "category": "Estreia",
       "language": "pt-BR",
       "key": "one piece:Estreia:2026-12-20|https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/estreia-vingadores-doutor-duna-parte-3-maior-fim-de-semana-bilheteria-historia-eua",
-      "title": "ESTREIA DE VINGADORES: DOUTOR DESTINO E DUNA: PARTE 3 PODE CRIAR MAIOR FIM DE SEMANA DE BILHETERIA DA HISTÓRIA DOS EUA",
-      "summary": "O lançamento simultâneo dos dois blockbusters está sendo chamado de \"Dunesday\"",
-      "publishedAt": "2026-12-19T18:07:14+00:00",
-      "imageUrl": "https://cdn.ome.lt/FOnFeKm7cSUsCia3fz-hCeAQLe8=/1200x630/smart/filters:format(webp)/extras/conteudos/1797702892854496.webp",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-19"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-deve-superar-homem-aranha-maior-bilheteria-estreia-historia-eua",
-      "title": "VINGADORES: DOUTOR DESTINO DEVE SUPERAR HOMEM-ARANHA E SE TORNAR MAIOR BILHETERIA DE ESTREIA DA HISTÓRIA DOS EUA",
-      "summary": "O longa já superou a bilheteria de primeiro dia do filme mais recente de Peter Parker",
-      "publishedAt": "2026-12-19T17:51:19+00:00",
-      "imageUrl": "https://cdn.ome.lt/qk8qQ2U7u4lvRYToY7cehik4Reg=/1200x630/smart/filters:format(webp)/extras/conteudos/doom_A15d6Vs.webp",
-      "source": "Omelete",
-      "topic": "Homem-Aranha",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "homem-aranha:Bilheteria:2026-12-19"
-    },
-    {
-      "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
-      "title": "‘DUNE: PARTE TRÊS’ CHINA ADVANCE SCREENINGS CANCELADO EM MEIO À CONTROVÉRSIA DE DALAI LAMA",
-      "summary": "Pré-visualizações de fim de semana de 'Dune: Part Three' em Pequim, Xangai e Shenzhen foram tiradas após o figurinista citar o Dalai Lama.",
-      "publishedAt": "2026-12-19T07:52:56+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/DUN3-24749-1.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Duna",
-      "category": "Cancelamento",
-      "originalTitle": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
-      "translationKey": "1983a9a492aff4338bab763cbcb384b205a1f60a01ec2209248f9c81117a139e",
-      "language": "pt-BR",
-      "key": "duna:Cancelamento:2026-12-19"
     },
     {
       "url": "https://cinepop.com.br/a-margem-do-rio-longa-pernambucano-ganha-novo-trailer-instigante-confira-780446/",
