@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T23:58:31.579487+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-25T04:38:59.245623+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 206,
-      "selected": 16
+      "recent": 175,
+      "selected": 14
     },
     {
       "source": "CinePOP",
@@ -21,15 +21,17 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 4,
+      "recent": 3,
       "selected": 1
     },
     {
@@ -83,8 +85,8 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 49,
-      "selected": 3
+      "recent": 32,
+      "selected": 2
     },
     {
       "source": "Adrenaline",
@@ -145,6 +147,18 @@
   ],
   "items": [
     {
+      "url": "https://ovicio.com.br/vingadores-doutor-destino-quebra-novo-recorde-de-bilheteria-domestica/",
+      "title": "VINGADORES: DOUTOR DESTINO QUEBRA NOVO RECORDE DE BILHETERIA DOMÉSTICA",
+      "summary": "Vingadores: Doutor Destino está sendo massacrado pela crítica, mas segue quebrando recordes de bilheteria.",
+      "publishedAt": "2026-12-24T20:52:34+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261222-pxtzoo9ph3dndgrtvfcse8.webp",
+      "source": "O Vício",
+      "topic": "Vingadores",
+      "category": "Bilheteria",
+      "language": "pt-BR",
+      "key": "vingadores:Bilheteria:2026-12-24"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria",
       "title": "VINGADORES: DOUTOR DESTINO CHEGA AOS US$ 500 MILHÕES NOS EUA E QUEBRA (MAIS UM) RECORDE DE BILHETERIA",
       "summary": "Filme empata com Homem-Aranha: Um Novo Dia em marca",
@@ -154,7 +168,7 @@
       "topic": "Vingadores",
       "category": "Bilheteria",
       "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-24"
+      "key": "vingadores:Bilheteria:2026-12-24|https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria"
     },
     {
       "url": "https://cinepop.com.br/hudson-williams-e-connor-storrie-retornam-na-imagem-da-2a-temporada-de-rivalidade-ardente-confira-780536/",
@@ -365,68 +379,6 @@
       "category": "Primeiras imagens",
       "language": "pt-BR",
       "key": "crystal lake:Primeiras imagens:2026-12-21|https://www.omelete.com.br/filmes/jason-primeiras-imagens-13o-filme-sexta-feira-13"
-    },
-    {
-      "url": "https://cinepop.com.br/noah-wyle-e-destaque-no-cartaz-inedito-da-3a-temporada-de-the-pitt-confira-780080/",
-      "title": "NOAH WYLE É DESTAQUE NO CARTAZ INÉDITO DA 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
-      "summary": "A HBO Max divulgou o cartaz oficial da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
-      "publishedAt": "2026-12-20T18:28:17+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-pitt.jpg",
-      "source": "CinePOP",
-      "topic": "The Pitt",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "the pitt:Pôster:2026-12-20"
-    },
-    {
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-      "title": "BILHETERIA: ‘VINGADORES: DIA DO JUÍZO FINAL’ QUEBRA ABRINDO RECORDES DE FIM DE SEMANA COM US$ 365 MILHÕES, ‘DUNE 3’ LANÇA PARA US$ 78 MILHÕES",
-      "summary": "\"Avengers: Doomsday\" ganhou a maior estreia na história de bilheteria, ultrapassando o recorde de \"Homem-Aranha: Brand New Day\".",
-      "publishedAt": "2026-12-20T16:38:43+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg?w=1000&h=562&crop=1",
-      "source": "Variety",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "originalTitle": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
-      "translationKey": "05071d0e6536b129ccc86d3346844733fec0b7d6132d41ed085695981a1ecc1f",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-20"
-    },
-    {
-      "url": "https://www.legiaodosherois.com.br/2026/one-piece-film-god-valley-ganha-teaser-e-data-de-estreia-assista.html",
-      "title": "ONE PIECE FILM: GOD VALLEY GANHA TEASER E DATA DE ESTREIA; ASSISTA",
-      "summary": "O teaser traz desenhos novos de Oda",
-      "publishedAt": "2026-12-20T13:40:34+00:00",
-      "imageUrl": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_HjLTy0v5elth.jpg.webp",
-      "source": "Legião dos Heróis",
-      "topic": "One Piece",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "one piece:Estreia:2026-12-20"
-    },
-    {
-      "url": "https://www.omelete.com.br/mangas-animes/one-piece-film-god-valley-novo-teaser-poster-data",
-      "title": "ONE PIECE FILM: GOD VALLEY GANHA NOVO TEASER, PÔSTER E DATA DE LANÇAMENTO",
-      "summary": "Longa adapta o Incidente de God Valley, ocorrido 38 anos antes do início da jornada de Luffy e da Era dos Grandes Piratas",
-      "publishedAt": "2026-12-20T13:10:38+00:00",
-      "imageUrl": "https://cdn.ome.lt/bXfu2BJyujJCYoy11h30of5tYRo=/1200x630/smart/filters:format(webp)/extras/conteudos/5a68f3a51aed0942ba860fc0b0e59b7121de21aeb6a140c5be259dc1d69118be.webp",
-      "source": "Omelete",
-      "topic": "One Piece",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "one piece:Pôster:2026-12-20"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer",
-      "title": "ONE PIECE FILM GOD VALLEY REVELA DATA DE LANÇAMENTO NO JAPÃO",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-20T12:35:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "One Piece",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "one piece:Estreia:2026-12-20|https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer"
     },
     {
       "url": "https://cinepop.com.br/a-margem-do-rio-longa-pernambucano-ganha-novo-trailer-instigante-confira-780446/",
