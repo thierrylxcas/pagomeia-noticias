@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T11:46:38.276114+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-25T17:57:31.294242+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 175,
+      "recent": 183,
       "selected": 14
     },
     {
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -391,6 +393,18 @@
       "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
+      "url": "https://cinepop.com.br/nova-adaptacao-de-harry-potter-chega-em-streaming-no-brasil-confira-o-trailer-780581/",
+      "title": "NOVA ADAPTAÇÃO DE ‘HARRY POTTER’ CHEGA EM STREAMING NO BRASIL; CONFIRA O TRAILER!",
+      "summary": "A série 'Harry Potter', nova adaptação da saga de romances best-seller de J.K.",
+      "publishedAt": "2026-12-25T13:25:15+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/harry-potter-1.webp",
+      "source": "CinePOP",
+      "topic": "Harry Potter",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "harry potter:Trailer:2026-12-25"
+    },
+    {
       "url": "https://ovicio.com.br/a-lenda-de-zelda-traz-o-mesmo-cenario-de-o-senhor-dos-aneis-em-trailer-oficial-confira/",
       "title": "A LENDA DE ZELDA TRAZ O MESMO CENÁRIO DE O SENHOR DOS ANÉIS EM TRAILER OFICIAL; CONFIRA",
       "summary": "Desenvolvido em colaboração entre Sony Pictures e Nintendo, A Lenda de Zelda teve suas filmagens conduzidas na Nova Zelândia",
@@ -509,18 +523,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "zelda:Trailer:2026-12-22|https://pipocamoderna.com.br/2026/12/lenda-zelda-primeiro-trailer/"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/22/filme-live-action-a-lenda-de-zelda-trailer-elenco-ganondorf",
-      "title": "FILME LIVE-ACTION DE A LENDA DE ZELDA GANHA SEU 1º TRAILER E ADIÇÕES AO SEU ELENCO",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-22T15:05:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-22|https://crunchyroll.com/pt-br/news/latest/2026/12/22/filme-live-action-a-lenda-de-zelda-trailer-elenco-ganondorf"
     }
   ],
   "streamingRanking": {
