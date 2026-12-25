@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:38:59.245623+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-25T11:46:38.276114+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
