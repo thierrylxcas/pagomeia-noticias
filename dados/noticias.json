@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-25T22:23:45.788869+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-26T02:27:07.282257+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 193,
-      "selected": 16
+      "recent": 196,
+      "selected": 17
     },
     {
       "source": "CinePOP",
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
@@ -403,6 +405,18 @@
       "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeiro-trailer-com-carminha-e-resto-do-elenco",
+      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRO TRAILER COM CARMINHA E RESTO DO ELENCO",
+      "summary": "Trailer passou durante o intervalo de Quem Ama Cuida",
+      "publishedAt": "2026-12-26T00:38:39+00:00",
+      "imageUrl": "https://cdn.ome.lt/XPOwcDilfG56ffrpnV2h4BzhT50=/1200x630/smart/filters:format(webp)/extras/conteudos/nina-carminha-avenida-brasil-2-p.webp",
+      "source": "Omelete",
+      "topic": "Avenida Brasil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "avenida brasil:Trailer:2026-12-25"
+    },
+    {
       "url": "https://www.omelete.com.br/games/o-senhor-dos-aneis-ganha-trailer-aragorn-legolas-gandalf-fortnite",
       "title": "O SENHOR DOS ANÉIS GANHA TRAILER COM ARAGORN, LEGOLAS E GANDALF NO FORTNITE",
       "summary": "Trailer mostra Legolas, Aragorn e Gandalf",
@@ -521,18 +535,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "zelda:Trailer:2026-12-22"
-    },
-    {
-      "url": "https://cinepop.com.br/fantastico-confira-o-primeiro-trailer-do-live-action-de-a-lenda-de-zelda-780299/",
-      "title": "FANTÁSTICO! CONFIRA O PRIMEIRO TRAILER DO LIVE-ACTION DE ‘A LENDA DE ZELDA’",
-      "summary": "A Sony Pictures divulgou o primeiro trailer da adaptação live-action de 'A Lenda de Zelda' (The Legend of Zelda).",
-      "publishedAt": "2026-12-22T15:57:56+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/a-lenda-de-zelda-live-action.jpg",
-      "source": "CinePOP",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-22|https://cinepop.com.br/fantastico-confira-o-primeiro-trailer-do-live-action-de-a-lenda-de-zelda-780299/"
     }
   ],
   "streamingRanking": {
