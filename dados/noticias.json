@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:27:07.282257+00:00",
+  "updatedAt": "2026-12-26T08:52:59.837950+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 196,
-      "selected": 17
+      "recent": 147,
+      "selected": 13
     },
     {
       "source": "CinePOP",
@@ -47,7 +47,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 4,
+      "recent": 3,
       "selected": 1
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 7,
+      "recent": 5,
       "selected": 2
     },
     {
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 32,
+      "recent": 25,
       "selected": 2
     },
     {
@@ -355,44 +355,6 @@
       "key": "dc:Elenco:2026-12-22"
     },
     {
-      "url": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
-      "title": "A REVISTA CENTRAL DE DISTRIBUIÇÃO ADQUIRE O EXAME DOS AGENTES DE GELO DE EMMA V.F. NO TRIBUNAL NYC, LISTADO COMO “REFRIGERADOR DE ÁGUA”",
-      "summary": "O documentário \"Water Cooler\", dirigido por Emma V.F., foi adquirido pela revista Switchboard.",
-      "publishedAt": "2026-12-21T22:01:46+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/10/WATER-COOLER_Still-1_Credit-Emma-VF.jpg?w=1024",
-      "source": "Deadline",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse",
-      "translationKey": "ca97a96b0548e978c08c9c3d3055f6d13c28ca2f29e123632c9e35745e7e3160",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-21"
-    },
-    {
-      "url": "https://cinepop.com.br/jason-esta-de-volta-confira-as-primeiras-imagens-do-novo-sexta-feira-13-780189/",
-      "title": "JASON ESTÁ DE VOLTA! CONFIRA AS PRIMEIRAS IMAGENS DO NOVO ‘SEXTA-FEIRA 13’",
-      "summary": "O site EW divulgou as primeiras imagens oficiais do novo filme da franquia 'Sexta-Feira 13', intitulado 'Jason'.",
-      "publishedAt": "2026-12-21T16:44:37+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/10/sexta-feira-13.webp",
-      "source": "CinePOP",
-      "topic": "Crystal Lake",
-      "category": "Primeiras imagens",
-      "language": "pt-BR",
-      "key": "crystal lake:Primeiras imagens:2026-12-21"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/jason-primeiras-imagens-13o-filme-sexta-feira-13",
-      "title": "JASON | 13º FILME DE SEXTA-FEIRA 13 GANHA PRIMEIRAS IMAGENS; CONFIRA",
-      "summary": "Saiba quem interpretará o novo Jason Voorhees; ator promete que filme será o mais assustador da franquia",
-      "publishedAt": "2026-12-21T16:09:04+00:00",
-      "imageUrl": "https://cdn.ome.lt/s7Efh1Wj-Kgtm56JSjWWqGXyMso=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-21_131913.png",
-      "source": "Omelete",
-      "topic": "Crystal Lake",
-      "category": "Primeiras imagens",
-      "language": "pt-BR",
-      "key": "crystal lake:Primeiras imagens:2026-12-21|https://www.omelete.com.br/filmes/jason-primeiras-imagens-13o-filme-sexta-feira-13"
-    },
-    {
       "url": "https://cinepop.com.br/a-margem-do-rio-longa-pernambucano-ganha-novo-trailer-instigante-confira-780446/",
       "title": "‘A MARGEM DO RIO’: LONGA PERNAMBUCANO GANHA NOVO TRAILER INSTIGANTE; CONFIRA!",
       "summary": "A Vitrine Filmes divulgou o novo trailer oficial do elogiado longa brasileiro 'A Margem do Rio', dirigido por Matheus Farias e Enock Carvalho.",
@@ -539,9 +501,9 @@
   ],
   "streamingRanking": {
     "format": "platforms-v1",
-    "start": "2026-12-13",
-    "end": "2026-12-19",
-    "collectedAt": "2026-12-19T06:37:38.978547+00:00",
+    "start": "2026-12-20",
+    "end": "2026-12-26",
+    "collectedAt": "2026-12-26T08:52:59.837950+00:00",
     "movies": [
       {
         "id": "netflix",
@@ -550,33 +512,33 @@
         "titles": [
           {
             "rank": 1,
-            "title": "Um Demónio Vestido de Azul",
-            "path": "/br/filme/o-diabo-veste-azul",
-            "imageUrl": "https://images.justwatch.com/poster/301605410/s718/o-diabo-veste-azul.jpg"
+            "title": "Em Nome de Outro",
+            "path": "/br/filme/proxies",
+            "imageUrl": "https://images.justwatch.com/poster/359186134/s718/proxies.jpg"
           },
           {
             "rank": 2,
-            "title": "Jogo de Risco",
-            "path": "/br/filme/aposta-maxima",
-            "imageUrl": "https://images.justwatch.com/poster/259817782/s718/aposta-maxima.jpg"
+            "title": "As Novas Desventuras de Cliff Booth",
+            "path": "/br/filme/the-adventures-of-cliff-booth",
+            "imageUrl": "https://images.justwatch.com/poster/359496983/s718/the-adventures-of-cliff-booth.jpg"
           },
           {
             "rank": 3,
-            "title": "O Primeiro Homem na Lua",
-            "path": "/br/filme/o-primeiro-homem-na-lua",
-            "imageUrl": "https://images.justwatch.com/poster/324813452/s718/o-primeiro-homem-na-lua.jpg"
+            "title": "Ray Gunn",
+            "path": "/br/filme/ray-gunn",
+            "imageUrl": "https://images.justwatch.com/poster/359570089/s718/ray-gunn.jpg"
           },
           {
             "rank": 4,
-            "title": "Grinch",
-            "path": "/br/filme/o-grinch",
-            "imageUrl": "https://images.justwatch.com/poster/256784120/s718/o-grinch.jpg"
+            "title": "O Amor Possível",
+            "path": "/br/filme/possible-love",
+            "imageUrl": "https://images.justwatch.com/poster/356918161/s718/possible-love.jpg"
           },
           {
             "rank": 5,
-            "title": "Em Silêncio",
-            "path": "/br/filme/silenced-2011",
-            "imageUrl": "https://images.justwatch.com/poster/302522786/s718/silenced-2011.jpg"
+            "title": "Give Me Some Sugah",
+            "path": "/br/filme/give-me-some-sugah",
+            "imageUrl": "https://images.justwatch.com/poster/357739483/s718/give-me-some-sugah.jpg"
           }
         ]
       },
@@ -587,33 +549,33 @@
         "titles": [
           {
             "rank": 1,
-            "title": "Obsession: A Felicidade é Relativa",
-            "path": "/br/filme/obsessao-2026",
-            "imageUrl": "https://images.justwatch.com/poster/347336871/s718/obsessao-2026.jpg"
+            "title": "Verity",
+            "path": "/br/filme/verity",
+            "imageUrl": "https://images.justwatch.com/poster/356318811/s718/verity.jpg"
           },
           {
             "rank": 2,
-            "title": "The Hunger Games: Em Chamas",
-            "path": "/br/filme/jogos-vorazes-em-chamas",
-            "imageUrl": "https://images.justwatch.com/poster/304262023/s718/jogos-vorazes-em-chamas.jpg"
+            "title": "O Convite",
+            "path": "/br/filme/the-invite",
+            "imageUrl": "https://images.justwatch.com/poster/348218957/s718/the-invite.jpg"
           },
           {
             "rank": 3,
-            "title": "Akira",
-            "path": "/br/filme/akira",
-            "imageUrl": "https://images.justwatch.com/poster/239922303/s718/akira.jpg"
+            "title": "O Dia da Revelação",
+            "path": "/br/filme/the-dish-2026",
+            "imageUrl": "https://images.justwatch.com/poster/348291783/s718/the-dish-2026.jpg"
           },
           {
             "rank": 4,
-            "title": "Rocky: Um Lutador",
-            "path": "/br/filme/rocky-um-lutador",
-            "imageUrl": "https://images.justwatch.com/poster/357623702/s718/rocky-um-lutador.jpg"
+            "title": "Runner: Corrida Pela Vida",
+            "path": "/br/filme/runner-2026",
+            "imageUrl": "https://images.justwatch.com/poster/359353260/s718/runner-2026.jpg"
           },
           {
             "rank": 5,
-            "title": "Jogo de Risco",
-            "path": "/br/filme/aposta-maxima",
-            "imageUrl": "https://images.justwatch.com/poster/259817782/s718/aposta-maxima.jpg"
+            "title": "Obsession: A Felicidade é Relativa",
+            "path": "/br/filme/obsessao-2026",
+            "imageUrl": "https://images.justwatch.com/poster/347336871/s718/obsessao-2026.jpg"
           }
         ]
       },
@@ -624,33 +586,33 @@
         "titles": [
           {
             "rank": 1,
+            "title": "Resident Evil",
+            "path": "/br/filme/resident-evil-2026",
+            "imageUrl": "https://images.justwatch.com/poster/356518477/s718/resident-evil-2026.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Homem-Aranha: Um Novo Dia",
+            "path": "/br/filme/homem-aranha-4",
+            "imageUrl": "https://images.justwatch.com/poster/347820118/s718/homem-aranha-4.jpg"
+          },
+          {
+            "rank": 3,
             "title": "Dune - Duna",
             "path": "/br/filme/dune",
             "imageUrl": "https://images.justwatch.com/poster/303412080/s718/dune.jpg"
           },
           {
-            "rank": 2,
-            "title": "Blade Runner: Perigo Iminente",
-            "path": "/br/filme/blade-runner-o-cacador-de-androides",
-            "imageUrl": "https://images.justwatch.com/poster/304262174/s718/blade-runner-o-cacador-de-androides.jpg"
-          },
-          {
-            "rank": 3,
-            "title": "Blade Runner 2049",
-            "path": "/br/filme/blade-runner-2049",
-            "imageUrl": "https://images.justwatch.com/poster/8160550/s718/blade-runner-2049.jpg"
-          },
-          {
             "rank": 4,
-            "title": "Na Sombra da Lei",
-            "path": "/br/filme/na-sombra-da-lei",
-            "imageUrl": "https://images.justwatch.com/poster/127437205/s718/na-sombra-da-lei.jpg"
+            "title": "As Pontes de Madison County",
+            "path": "/br/filme/as-pontes-de-madison",
+            "imageUrl": "https://images.justwatch.com/poster/341832445/s718/as-pontes-de-madison.jpg"
           },
           {
             "rank": 5,
-            "title": "O Senhor dos Anéis - A Irmandade do Anel",
-            "path": "/br/filme/o-senhor-dos-aneis-a-sociedade-do-anel",
-            "imageUrl": "https://images.justwatch.com/poster/240435521/s718/o-senhor-dos-aneis-a-sociedade-do-anel.jpg"
+            "title": "Imperdoável",
+            "path": "/br/filme/unforgiven",
+            "imageUrl": "https://images.justwatch.com/poster/321305291/s718/unforgiven.jpg"
           }
         ]
       },
@@ -661,21 +623,21 @@
         "titles": [
           {
             "rank": 1,
-            "title": "O Quarteto Fantástico - Primeiros Passos",
-            "path": "/br/filme/the-fantastic-four",
-            "imageUrl": "https://images.justwatch.com/poster/336194774/s718/the-fantastic-four.jpg"
-          },
-          {
-            "rank": 2,
             "title": "Sozinho em Casa",
             "path": "/br/filme/esqueceram-de-mim",
             "imageUrl": "https://images.justwatch.com/poster/241051944/s718/esqueceram-de-mim.jpg"
           },
           {
+            "rank": 2,
+            "title": "Na Companhia das Estrelas",
+            "path": "/br/filme/the-dog-stars",
+            "imageUrl": "https://images.justwatch.com/poster/356407228/s718/the-dog-stars.jpg"
+          },
+          {
             "rank": 3,
-            "title": "O Senhor dos Anéis - A Irmandade do Anel",
-            "path": "/br/filme/o-senhor-dos-aneis-a-sociedade-do-anel",
-            "imageUrl": "https://images.justwatch.com/poster/240435521/s718/o-senhor-dos-aneis-a-sociedade-do-anel.jpg"
+            "title": "Backrooms - O Labirinto",
+            "path": "/br/filme/backrooms",
+            "imageUrl": "https://images.justwatch.com/poster/345795924/s718/backrooms.jpg"
           },
           {
             "rank": 4,
@@ -685,9 +647,46 @@
           },
           {
             "rank": 5,
-            "title": "Vingadores: Endgame",
-            "path": "/br/filme/vingadores-endgame",
-            "imageUrl": "https://images.justwatch.com/poster/347612911/s718/vingadores-endgame.jpg"
+            "title": "Assalto ao Arranha-Céus",
+            "path": "/br/filme/duro-de-matar",
+            "imageUrl": "https://images.justwatch.com/poster/303384842/s718/duro-de-matar.jpg"
+          }
+        ]
+      },
+      {
+        "id": "apple",
+        "name": "Apple TV",
+        "iconUrl": "https://images.justwatch.com/icon/357333613/s100/appletvplus.jpg",
+        "titles": [
+          {
+            "rank": 1,
+            "title": "O Pequeno Guerreiro",
+            "path": "/br/filme/coracao-de-guerreiro-2026",
+            "imageUrl": "https://images.justwatch.com/poster/358547448/s718/coracao-de-guerreiro-2026.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Tenzing",
+            "path": "/br/filme/tenzing",
+            "imageUrl": "https://images.justwatch.com/poster/357262133/s718/tenzing.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "Relatório Minoritário",
+            "path": "/br/filme/relatorio-minoritario",
+            "imageUrl": "https://images.justwatch.com/poster/303409298/s718/relatorio-minoritario.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Mayday",
+            "path": "/br/filme/mayday-2026",
+            "imageUrl": "https://images.justwatch.com/poster/347434490/s718/mayday-2026.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Feliz Natal, Charlie Brown",
+            "path": "/br/filme/o-natal-de-charlie-brown",
+            "imageUrl": "https://images.justwatch.com/poster/10932767/s718/o-natal-de-charlie-brown.jpg"
           }
         ]
       },
@@ -698,33 +697,70 @@
         "titles": [
           {
             "rank": 1,
-            "title": "Jogo de Risco",
-            "path": "/br/filme/aposta-maxima",
-            "imageUrl": "https://images.justwatch.com/poster/259817782/s718/aposta-maxima.jpg"
+            "title": "Babilônia",
+            "path": "/br/filme/babylon-2022",
+            "imageUrl": "https://images.justwatch.com/poster/302600856/s718/babylon-2022.jpg"
           },
           {
             "rank": 2,
-            "title": "O Padrinho",
-            "path": "/br/filme/o-poderoso-chefao",
-            "imageUrl": "https://images.justwatch.com/poster/309947338/s718/o-poderoso-chefao.jpg"
+            "title": "Bárbaro",
+            "path": "/br/filme/barbarian",
+            "imageUrl": "https://images.justwatch.com/poster/301118641/s718/barbarian.jpg"
           },
           {
             "rank": 3,
-            "title": "A Queda de Wall Street",
-            "path": "/br/filme/a-queda-de-wall-street",
-            "imageUrl": "https://images.justwatch.com/poster/354342088/s718/a-queda-de-wall-street.jpg"
+            "title": "Exit 8",
+            "path": "/br/filme/the-exit-8",
+            "imageUrl": "https://images.justwatch.com/poster/350347554/s718/the-exit-8.jpg"
           },
           {
             "rank": 4,
-            "title": "Clube de Combate",
-            "path": "/br/filme/clube-da-luta",
-            "imageUrl": "https://images.justwatch.com/poster/303407590/s718/clube-da-luta.jpg"
+            "title": "Todo Mundo em Pânico",
+            "path": "/br/filme/todo-mundo-em-panico-2026",
+            "imageUrl": "https://images.justwatch.com/poster/354125859/s718/todo-mundo-em-panico-2026.jpg"
           },
           {
             "rank": 5,
-            "title": "Tempestade Tropical",
-            "path": "/br/filme/tropic-thunder",
-            "imageUrl": "https://images.justwatch.com/poster/177696429/s718/tropic-thunder.jpg"
+            "title": "Jogo de Risco",
+            "path": "/br/filme/aposta-maxima",
+            "imageUrl": "https://images.justwatch.com/poster/259817782/s718/aposta-maxima.jpg"
+          }
+        ]
+      },
+      {
+        "id": "globoplay",
+        "name": "Globoplay",
+        "iconUrl": "https://images.justwatch.com/icon/270278212/s100/globoplay.jpg",
+        "titles": [
+          {
+            "rank": 1,
+            "title": "The Chosen: Os Três Reis",
+            "path": "/br/filme/the-chosen-the-three-kings",
+            "imageUrl": "https://images.justwatch.com/poster/359616884/s718/the-chosen-the-three-kings.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Uma Natureza Violenta",
+            "path": "/br/filme/in-a-violent-nature",
+            "imageUrl": "https://images.justwatch.com/poster/323923296/s718/in-a-violent-nature.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "The Dead Don't Hurt - Até ao Fim do Mundo",
+            "path": "/br/filme/the-dead-dont-hurt",
+            "imageUrl": "https://images.justwatch.com/poster/323234510/s718/the-dead-dont-hurt.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Ainda Estou Aqui",
+            "path": "/br/filme/ainda-estou-aqui",
+            "imageUrl": "https://images.justwatch.com/poster/354218521/s718/ainda-estou-aqui.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Crepúsculo",
+            "path": "/br/filme/a-saga-crepusculo-crepusculo",
+            "imageUrl": "https://images.justwatch.com/poster/245448978/s718/a-saga-crepusculo-crepusculo.jpg"
           }
         ]
       }
@@ -737,33 +773,33 @@
         "titles": [
           {
             "rank": 1,
+            "title": "Hide and See!",
+            "path": "/br/serie/hide-and-see",
+            "imageUrl": "https://images.justwatch.com/poster/358249606/s718/hide-and-see.jpg"
+          },
+          {
+            "rank": 2,
             "title": "Rauls",
             "path": "/br/serie/rauls",
             "imageUrl": "https://images.justwatch.com/poster/358080819/s718/rauls.jpg"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "title": "O Corpo",
             "path": "/br/serie/the-body-2026",
             "imageUrl": "https://images.justwatch.com/poster/348311748/s718/the-body-2026.jpg"
           },
           {
-            "rank": 3,
+            "rank": 4,
             "title": "Percy Jackson",
             "path": "/br/serie/percy-jackson-and-the-olympians",
             "imageUrl": "https://images.justwatch.com/poster/340387890/s718/percy-jackson-and-the-olympians.jpg"
           },
           {
-            "rank": 4,
-            "title": "O Assassinato de JonBenét Ramsey",
-            "path": "/br/serie/o-assassinato-de-jonbenet-ramsey",
-            "imageUrl": "https://images.justwatch.com/poster/359247135/s718/o-assassinato-de-jonbenet-ramsey.jpg"
-          },
-          {
             "rank": 5,
-            "title": "The Chosen - Os Escolhidos",
-            "path": "/br/serie/the-chosen-0",
-            "imageUrl": "https://images.justwatch.com/poster/332256278/s718/the-chosen-0.jpg"
+            "title": "O Mentalista",
+            "path": "/br/serie/o-mentalista",
+            "imageUrl": "https://images.justwatch.com/poster/320894402/s718/o-mentalista.jpg"
           }
         ]
       },
@@ -774,27 +810,27 @@
         "titles": [
           {
             "rank": 1,
-            "title": "Maxton Hall - O Mundo Entre Nós",
-            "path": "/br/serie/maxton-hall-the-world-between-us",
-            "imageUrl": "https://images.justwatch.com/poster/320121482/s718/maxton-hall-the-world-between-us.jpg"
-          },
-          {
-            "rank": 2,
             "title": "Blade Runner 2099",
             "path": "/br/serie/blade-runner-2099",
             "imageUrl": "https://images.justwatch.com/poster/347616853/s718/blade-runner-2099.jpg"
           },
           {
+            "rank": 2,
+            "title": "O Conde de Monte Cristo",
+            "path": "/br/serie/o-conde-de-monte-cristo",
+            "imageUrl": "https://images.justwatch.com/poster/323302072/s718/o-conde-de-monte-cristo.jpg"
+          },
+          {
             "rank": 3,
-            "title": "O Senhor dos Anéis: Os Anéis do Poder",
-            "path": "/br/serie/the-lord-of-the-rings-2022",
-            "imageUrl": "https://images.justwatch.com/poster/356559018/s718/the-lord-of-the-rings-2022.jpg"
+            "title": "Maxton Hall - O Mundo Entre Nós",
+            "path": "/br/serie/maxton-hall-the-world-between-us",
+            "imageUrl": "https://images.justwatch.com/poster/320121482/s718/maxton-hall-the-world-between-us.jpg"
           },
           {
             "rank": 4,
-            "title": "The Chosen - Os Escolhidos",
-            "path": "/br/serie/the-chosen-0",
-            "imageUrl": "https://images.justwatch.com/poster/332256278/s718/the-chosen-0.jpg"
+            "title": "O Senhor dos Anéis: Os Anéis do Poder",
+            "path": "/br/serie/the-lord-of-the-rings-2022",
+            "imageUrl": "https://images.justwatch.com/poster/356559018/s718/the-lord-of-the-rings-2022.jpg"
           },
           {
             "rank": 5,
@@ -811,33 +847,33 @@
         "titles": [
           {
             "rank": 1,
+            "title": "Harry Potter e a Pedra Filosofal",
+            "path": "/br/serie/untitled-harry-potter-series",
+            "imageUrl": "https://images.justwatch.com/poster/305443454/s718/untitled-harry-potter-series.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "A Idade Dourada",
+            "path": "/br/serie/the-gilded-age",
+            "imageUrl": "https://images.justwatch.com/poster/260552282/s718/the-gilded-age.jpg"
+          },
+          {
+            "rank": 3,
             "title": "O Mentalista",
             "path": "/br/serie/o-mentalista",
             "imageUrl": "https://images.justwatch.com/poster/320894402/s718/o-mentalista.jpg"
           },
           {
-            "rank": 2,
-            "title": "A noite de",
-            "path": "/br/serie/the-night-of",
-            "imageUrl": "https://images.justwatch.com/poster/308655022/s718/the-night-of.jpg"
-          },
-          {
-            "rank": 3,
+            "rank": 4,
             "title": "Tip Toe",
             "path": "/br/serie/tip-toe",
             "imageUrl": "https://images.justwatch.com/poster/356264370/s718/tip-toe.jpg"
           },
           {
-            "rank": 4,
-            "title": "Cidade de Deus: A Luta Não Para",
-            "path": "/br/serie/cidade-de-deus-a-serie",
-            "imageUrl": "https://images.justwatch.com/poster/319883381/s718/cidade-de-deus-a-serie.jpg"
-          },
-          {
             "rank": 5,
-            "title": "C.B. Strike",
-            "path": "/br/serie/strike",
-            "imageUrl": "https://images.justwatch.com/poster/342846578/s718/strike.jpg"
+            "title": "Diários de uma Apotecária",
+            "path": "/br/serie/diarios-de-uma-apotecaria",
+            "imageUrl": "https://images.justwatch.com/poster/353462385/s718/diarios-de-uma-apotecaria.jpg"
           }
         ]
       },
@@ -848,9 +884,9 @@
         "titles": [
           {
             "rank": 1,
-            "title": "Percy Jackson",
-            "path": "/br/serie/percy-jackson-and-the-olympians",
-            "imageUrl": "https://images.justwatch.com/poster/340387890/s718/percy-jackson-and-the-olympians.jpg"
+            "title": "VisionQuest",
+            "path": "/br/serie/visionquest",
+            "imageUrl": "https://images.justwatch.com/poster/348281318/s718/visionquest.jpg"
           },
           {
             "rank": 2,
@@ -860,9 +896,9 @@
           },
           {
             "rank": 3,
-            "title": "VisionQuest",
-            "path": "/br/serie/visionquest",
-            "imageUrl": "https://images.justwatch.com/poster/348281318/s718/visionquest.jpg"
+            "title": "Percy Jackson",
+            "path": "/br/serie/percy-jackson-and-the-olympians",
+            "imageUrl": "https://images.justwatch.com/poster/340387890/s718/percy-jackson-and-the-olympians.jpg"
           },
           {
             "rank": 4,
@@ -872,9 +908,9 @@
           },
           {
             "rank": 5,
-            "title": "Loki",
-            "path": "/br/serie/loki",
-            "imageUrl": "https://images.justwatch.com/poster/243417260/s718/loki.jpg"
+            "title": "Dragon Ball Super: Beerus",
+            "path": "/br/serie/dragon-ball-super-beerus",
+            "imageUrl": "https://images.justwatch.com/poster/354620109/s718/dragon-ball-super-beerus.jpg"
           }
         ]
       },
@@ -903,15 +939,15 @@
           },
           {
             "rank": 4,
-            "title": "Silo",
-            "path": "/br/serie/silo",
-            "imageUrl": "https://images.justwatch.com/poster/348411463/s718/silo.jpg"
-          },
-          {
-            "rank": 5,
             "title": "Slow Horses",
             "path": "/br/serie/slow-horses",
             "imageUrl": "https://images.justwatch.com/poster/354752348/s718/slow-horses.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Silo",
+            "path": "/br/serie/silo",
+            "imageUrl": "https://images.justwatch.com/poster/348411463/s718/silo.jpg"
           }
         ]
       },
@@ -928,9 +964,9 @@
           },
           {
             "rank": 2,
-            "title": "Terra de Bandidos",
-            "path": "/br/serie/terra-da-mafia",
-            "imageUrl": "https://images.justwatch.com/poster/355145290/s718/terra-da-mafia.jpg"
+            "title": "Frisco King",
+            "path": "/br/serie/frisco-king",
+            "imageUrl": "https://images.justwatch.com/poster/356301718/s718/frisco-king.jpg"
           },
           {
             "rank": 3,
@@ -940,15 +976,15 @@
           },
           {
             "rank": 4,
-            "title": "Sheriff Country",
-            "path": "/br/serie/sheriff-country",
-            "imageUrl": "https://images.justwatch.com/poster/336775625/s718/sheriff-country.jpg"
+            "title": "Terra de Bandidos",
+            "path": "/br/serie/terra-da-mafia",
+            "imageUrl": "https://images.justwatch.com/poster/355145290/s718/terra-da-mafia.jpg"
           },
           {
             "rank": 5,
-            "title": "Yellowjackets",
-            "path": "/br/serie/yellowjackets",
-            "imageUrl": "https://images.justwatch.com/poster/326089463/s718/yellowjackets.jpg"
+            "title": "Dexter",
+            "path": "/br/serie/dexter",
+            "imageUrl": "https://images.justwatch.com/poster/194362582/s718/dexter.jpg"
           }
         ]
       },
@@ -965,27 +1001,27 @@
           },
           {
             "rank": 2,
-            "title": "From - A Origem do Mal",
-            "path": "/br/serie/from",
-            "imageUrl": "https://images.justwatch.com/poster/344518661/s718/from.jpg"
-          },
-          {
-            "rank": 3,
             "title": "Pablo & Luisão",
             "path": "/br/serie/pablo-and-luisao",
             "imageUrl": "https://images.justwatch.com/poster/332476443/s718/pablo-and-luisao.jpg"
           },
           {
+            "rank": 3,
+            "title": "From - A Origem do Mal",
+            "path": "/br/serie/from",
+            "imageUrl": "https://images.justwatch.com/poster/344518661/s718/from.jpg"
+          },
+          {
             "rank": 4,
-            "title": "O Novato",
-            "path": "/br/serie/the-rookie",
-            "imageUrl": "https://images.justwatch.com/poster/347285049/s718/the-rookie.jpg"
+            "title": "Lei & Ordem: Unidade Especial",
+            "path": "/br/serie/law-and-order-special-victims-unit",
+            "imageUrl": "https://images.justwatch.com/poster/261792206/s718/law-and-order-special-victims-unit.jpg"
           },
           {
             "rank": 5,
-            "title": "Chicago Fire",
-            "path": "/br/serie/chicago-fire",
-            "imageUrl": "https://images.justwatch.com/poster/261883441/s718/chicago-fire.jpg"
+            "title": "Jujutsu Kaisen",
+            "path": "/br/serie/jujutsu-kaisen",
+            "imageUrl": "https://images.justwatch.com/poster/335665389/s718/jujutsu-kaisen.jpg"
           }
         ]
       }
