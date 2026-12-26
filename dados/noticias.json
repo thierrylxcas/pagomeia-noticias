@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:59.837950+00:00",
+  "updatedAt": "2026-12-26T15:23:02.519805+00:00",
   "availableSources": 15,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 147,
+      "recent": 150,
       "selected": 13
     },
     {
@@ -70,14 +70,14 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Série Maníacos",
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 5,
+      "recent": 6,
       "selected": 2
     },
     {
@@ -85,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 25,
+      "recent": 26,
       "selected": 2
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "read": 40,
       "recent": 40,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Combo Infinito",
@@ -185,9 +185,9 @@
     {
       "url": "https://cinepop.com.br/hudson-williams-e-connor-storrie-retornam-na-imagem-da-2a-temporada-de-rivalidade-ardente-confira-780536/",
       "title": "HUDSON WILLIAMS E CONNOR STORRIE RETORNAM NA IMAGEM DA 2ª TEMPORADA DE ‘RIVALIDADE ARDENTE’; CONFIRA!",
-      "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de 'Rivalidade Ardente' (Heated Rivalry).",
+      "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de ‘Rivalidade Ardente‘ (Heated Rivalry).",
       "publishedAt": "2026-12-23T20:31:13+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/12/Heated-Rivalry-1.jpg",
+      "imageUrl": "",
       "source": "CinePOP",
       "topic": "Heated Rivalry",
       "category": "Primeiras imagens",
@@ -367,6 +367,18 @@
       "key": "cinema brasileiro:Trailer:2026-12-23"
     },
     {
+      "url": "https://pipocamoderna.com.br/2026/12/avenida-brasil-2-trailer-carminha/",
+      "title": "TRAILER DE AVENIDA BRASIL 2 QUESTIONA REDENÇÃO DE CARMINHA",
+      "summary": "Entretenimento e cultura pop: cobertura diária de filmes, séries, música, realities, TV e celebridades.",
+      "publishedAt": "2026-12-26T14:43:27+00:00",
+      "imageUrl": "https://pipocamoderna.com.br/wp-content/uploads/2026/12/Avenida-Brasil-2-Carminha-Adriana-Esteves.jpg",
+      "source": "Pipoca Moderna",
+      "topic": "Avenida Brasil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "avenida brasil:Trailer:2026-12-26"
+    },
+    {
       "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeiro-trailer-com-carminha-e-resto-do-elenco",
       "title": "AVENIDA BRASIL 2 GANHA PRIMEIRO TRAILER COM CARMINHA E RESTO DO ELENCO",
       "summary": "Trailer passou durante o intervalo de Quem Ama Cuida",
@@ -393,9 +405,9 @@
     {
       "url": "https://cinepop.com.br/nova-adaptacao-de-harry-potter-chega-em-streaming-no-brasil-confira-o-trailer-780581/",
       "title": "NOVA ADAPTAÇÃO DE ‘HARRY POTTER’ CHEGA EM STREAMING NO BRASIL; CONFIRA O TRAILER!",
-      "summary": "A série 'Harry Potter', nova adaptação da saga de romances best-seller de J.K.",
+      "summary": "A série ‘Harry Potter‘, nova adaptação da saga de romances best-seller de J.K.",
       "publishedAt": "2026-12-25T13:25:15+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/harry-potter-1.webp",
+      "imageUrl": "",
       "source": "CinePOP",
       "topic": "Harry Potter",
       "category": "Trailer",
@@ -441,9 +453,9 @@
     {
       "url": "https://cinepop.com.br/um-novo-plantao-comeca-no-trailer-dublado-3a-temporada-de-the-pitt-confira-780465/",
       "title": "UM NOVO PLANTÃO COMEÇA NO TRAILER DUBLADO 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
-      "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
+      "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de ‘The Pitt’, aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle (‘E.R.’).",
       "publishedAt": "2026-12-23T14:09:56+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-pitt.jpg",
+      "imageUrl": "",
       "source": "CinePOP",
       "topic": "The Pitt",
       "category": "Trailer",
@@ -485,18 +497,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "pokemon:Trailer:2026-12-22"
-    },
-    {
-      "url": "https://www.gamevicio.com/noticias/2026/12/zelda-live-action-filme-direct-primeiras-imagens/",
-      "title": "NINTENDO REVELA O PRIMEIRO TRAILER DO FILME DE THE LEGEND OF ZELDA",
-      "summary": "A Nintendo exibiu as primeiras imagens do filme live-action de The Legend of Zelda em um Direct dedicado ao projeto.",
-      "publishedAt": "2026-12-22T19:27:49+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/12/zelda-live-action-filme-direct-primeiras-imagens.webp",
-      "source": "GameVicio",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-22"
     }
   ],
   "streamingRanking": {
