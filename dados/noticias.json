@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T15:23:02.519805+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-26T19:29:57.983985+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 150,
+      "recent": 157,
       "selected": 13
     },
     {
@@ -21,10 +21,8 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -85,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 26,
+      "recent": 27,
       "selected": 2
     },
     {
@@ -185,9 +183,9 @@
     {
       "url": "https://cinepop.com.br/hudson-williams-e-connor-storrie-retornam-na-imagem-da-2a-temporada-de-rivalidade-ardente-confira-780536/",
       "title": "HUDSON WILLIAMS E CONNOR STORRIE RETORNAM NA IMAGEM DA 2ª TEMPORADA DE ‘RIVALIDADE ARDENTE’; CONFIRA!",
-      "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de ‘Rivalidade Ardente‘ (Heated Rivalry).",
+      "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de 'Rivalidade Ardente' (Heated Rivalry).",
       "publishedAt": "2026-12-23T20:31:13+00:00",
-      "imageUrl": "",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/12/Heated-Rivalry-1.jpg",
       "source": "CinePOP",
       "topic": "Heated Rivalry",
       "category": "Primeiras imagens",
@@ -405,9 +403,9 @@
     {
       "url": "https://cinepop.com.br/nova-adaptacao-de-harry-potter-chega-em-streaming-no-brasil-confira-o-trailer-780581/",
       "title": "NOVA ADAPTAÇÃO DE ‘HARRY POTTER’ CHEGA EM STREAMING NO BRASIL; CONFIRA O TRAILER!",
-      "summary": "A série ‘Harry Potter‘, nova adaptação da saga de romances best-seller de J.K.",
+      "summary": "A série 'Harry Potter', nova adaptação da saga de romances best-seller de J.K.",
       "publishedAt": "2026-12-25T13:25:15+00:00",
-      "imageUrl": "",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/harry-potter-1.webp",
       "source": "CinePOP",
       "topic": "Harry Potter",
       "category": "Trailer",
@@ -453,9 +451,9 @@
     {
       "url": "https://cinepop.com.br/um-novo-plantao-comeca-no-trailer-dublado-3a-temporada-de-the-pitt-confira-780465/",
       "title": "UM NOVO PLANTÃO COMEÇA NO TRAILER DUBLADO 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
-      "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de ‘The Pitt’, aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle (‘E.R.’).",
+      "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
       "publishedAt": "2026-12-23T14:09:56+00:00",
-      "imageUrl": "",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-pitt.jpg",
       "source": "CinePOP",
       "topic": "The Pitt",
       "category": "Trailer",
