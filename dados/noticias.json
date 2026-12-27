@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T15:40:33.852196+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-27T19:59:47.965499+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 120,
+      "recent": 127,
       "selected": 8
     },
     {
@@ -21,17 +21,15 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 0,
+      "recent": 1,
       "selected": 0
     },
     {
@@ -93,7 +91,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 35,
+      "recent": 36,
       "selected": 0
     },
     {
@@ -249,10 +247,10 @@
       "publishedAt": "2026-12-26T20:21:57+00:00",
       "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261226-jenna-ortega-s-wednesday-in-wednesday-season-2.webp",
       "source": "O Vício",
-      "topic": "Wandinha",
+      "topic": "One Piece",
       "category": "Primeiras cenas",
       "language": "pt-BR",
-      "key": "wandinha:Primeiras cenas:2026-12-26"
+      "key": "one piece:Primeiras cenas:2026-12-26"
     },
     {
       "url": "https://pipocamoderna.com.br/2026/12/avenida-brasil-2-trailer-carminha/",
