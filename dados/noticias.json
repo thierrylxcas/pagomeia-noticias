@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:09:55.210908+00:00",
+  "updatedAt": "2026-12-27T08:43:55.640354+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 162,
-      "selected": 13
+      "recent": 114,
+      "selected": 8
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -29,8 +29,8 @@
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 3,
-      "selected": 1
+      "recent": 0,
+      "selected": 0
     },
     {
       "source": "Legião dos Heróis",
@@ -45,8 +45,8 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 3,
-      "selected": 1
+      "recent": 0,
+      "selected": 0
     },
     {
       "source": "GameVicio",
@@ -75,23 +75,23 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 6,
-      "selected": 2
+      "recent": 5,
+      "selected": 1
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 27,
-      "selected": 2
+      "recent": 19,
+      "selected": 1
     },
     {
       "source": "Adrenaline",
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 40,
+      "recent": 34,
       "selected": 0
     },
     {
@@ -229,130 +229,6 @@
       "key": "homem-aranha:Bilheteria:2026-12-23"
     },
     {
-      "url": "https://www.gamevicio.com/noticias/2026/12/star-wars-kotor-remake-game-pass/",
-      "title": "CEO DA SABER CONFIRMA QUE STAR WARS: KOTOR REMAKE NÃO ESTREIARÁ NO GAME PASS",
-      "summary": "Matt Karch, CEO da Saber Interactive, descarta a estreia de Star Wars: Knights of the Old Republic Remake no Xbox Game Pass após vazamento de…",
-      "publishedAt": "2026-12-22T22:45:08+00:00",
-      "imageUrl": "https://www.gamevicio.com/wp-content/uploads/2026/11/bioware-crunch-kotor-jornadas-12-horas.jpg",
-      "source": "GameVicio",
-      "topic": "Star Wars",
-      "category": "Anúncio",
-      "language": "pt-BR",
-      "key": "star wars:Anúncio:2026-12-22"
-    },
-    {
-      "url": "https://cafecomnerd.com.br/a-lenda-de-zelda-nos-cinemas-quem-nunca-jogou-vai-se-perder-na-historia/",
-      "title": "A LENDA DE ZELDA NOS CINEMAS: QUEM NUNCA JOGOU VAI SE PERDER NA HISTÓRIA?",
-      "summary": "Quem nunca jogou Zelda vai entender o filme de 2027?",
-      "publishedAt": "2026-12-22T20:48:29+00:00",
-      "imageUrl": "https://cafecomnerd.com.br/wp-content/uploads/2026/12/A-Lenda-de-Zelda-filme-Sony-Pictures.webp",
-      "source": "Café com Nerd",
-      "topic": "Zelda",
-      "category": "Estreia",
-      "language": "pt-BR",
-      "key": "zelda:Estreia:2026-12-22"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-chris-hemsworth-destino-thor-filme",
-      "title": "VINGADORES: DOUTOR DESTINO | CHRIS HEMSWORTH SE MANIFESTA APÓS DESTINO DE THOR NO FILME",
-      "summary": "Novo filme do Marvel Studiso está em cartaz nos cinemas",
-      "publishedAt": "2026-12-22T19:01:50+00:00",
-      "imageUrl": "https://cdn.ome.lt/H-esIQ6Z_Fq4RTo6ztuEY4dDpEA=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-22_154611.png",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "vingadores:Pôster:2026-12-22"
-    },
-    {
-      "url": "https://deadline.com/2026/12/listen-documentary-interview-taliesin-black-brown-hank-lentfer-1237256214/",
-      "title": "EM OSCAR-SHORTLIST ‘OUÇA,’ UM GRAVADOR DE SOM CAPTURA A BELEZA SURPREENDENTE DA NATUREZA",
-      "summary": "O documentário \"Listen\", dirigido por Taliesin Black-Brown, explora o trabalho do gravador Hank Lentfer na natureza do Alasca.",
-      "publishedAt": "2026-12-22T18:17:53+00:00",
-      "imageUrl": "https://deadline.com/wp-content/uploads/2026/11/Listen-New-York-Times-Op-Docs.png?w=1024",
-      "source": "Deadline",
-      "topic": "Oscar",
-      "category": "Premiação",
-      "originalTitle": "In Oscar-Shortlisted ‘Listen,’ A Sound Recordist Captures The Astonishing Beauty Of Nature",
-      "translationKey": "8a4543fae2393d3ffcb7583f7b68c0d8b571f0805338d214c3b7d3c3af5f4dee",
-      "language": "pt-BR",
-      "key": "oscar:Premiação:2026-12-22"
-    },
-    {
-      "url": "https://cinepop.com.br/rauls-serie-nacional-da-netflix-sobre-golpes-virtuais-e-renovada-para-a-2a-temporada-780332/",
-      "title": "‘RAULS’: SÉRIE NACIONAL DA NETFLIX SOBRE GOLPES VIRTUAIS É RENOVADA PARA A 2ª TEMPORADA!",
-      "summary": "A Netflix revelou, através das redes sociais, que a série nacional 'RAULS', que fala sobre golpes virtuais, foi oficialmente renovada para a 2ª temporada.",
-      "publishedAt": "2026-12-22T17:09:20+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/11/Rauls_n_S1_E5_00_41_21_09-R.jpg",
-      "source": "CinePOP",
-      "topic": "Cinema brasileiro",
-      "category": "Renovação",
-      "language": "pt-BR",
-      "key": "cinema brasileiro:Renovação:2026-12-22"
-    },
-    {
-      "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-avengers-doomsday-records-dune-part-three-1236982783/",
-      "title": "‘AVENGERS: DOOMSDAY’ QUEBRA U.K., RECORDES DE BILHETERIA IRLANDA COMO ‘DUNE: PARTE TRÊS’ ATINGE A FRANQUIA ALTA",
-      "summary": "'Avengers: Doomsday' define recordes de bilheteria do Reino Unido e da Irlanda enquanto 'Dune: Part Three' atinge uma franquia alta.",
-      "publishedAt": "2026-12-22T16:44:57+00:00",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD058_0c7788.jpg?w=1000&h=563&crop=1",
-      "source": "Variety",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "originalTitle": "‘Avengers: Doomsday’ Shatters U.K., Ireland Box Office Records as ‘Dune: Part Three’ Hits Franchise High",
-      "translationKey": "1a9d8a8d8b4a6c08ab8b223c00dee0a8e922f950d0a1e9e4674c7181e874aba8",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-22"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-bate-us-1-bilhao-e-quebra-novo-recorde-de-bilheteria",
-      "title": "VINGADORES: DOUTOR DESTINO BATE US$ 1 BILHÃO E QUEBRA NOVO RECORDE DE BILHETERIA",
-      "summary": "Filme estreou na última quinta-feira (17)",
-      "publishedAt": "2026-12-22T16:33:07+00:00",
-      "imageUrl": "https://cdn.ome.lt/E85jGVQop_bUTlq4bd1mGLhiRzM=/1200x630/smart/filters:format(webp)/extras/conteudos/avengers-doomsday-heroes-assemble-8n.jpg",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-22|https://www.omelete.com.br/filmes/vingadores-doutor-destino-bate-us-1-bilhao-e-quebra-novo-recorde-de-bilheteria"
-    },
-    {
-      "url": "https://seriemaniacos.tv/rauls-netflix-renova-serie-nacional-para-a-segunda-temporada/",
-      "title": "‘RAULS’: NETFLIX RENOVA SÉRIE NACIONAL PARA A SEGUNDA TEMPORADA",
-      "summary": "A Netflix confirmou hoje que Rauls está renovada para a segunda temporada.",
-      "publishedAt": "2026-12-22T16:07:14+00:00",
-      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/sdfasf-1.jpg",
-      "source": "Série Maníacos",
-      "topic": "Cinema brasileiro",
-      "category": "Renovação",
-      "language": "pt-BR",
-      "key": "cinema brasileiro:Renovação:2026-12-22|https://seriemaniacos.tv/rauls-netflix-renova-serie-nacional-para-a-segunda-temporada/"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/the-legend-of-zelda-filme-live-action-ganha-poster-com-visual-completo-de-link-confira",
-      "title": "THE LEGEND OF ZELDA | FILME LIVE-ACTION GANHA PÔSTER COM VISUAL COMPLETO DE LINK; CONFIRA",
-      "summary": "Produção chega aos cinemas em abril",
-      "publishedAt": "2026-12-22T14:18:49+00:00",
-      "imageUrl": "https://cdn.ome.lt/DWXBue_OOQR3jx4IkuEjj4-wUTE=/1200x630/smart/filters:format(webp)/extras/conteudos/zelda_BrGaC5o.jpg",
-      "source": "Omelete",
-      "topic": "Zelda",
-      "category": "Pôster",
-      "language": "pt-BR",
-      "key": "zelda:Pôster:2026-12-22"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/homem-do-amanha-david-corenswet-rivalidade-superman-lex-luthor",
-      "title": "HOMEM DO AMANHÃ | DAVID CORENSWET REVELA QUE FILME VAI APROFUNDAR RIVALIDADE ENTRE SUPERMAN E LEX LUTHOR",
-      "summary": "Ator também elogiou a decisão de James Gunn de trazer Lex Luthor de volta como personagem central da sequência",
-      "publishedAt": "2026-12-22T13:46:19+00:00",
-      "imageUrl": "https://cdn.ome.lt/alFTFKFIjC16YT_pbMHd3nztIHw=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-22T104618.764.webp",
-      "source": "Omelete",
-      "topic": "DC",
-      "category": "Elenco",
-      "language": "pt-BR",
-      "key": "dc:Elenco:2026-12-22"
-    },
-    {
       "url": "https://cinepop.com.br/a-margem-do-rio-longa-pernambucano-ganha-novo-trailer-instigante-confira-780446/",
       "title": "‘A MARGEM DO RIO’: LONGA PERNAMBUCANO GANHA NOVO TRAILER INSTIGANTE; CONFIRA!",
       "summary": "A Vitrine Filmes divulgou o novo trailer oficial do elogiado longa brasileiro 'A Margem do Rio', dirigido por Matheus Farias e Enock Carvalho.",
@@ -471,30 +347,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "zelda:Trailer:2026-12-23|https://seriemaniacos.tv/a-lenda-de-zelda-sony-pictures-divulga-trailer-oficial-do-longa-live-action/"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/harry-potter-serie-documental-sobre-nova-adaptacao-ganha-trailer-e-data-veja",
-      "title": "HARRY POTTER | SÉRIE DOCUMENTAL SOBRE NOVA ADAPTAÇÃO GANHA TRAILER E DATA; VEJA",
-      "summary": "Série documental contará os bastidores da nova adaptação",
-      "publishedAt": "2026-12-22T21:02:00+00:00",
-      "imageUrl": "https://cdn.ome.lt/QfnPEDisRUhHRNoV4HhaE00Wsd4=/1200x630/smart/filters:format(webp)/extras/conteudos/Harry-Potter-Hermione-Granger-e.webp",
-      "source": "Omelete",
-      "topic": "Harry Potter",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "harry potter:Trailer:2026-12-22"
-    },
-    {
-      "url": "https://www.omelete.com.br/mangas-animes/pokemon-horizontes-ganha-novo-trailer-preparando-retorno-2027",
-      "title": "POKÉMON: HORIZONTES GANHA NOVO TRAILER PREPARANDO RETORNO EM 2027; ASSISTA",
-      "summary": "Anime entra no maior hiato de sua história, de nove meses, e volta em outubro de 2027",
-      "publishedAt": "2026-12-22T20:28:10+00:00",
-      "imageUrl": "https://cdn.ome.lt/ZiYpPXns1NZO7yE_y4am_uuuVaA=/1200x630/smart/filters:format(webp)/extras/conteudos/HZ0IxG3bkAAdNff.webp",
-      "source": "Omelete",
-      "topic": "Pokémon",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "pokemon:Trailer:2026-12-22"
     }
   ],
   "streamingRanking": {
