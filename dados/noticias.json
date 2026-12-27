@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:59:47.965499+00:00",
+  "updatedAt": "2026-12-27T23:32:04.528665+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 127,
+      "recent": 132,
       "selected": 8
     },
     {
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
@@ -45,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 0,
+      "recent": 1,
       "selected": 0
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 19,
+      "recent": 24,
       "selected": 1
     },
     {
@@ -239,6 +239,18 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "cinema brasileiro:Trailer:2026-12-23"
+    },
+    {
+      "url": "https://cinepop.com.br/3a-temporada-de-wandinha-e-confirmada-para-2027-confira-as-primeiras-cenas-780644/",
+      "title": "3ª TEMPORADA DE ‘WANDINHA’ É CONFIRMADA PARA 2027; CONFIRA AS PRIMEIRAS CENAS!",
+      "summary": "A Netflix divulgou um novo vídeo com cenas inéditas de seu principais lançamentos para 2027.",
+      "publishedAt": "2026-12-27T20:09:31+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/05/wandinha-02-1.jpg",
+      "source": "CinePOP",
+      "topic": "Wandinha",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "wandinha:Primeiras cenas:2026-12-27"
     },
     {
       "url": "https://ovicio.com.br/netflix-revela-previa-series-retornam-2027/",
