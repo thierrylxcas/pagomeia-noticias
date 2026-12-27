@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T08:43:55.640354+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-27T15:40:33.852196+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 114,
+      "recent": 120,
       "selected": 8
     },
     {
@@ -21,8 +21,10 @@
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -91,7 +93,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 34,
+      "recent": 35,
       "selected": 0
     },
     {
@@ -239,6 +241,18 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "cinema brasileiro:Trailer:2026-12-23"
+    },
+    {
+      "url": "https://ovicio.com.br/netflix-revela-previa-series-retornam-2027/",
+      "title": "NETFLIX REVELA PRÉVIA DE SÉRIES QUE RETORNAM EM 2027; VEJA",
+      "summary": "A Netflix divulgou uma prévia das séries que voltam em 2027, destacando Wandinha, Bridgerton, O Problema dos 3 Corpos e One Piece.",
+      "publishedAt": "2026-12-26T20:21:57+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261226-jenna-ortega-s-wednesday-in-wednesday-season-2.webp",
+      "source": "O Vício",
+      "topic": "Wandinha",
+      "category": "Primeiras cenas",
+      "language": "pt-BR",
+      "key": "wandinha:Primeiras cenas:2026-12-26"
     },
     {
       "url": "https://pipocamoderna.com.br/2026/12/avenida-brasil-2-trailer-carminha/",
