@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:32:04.528665+00:00",
+  "updatedAt": "2026-12-28T03:10:10.360428+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,16 +7,16 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 132,
-      "selected": 8
+      "recent": 82,
+      "selected": 4
     },
     {
       "source": "CinePOP",
       "url": "https://cinepop.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 30,
-      "selected": 3
+      "recent": 21,
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -37,7 +37,7 @@
       "url": "https://www.legiaodosherois.com.br/feed",
       "ok": true,
       "read": 10,
-      "recent": 10,
+      "recent": 9,
       "selected": 0
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 30,
+      "recent": 21,
       "selected": 1
     },
     {
@@ -75,23 +75,23 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 5,
-      "selected": 1
+      "recent": 2,
+      "selected": 0
     },
     {
       "source": "Crunchyroll Notícias",
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 24,
-      "selected": 1
+      "recent": 12,
+      "selected": 0
     },
     {
       "source": "Adrenaline",
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 36,
+      "recent": 20,
       "selected": 0
     },
     {
@@ -181,66 +181,6 @@
       "key": "vingadores:Bilheteria:2026-12-24|https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria"
     },
     {
-      "url": "https://cinepop.com.br/hudson-williams-e-connor-storrie-retornam-na-imagem-da-2a-temporada-de-rivalidade-ardente-confira-780536/",
-      "title": "HUDSON WILLIAMS E CONNOR STORRIE RETORNAM NA IMAGEM DA 2ª TEMPORADA DE ‘RIVALIDADE ARDENTE’; CONFIRA!",
-      "summary": "O site Entertainment Weekly divulgou a primeira imagem oficial da 2ª temporada de 'Rivalidade Ardente' (Heated Rivalry).",
-      "publishedAt": "2026-12-23T20:31:13+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/12/Heated-Rivalry-1.jpg",
-      "source": "CinePOP",
-      "topic": "Heated Rivalry",
-      "category": "Primeiras imagens",
-      "language": "pt-BR",
-      "key": "heated rivalry:Primeiras imagens:2026-12-23"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/pre-estreias-de-duna-parte-3-sao-canceladas-na-china-entenda",
-      "title": "PRÉ-ESTREIAS DE DUNA: PARTE 3 SÃO CANCELADAS NA CHINA; ENTENDA",
-      "summary": "Sessões de 26 e 27 de dezembro foram retiradas do sistema, e a pré-estreia com Denis Villeneuve não foi remarcada",
-      "publishedAt": "2026-12-23T20:29:43+00:00",
-      "imageUrl": "https://cdn.ome.lt/heVG2qaH8M0MGPd-jzGGyotGL80=/1200x630/smart/filters:format(webp)/extras/conteudos/DUN3-T1-0050rv3.webp",
-      "source": "Omelete",
-      "topic": "Duna",
-      "category": "Cancelamento",
-      "language": "pt-BR",
-      "key": "duna:Cancelamento:2026-12-23"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/rivalidade-ardente-2a-temporada-ganha-primeiras-imagens-confira",
-      "title": "RIVALIDADE ARDENTE | 2ª TEMPORADA GANHA PRIMEIRAS IMAGENS; CONFIRA",
-      "summary": "Novo ano estreia em 2027",
-      "publishedAt": "2026-12-23T17:39:17+00:00",
-      "imageUrl": "https://cdn.ome.lt/J5R7vaAWAnzqhP002R6aY72qVZM=/1200x630/smart/filters:format(webp)/extras/conteudos/heated-rivalry_vMyozhj.webp",
-      "source": "Omelete",
-      "topic": "Heated Rivalry",
-      "category": "Primeiras imagens",
-      "language": "pt-BR",
-      "key": "heated rivalry:Primeiras imagens:2026-12-23|https://www.omelete.com.br/series-tv/rivalidade-ardente-2a-temporada-ganha-primeiras-imagens-confira"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-bate-novo-recorde-de-bilheteria-e-supera-homem-aranha",
-      "title": "VINGADORES: DOUTOR DESTINO BATE NOVO RECORDE DE BILHETERIA E SUPERA HOMEM-ARANHA",
-      "summary": "Filme estabeleceu marca específica nos cinemas norte-americanos",
-      "publishedAt": "2026-12-23T17:14:47+00:00",
-      "imageUrl": "https://cdn.ome.lt/67wc9G3F-NmaSY8jabWCOWdWaZg=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-23_141424556.png",
-      "source": "Omelete",
-      "topic": "Homem-Aranha",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "homem-aranha:Bilheteria:2026-12-23"
-    },
-    {
-      "url": "https://cinepop.com.br/a-margem-do-rio-longa-pernambucano-ganha-novo-trailer-instigante-confira-780446/",
-      "title": "‘A MARGEM DO RIO’: LONGA PERNAMBUCANO GANHA NOVO TRAILER INSTIGANTE; CONFIRA!",
-      "summary": "A Vitrine Filmes divulgou o novo trailer oficial do elogiado longa brasileiro 'A Margem do Rio', dirigido por Matheus Farias e Enock Carvalho.",
-      "publishedAt": "2026-12-23T04:43:48+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/09/amargemdorio.jpg",
-      "source": "CinePOP",
-      "topic": "Cinema brasileiro",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "cinema brasileiro:Trailer:2026-12-23"
-    },
-    {
       "url": "https://cinepop.com.br/3a-temporada-de-wandinha-e-confirmada-para-2027-confira-as-primeiras-cenas-780644/",
       "title": "3ª TEMPORADA DE ‘WANDINHA’ É CONFIRMADA PARA 2027; CONFIRA AS PRIMEIRAS CENAS!",
       "summary": "A Netflix divulgou um novo vídeo com cenas inéditas de seu principais lançamentos para 2027.",
@@ -323,54 +263,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "o senhor dos aneis:Trailer:2026-12-24"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/a-lenda-de-zelda-trailer-do-filme-gerou-mais-de-700-mil-interacoes-nas-redes",
-      "title": "A LENDA DE ZELDA | TRAILER DO FILME GEROU MAIS DE 700 MIL INTERAÇÕES NAS REDES",
-      "summary": "Prévia acumulou 2,8 milhões de visualizações em apenas um dia",
-      "publishedAt": "2026-12-23T19:18:05+00:00",
-      "imageUrl": "https://cdn.ome.lt/7rr5I6q6JhtfR3uc7R4ex7Wpyj4=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-23_161751524.png",
-      "source": "Omelete",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-23"
-    },
-    {
-      "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/23/sonic-racing-crossworlds-evangelion-crossover-data-lancamento-trailer",
-      "title": "CROSSOVER DE SONIC RACING: CROSSWORLDS COM EVANGELION GANHA DATA EM NOVO TRAILER",
-      "summary": "Stay on top of anime news and updates straight out of Japan with Crunchyroll News.",
-      "publishedAt": "2026-12-23T18:58:00+00:00",
-      "imageUrl": "https://www.crunchyroll.com/news/img/favicons/favicon-v2-96x96.png",
-      "source": "Crunchyroll Notícias",
-      "topic": "Sonic",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "sonic:Trailer:2026-12-23"
-    },
-    {
-      "url": "https://cinepop.com.br/um-novo-plantao-comeca-no-trailer-dublado-3a-temporada-de-the-pitt-confira-780465/",
-      "title": "UM NOVO PLANTÃO COMEÇA NO TRAILER DUBLADO 3ª TEMPORADA DE ‘THE PITT’; CONFIRA!",
-      "summary": "A HBO Max Brasil divulgou o trailer dublado da 3ª temporada de 'The Pitt', aclamado drama médico estrelado pelo vencedor do Emmy Noah Wyle ('E.R.').",
-      "publishedAt": "2026-12-23T14:09:56+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/the-pitt.jpg",
-      "source": "CinePOP",
-      "topic": "The Pitt",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "the pitt:Trailer:2026-12-23"
-    },
-    {
-      "url": "https://seriemaniacos.tv/a-lenda-de-zelda-sony-pictures-divulga-trailer-oficial-do-longa-live-action/",
-      "title": "‘A LENDA DE ZELDA’: SONY PICTURES DIVULGA TRAILER OFICIAL DO LONGA LIVE-ACTION",
-      "summary": "A Sony Pictures e a Nintendo Co.",
-      "publishedAt": "2026-12-23T12:41:32+00:00",
-      "imageUrl": "https://seriemaniacos.tv/wp-content/uploads/2026/12/ewrqwr.jpg",
-      "source": "Série Maníacos",
-      "topic": "Zelda",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "zelda:Trailer:2026-12-23|https://seriemaniacos.tv/a-lenda-de-zelda-sony-pictures-divulga-trailer-oficial-do-longa-live-action/"
     }
   ],
   "streamingRanking": {
