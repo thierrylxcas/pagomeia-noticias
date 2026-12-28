@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:10:10.360428+00:00",
+  "updatedAt": "2026-12-28T11:15:25.522041+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -15,7 +15,7 @@
       "url": "https://cinepop.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 21,
+      "recent": 22,
       "selected": 2
     },
     {
