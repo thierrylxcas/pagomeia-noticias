@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:15:25.522041+00:00",
+  "updatedAt": "2026-12-28T21:31:04.131655+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,16 +7,16 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 82,
-      "selected": 4
+      "recent": 131,
+      "selected": 7
     },
     {
       "source": "CinePOP",
       "url": "https://cinepop.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 22,
-      "selected": 2
+      "recent": 30,
+      "selected": 4
     },
     {
       "source": "O Vício",
@@ -37,7 +37,7 @@
       "url": "https://www.legiaodosherois.com.br/feed",
       "ok": true,
       "read": 10,
-      "recent": 9,
+      "recent": 10,
       "selected": 0
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 21,
+      "recent": 26,
       "selected": 1
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 12,
+      "recent": 15,
       "selected": 0
     },
     {
@@ -91,7 +91,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 20,
+      "recent": 27,
       "selected": 0
     },
     {
@@ -145,6 +145,54 @@
   ],
   "items": [
     {
+      "url": "https://www.omelete.com.br/series-tv/neuromancer-adaptacao-apple-tv-callum-turner-novo-poster",
+      "title": "NEUROMANCER | ADAPTAÇÃO DA APPLE TV COM CALLUM TURNER GANHA PÔSTER INÉDITO",
+      "summary": "Sci-fi cyberpunk ganha vida em janeiro de 2027",
+      "publishedAt": "2026-12-28T16:34:11+00:00",
+      "imageUrl": "https://cdn.ome.lt/u5x3_VX77M6IjlEPcgEVLD_E8lw=/1200x630/smart/filters:format(webp)/extras/conteudos/Neuromancer_Photo_010203.jpg",
+      "source": "Omelete",
+      "topic": "Neuromancer",
+      "category": "Pôster",
+      "language": "pt-BR",
+      "key": "neuromancer:Pôster:2026-12-28"
+    },
+    {
+      "url": "https://cinepop.com.br/criadora-de-o-corpo-revela-plano-de-quatro-temporadas-apos-renovacao-da-serie-na-netflix-780672/",
+      "title": "CRIADORA DE ‘O CORPO’ REVELA PLANO DE QUATRO TEMPORADAS APÓS RENOVAÇÃO DA SÉRIE NA NETFLIX",
+      "summary": "A Netflix renovou oficialmente o drama ‘O Corpo’ para a segunda temporada, mas a criadora e showrunner Quinn Shephard já tem uma visão bem mais…",
+      "publishedAt": "2026-12-28T14:10:31+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body.webp",
+      "source": "CinePOP",
+      "topic": "O Corpo",
+      "category": "Renovação",
+      "language": "pt-BR",
+      "key": "o corpo:Renovação:2026-12-28"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/harry-potter-kit-harington-lockhart-jk-rowling-polemica-pessoas-trans",
+      "title": "HARRY POTTER | ESCALADO PARA A SÉRIE, KIT HARINGTON DIZ QUE SITUAÇÃO DE J.K. ROWLING REQUER “COMPAIXÃO”",
+      "summary": "Ator, que interpretará o Professor Gilderoy Lockhart na 2ª temporada, afirma que não é contra a produção da série",
+      "publishedAt": "2026-12-28T13:40:23+00:00",
+      "imageUrl": "https://cdn.ome.lt/9w00vW7ETy5ZNyMsdNbLj2A0uAc=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-28T103554.879.webp",
+      "source": "Omelete",
+      "topic": "Harry Potter",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "harry potter:Elenco:2026-12-28"
+    },
+    {
+      "url": "https://cinepop.com.br/kit-harington-evita-polemica-de-j-k-rowling-em-harry-potter-e-defende-compaixao-e-nuance-nao-e-algo-em-que-eu-realmente-queira-entrar-780658/",
+      "title": "KIT HARINGTON EVITA POLÊMICA DE J.K. ROWLING EM ‘HARRY POTTER’ E DEFENDE COMPAIXÃO E NUANCE: “NÃO É ALGO EM QUE EU REALMENTE QUEIRA ENTRAR”",
+      "summary": "Escalado para interpretar o vaidoso professor Gilderoy Lockhart na segunda temporada da nova série de ‘Harry Potter’ da HBO, Kit Harington falou pela primeira vez…",
+      "publishedAt": "2026-12-28T12:34:54+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/03/Kit-Harington-photographer-Marcell-Piti.jpg",
+      "source": "CinePOP",
+      "topic": "Harry Potter",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "harry potter:Elenco:2026-12-28|https://cinepop.com.br/kit-harington-evita-polemica-de-j-k-rowling-em-harry-potter-e-defende-compaixao-e-nuance-nao-e-algo-em-que-eu-realmente-queira-entrar-780658/"
+    },
+    {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-iguala-recorde-de-homem-aranha-em-uma-semana-nas-bilheterias-dos-eua",
       "title": "VINGADORES: DOUTOR DESTINO IGUALA RECORDE DE HOMEM-ARANHA EM UMA SEMANA NAS BILHETERIAS DOS EUA",
       "summary": "Filme pode bater Deadpool & Wolverine até domingo se o ritmo continuar",
@@ -179,6 +227,18 @@
       "category": "Bilheteria",
       "language": "pt-BR",
       "key": "vingadores:Bilheteria:2026-12-24|https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-teaser-trailer-spot-quadrinhos",
+      "title": "VINGADORES: DOUTOR DESTINO | NOVO TEASER RECRIA VISUAIS DOS QUADRINHOS; ASSISTA",
+      "summary": "Filme-evento da Marvel segue em cartaz nos cinemas e já quebrou vários recordes de bilheteria!",
+      "publishedAt": "2026-12-28T17:23:59+00:00",
+      "imageUrl": "https://cdn.ome.lt/dWfhTRCeB1W_VW01u_vNzPo8mpA=/1200x630/smart/filters:format(webp)/extras/conteudos/doutor_destino_5_hqs__28j212zo.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "vingadores:Trailer:2026-12-28"
     },
     {
       "url": "https://cinepop.com.br/3a-temporada-de-wandinha-e-confirmada-para-2027-confira-as-primeiras-cenas-780644/",
