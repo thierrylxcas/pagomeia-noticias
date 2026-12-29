@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:31:04.131655+00:00",
+  "updatedAt": "2026-12-29T03:55:36.569906+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 131,
-      "selected": 7
+      "recent": 109,
+      "selected": 6
     },
     {
       "source": "CinePOP",
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 4
+      "selected": 3
     },
     {
       "source": "O Vício",
@@ -67,7 +67,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 26,
+      "recent": 20,
       "selected": 1
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 15,
+      "recent": 10,
       "selected": 0
     },
     {
@@ -91,7 +91,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 27,
+      "recent": 21,
       "selected": 0
     },
     {
@@ -205,30 +205,6 @@
       "key": "homem-aranha:Bilheteria:2026-12-25"
     },
     {
-      "url": "https://ovicio.com.br/vingadores-doutor-destino-quebra-novo-recorde-de-bilheteria-domestica/",
-      "title": "VINGADORES: DOUTOR DESTINO QUEBRA NOVO RECORDE DE BILHETERIA DOMÉSTICA",
-      "summary": "Vingadores: Doutor Destino está sendo massacrado pela crítica, mas segue quebrando recordes de bilheteria.",
-      "publishedAt": "2026-12-24T20:52:34+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261222-pxtzoo9ph3dndgrtvfcse8.webp",
-      "source": "O Vício",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-24"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria",
-      "title": "VINGADORES: DOUTOR DESTINO CHEGA AOS US$ 500 MILHÕES NOS EUA E QUEBRA (MAIS UM) RECORDE DE BILHETERIA",
-      "summary": "Filme empata com Homem-Aranha: Um Novo Dia em marca",
-      "publishedAt": "2026-12-24T19:43:50+00:00",
-      "imageUrl": "https://cdn.ome.lt/fFFpqjzHf552_9GOjG8mgdARrSk=/1200x630/smart/filters:format(webp)/extras/conteudos/doomsday-mascara_WGziDQh.png",
-      "source": "Omelete",
-      "topic": "Vingadores",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "vingadores:Bilheteria:2026-12-24|https://www.omelete.com.br/filmes/vingadores-doutor-destino-chega-aos-us-500-milhoes-nos-eua-e-quebra-mais-um-recorde-de-bilheteria"
-    },
-    {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-teaser-trailer-spot-quadrinhos",
       "title": "VINGADORES: DOUTOR DESTINO | NOVO TEASER RECRIA VISUAIS DOS QUADRINHOS; ASSISTA",
       "summary": "Filme-evento da Marvel segue em cartaz nos cinemas e já quebrou vários recordes de bilheteria!",
@@ -311,18 +287,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "harry potter:Trailer:2026-12-25"
-    },
-    {
-      "url": "https://ovicio.com.br/a-lenda-de-zelda-traz-o-mesmo-cenario-de-o-senhor-dos-aneis-em-trailer-oficial-confira/",
-      "title": "A LENDA DE ZELDA TRAZ O MESMO CENÁRIO DE O SENHOR DOS ANÉIS EM TRAILER OFICIAL; CONFIRA",
-      "summary": "Desenvolvido em colaboração entre Sony Pictures e Nintendo, A Lenda de Zelda teve suas filmagens conduzidas na Nova Zelândia",
-      "publishedAt": "2026-12-24T17:17:29+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261224-ovicio-zelda-filme-4k.jpg",
-      "source": "O Vício",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-24"
     }
   ],
   "streamingRanking": {
