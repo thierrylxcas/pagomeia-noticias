@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T11:49:56.928650+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-29T19:14:59.312560+00:00",
+  "availableSources": 13,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 110,
-      "selected": 6
+      "recent": 129,
+      "selected": 7
     },
     {
       "source": "CinePOP",
@@ -27,10 +27,8 @@
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
-      "ok": true,
-      "read": 42,
-      "recent": 1,
-      "selected": 0
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "source": "Legião dos Heróis",
@@ -67,7 +65,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 20,
+      "recent": 22,
       "selected": 1
     },
     {
@@ -83,7 +81,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 10,
+      "recent": 11,
       "selected": 0
     },
     {
@@ -91,7 +89,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 21,
+      "recent": 30,
       "selected": 0
     },
     {
@@ -144,6 +142,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/mangas-animes/silent-hill-f-manga-mascara-de-raposa-adiado-fevereiro-2027",
+      "title": "SILENT HILL F | MANGÁ FOCADO NO PERSONAGEM MÁSCARA DE RAPOSA É ADIADO PARA FEVEREIRO DE 2027",
+      "summary": "Mangá estava inicialmente previsto para estrear no fim de 2026 nas páginas da revista japonesa Weekly Famitsu",
+      "publishedAt": "2026-12-29T16:33:40+00:00",
+      "imageUrl": "https://cdn.ome.lt/kWQrEXeJqrlUJ5LhGOUGtU1ykCQ=/1200x630/smart/filters:format(webp)/extras/conteudos/twitter.webp",
+      "source": "Omelete",
+      "topic": "Silent Hill",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "silent hill:Estreia:2026-12-29"
+    },
     {
       "url": "https://www.omelete.com.br/series-tv/neuromancer-adaptacao-apple-tv-callum-turner-novo-poster",
       "title": "NEUROMANCER | ADAPTAÇÃO DA APPLE TV COM CALLUM TURNER GANHA PÔSTER INÉDITO",
