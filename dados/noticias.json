@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T07:14:26.616847+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-30T15:11:06.786075+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 121,
-      "selected": 4
+      "recent": 127,
+      "selected": 5
     },
     {
       "source": "CinePOP",
@@ -16,13 +16,15 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 1
     },
     {
       "source": "Cinema com Rapadura",
@@ -67,7 +69,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 23,
+      "recent": 25,
       "selected": 1
     },
     {
@@ -83,7 +85,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 11,
+      "recent": 12,
       "selected": 0
     },
     {
@@ -91,7 +93,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 31,
+      "recent": 32,
       "selected": 0
     },
     {
@@ -132,7 +134,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Variety",
@@ -147,9 +149,9 @@
     {
       "url": "https://cinepop.com.br/brothers-comedia-com-woody-harrelson-e-matthew-mcconaughey-e-cancelada-apos-uma-temporada-780763/",
       "title": "‘BROTHERS’: COMÉDIA COM WOODY HARRELSON E MATTHEW MCCONAUGHEY É CANCELADA APÓS UMA TEMPORADA",
-      "summary": "A Apple TV+ cancelou a série 'Brothers', comédia estrelada pelos astros Woody Harrelson ('Jogos Vorazes') e Matthew McConaughey ('Clube de Compras Dallas'), depois de apenas…",
+      "summary": "A Apple TV+ cancelou a série ‘Brothers‘, comédia estrelada pelos astros Woody Harrelson (‘Jogos Vorazes’) e Matthew McConaughey (‘Clube de Compras Dallas’), depois de apenas…",
       "publishedAt": "2026-12-29T21:09:17+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/brothers.webp",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/brothers-150x84.webp",
       "source": "CinePOP",
       "topic": "Jogos Vorazes",
       "category": "Cancelamento",
@@ -185,7 +187,7 @@
       "title": "CRIADORA DE ‘O CORPO’ REVELA PLANO DE QUATRO TEMPORADAS APÓS RENOVAÇÃO DA SÉRIE NA NETFLIX",
       "summary": "A Netflix renovou oficialmente o drama ‘O Corpo’ para a segunda temporada, mas a criadora e showrunner Quinn Shephard já tem uma visão bem mais…",
       "publishedAt": "2026-12-28T14:10:31+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body.webp",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body-150x91.webp",
       "source": "CinePOP",
       "topic": "O Corpo",
       "category": "Renovação",
@@ -215,6 +217,44 @@
       "category": "Elenco",
       "language": "pt-BR",
       "key": "harry potter:Elenco:2026-12-28|https://cinepop.com.br/kit-harington-evita-polemica-de-j-k-rowling-em-harry-potter-e-defende-compaixao-e-nuance-nao-e-algo-em-que-eu-realmente-queira-entrar-780658/"
+    },
+    {
+      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-novela-globo-novo-trailer-carminha-divino-tufao",
+      "title": "AVENIDA BRASIL 2 GANHA NOVO TRAILER COM DIVINO E CARMINHA DE VOLTA À CASA DA FAMÍLIA TUFÃO",
+      "summary": "Nova novela das 9 estreia em janeiro, substituindo Quem Ama Cuida",
+      "publishedAt": "2026-12-30T13:18:41+00:00",
+      "imageUrl": "https://cdn.ome.lt/ObclcO6I2iAV6OrbMwi7amXJ_8c=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-30_101922.png",
+      "source": "Omelete",
+      "topic": "Avenida Brasil",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "avenida brasil:Trailer:2026-12-30"
+    },
+    {
+      "url": "https://ovicio.com.br/ahsoka-destaca-muita-acao-e-combates-em-planeta-de-galaxia-desconhecida-em-novo-teaser-da-2a-temporada/",
+      "title": "AHSOKA DESTACA MUITA AÇÃO E COMBATES EM PLANETA DE GALÁXIA DESCONHECIDA EM NOVO TEASER DA 2ª TEMPORADA",
+      "summary": "Com novas cenas eletrizantes, Ahsoka destaca ação e aventuras em lugares desconhecidos em teaser inédito da 2ª temporada",
+      "publishedAt": "2026-12-30T11:51:41+00:00",
+      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261230-anakin-em-flashback-das-guerras-clonicas-na-serie-ahsoka.jpg",
+      "source": "O Vício",
+      "topic": "Star Wars",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "star wars:Trailer:2026-12-30"
+    },
+    {
+      "url": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
+      "title": "TIMOTHÉE CHALAMET DIZ ‘AS PESSOAS ANSEIAM POR GRANDES FILMES FEITOS REAIS’ EM VÍDEO PROMOCIONAL NOS BASTIDORES PARA ‘DUNE: PARTE TRÊS’ (EXCLUSIVE)",
+      "summary": "Timothée Chalamet diz que \"as pessoas estão ansiando por grandes filmes feitos reais\", em vídeo promocional de bastidores para 'Dune: Parte Três.'",
+      "publishedAt": "2026-12-30T10:16:36+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/DUNE-3-1000.jpg?w=1000&h=563&crop=1",
+      "source": "Variety",
+      "topic": "Duna",
+      "category": "Bastidores",
+      "originalTitle": "Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
+      "translationKey": "e47f8ed9a5f1c27ee0e5fc1cac20f0213d9a3474ed8cda411edf87a67bd62ecd",
+      "language": "pt-BR",
+      "key": "duna:Bastidores:2026-12-30"
     },
     {
       "url": "https://www.comboinfinito.com.br/principal/final-fantasy-vii-remake-trailer-trilogia-revelation/",
