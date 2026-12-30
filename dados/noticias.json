@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T00:39:33.092954+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-30T07:14:26.616847+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 141,
-      "selected": 7
+      "recent": 121,
+      "selected": 4
     },
     {
       "source": "CinePOP",
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 4
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 0
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -69,7 +67,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 25,
+      "recent": 23,
       "selected": 1
     },
     {
@@ -77,7 +75,7 @@
       "url": "https://seriemaniacos.tv/feed/",
       "ok": true,
       "read": 10,
-      "recent": 2,
+      "recent": 1,
       "selected": 0
     },
     {
@@ -93,7 +91,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 32,
+      "recent": 31,
       "selected": 0
     },
     {
@@ -187,7 +185,7 @@
       "title": "CRIADORA DE ‘O CORPO’ REVELA PLANO DE QUATRO TEMPORADAS APÓS RENOVAÇÃO DA SÉRIE NA NETFLIX",
       "summary": "A Netflix renovou oficialmente o drama ‘O Corpo’ para a segunda temporada, mas a criadora e showrunner Quinn Shephard já tem uma visão bem mais…",
       "publishedAt": "2026-12-28T14:10:31+00:00",
-      "imageUrl": "",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body.webp",
       "source": "CinePOP",
       "topic": "O Corpo",
       "category": "Renovação",
@@ -217,18 +215,6 @@
       "category": "Elenco",
       "language": "pt-BR",
       "key": "harry potter:Elenco:2026-12-28|https://cinepop.com.br/kit-harington-evita-polemica-de-j-k-rowling-em-harry-potter-e-defende-compaixao-e-nuance-nao-e-algo-em-que-eu-realmente-queira-entrar-780658/"
-    },
-    {
-      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-iguala-recorde-de-homem-aranha-em-uma-semana-nas-bilheterias-dos-eua",
-      "title": "VINGADORES: DOUTOR DESTINO IGUALA RECORDE DE HOMEM-ARANHA EM UMA SEMANA NAS BILHETERIAS DOS EUA",
-      "summary": "Filme pode bater Deadpool & Wolverine até domingo se o ritmo continuar",
-      "publishedAt": "2026-12-25T18:44:26+00:00",
-      "imageUrl": "https://cdn.ome.lt/PJkm4q-pP8BZ8PQroe9vlMghCd8=/1200x630/smart/filters:format(webp)/extras/conteudos/vingadores-doomsday-doom_tfL6U7X.jpeg",
-      "source": "Omelete",
-      "topic": "Homem-Aranha",
-      "category": "Bilheteria",
-      "language": "pt-BR",
-      "key": "homem-aranha:Bilheteria:2026-12-25"
     },
     {
       "url": "https://www.comboinfinito.com.br/principal/final-fantasy-vii-remake-trailer-trilogia-revelation/",
@@ -289,42 +275,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "avenida brasil:Trailer:2026-12-26"
-    },
-    {
-      "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeiro-trailer-com-carminha-e-resto-do-elenco",
-      "title": "AVENIDA BRASIL 2 GANHA PRIMEIRO TRAILER COM CARMINHA E RESTO DO ELENCO",
-      "summary": "Trailer passou durante o intervalo de Quem Ama Cuida",
-      "publishedAt": "2026-12-26T00:38:39+00:00",
-      "imageUrl": "https://cdn.ome.lt/XPOwcDilfG56ffrpnV2h4BzhT50=/1200x630/smart/filters:format(webp)/extras/conteudos/nina-carminha-avenida-brasil-2-p.webp",
-      "source": "Omelete",
-      "topic": "Avenida Brasil",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "avenida brasil:Trailer:2026-12-25"
-    },
-    {
-      "url": "https://www.omelete.com.br/games/o-senhor-dos-aneis-ganha-trailer-aragorn-legolas-gandalf-fortnite",
-      "title": "O SENHOR DOS ANÉIS GANHA TRAILER COM ARAGORN, LEGOLAS E GANDALF NO FORTNITE",
-      "summary": "Trailer mostra Legolas, Aragorn e Gandalf",
-      "publishedAt": "2026-12-25T20:02:22+00:00",
-      "imageUrl": "https://cdn.ome.lt/d5ajAsNyqxbU6o9JszRbXHvGT3c=/1200x630/smart/filters:format(webp)/extras/conteudos/i1798225046672695.webp",
-      "source": "Omelete",
-      "topic": "O Senhor dos Anéis",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "o senhor dos aneis:Trailer:2026-12-25"
-    },
-    {
-      "url": "https://cinepop.com.br/nova-adaptacao-de-harry-potter-chega-em-streaming-no-brasil-confira-o-trailer-780581/",
-      "title": "NOVA ADAPTAÇÃO DE ‘HARRY POTTER’ CHEGA EM STREAMING NO BRASIL; CONFIRA O TRAILER!",
-      "summary": "A série 'Harry Potter', nova adaptação da saga de romances best-seller de J.K.",
-      "publishedAt": "2026-12-25T13:25:15+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/harry-potter-1.webp",
-      "source": "CinePOP",
-      "topic": "Harry Potter",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "harry potter:Trailer:2026-12-25"
     }
   ],
   "streamingRanking": {
