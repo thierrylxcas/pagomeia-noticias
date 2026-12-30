@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T19:14:59.312560+00:00",
-  "availableSources": 13,
+  "updatedAt": "2026-12-30T00:39:33.092954+00:00",
+  "availableSources": 15,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 129,
+      "recent": 141,
       "selected": 7
     },
     {
@@ -16,19 +16,23 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 4
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "ok": true,
+      "read": 14,
+      "recent": 14,
+      "selected": 0
     },
     {
       "source": "Cinema com Rapadura",
       "url": "https://cinemacomrapadura.com.br/feed/",
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "read": 42,
+      "recent": 1,
+      "selected": 0
     },
     {
       "source": "Legião dos Heróis",
@@ -65,7 +69,7 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 22,
+      "recent": 25,
       "selected": 1
     },
     {
@@ -89,7 +93,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 30,
+      "recent": 32,
       "selected": 0
     },
     {
@@ -98,7 +102,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 0
+      "selected": 1
     },
     {
       "source": "Nintendo Blast",
@@ -143,6 +147,18 @@
   ],
   "items": [
     {
+      "url": "https://cinepop.com.br/brothers-comedia-com-woody-harrelson-e-matthew-mcconaughey-e-cancelada-apos-uma-temporada-780763/",
+      "title": "‘BROTHERS’: COMÉDIA COM WOODY HARRELSON E MATTHEW MCCONAUGHEY É CANCELADA APÓS UMA TEMPORADA",
+      "summary": "A Apple TV+ cancelou a série 'Brothers', comédia estrelada pelos astros Woody Harrelson ('Jogos Vorazes') e Matthew McConaughey ('Clube de Compras Dallas'), depois de apenas…",
+      "publishedAt": "2026-12-29T21:09:17+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/brothers.webp",
+      "source": "CinePOP",
+      "topic": "Jogos Vorazes",
+      "category": "Cancelamento",
+      "language": "pt-BR",
+      "key": "jogos vorazes:Cancelamento:2026-12-29"
+    },
+    {
       "url": "https://www.omelete.com.br/mangas-animes/silent-hill-f-manga-mascara-de-raposa-adiado-fevereiro-2027",
       "title": "SILENT HILL F | MANGÁ FOCADO NO PERSONAGEM MÁSCARA DE RAPOSA É ADIADO PARA FEVEREIRO DE 2027",
       "summary": "Mangá estava inicialmente previsto para estrear no fim de 2026 nas páginas da revista japonesa Weekly Famitsu",
@@ -171,7 +187,7 @@
       "title": "CRIADORA DE ‘O CORPO’ REVELA PLANO DE QUATRO TEMPORADAS APÓS RENOVAÇÃO DA SÉRIE NA NETFLIX",
       "summary": "A Netflix renovou oficialmente o drama ‘O Corpo’ para a segunda temporada, mas a criadora e showrunner Quinn Shephard já tem uma visão bem mais…",
       "publishedAt": "2026-12-28T14:10:31+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body.webp",
+      "imageUrl": "",
       "source": "CinePOP",
       "topic": "O Corpo",
       "category": "Renovação",
@@ -213,6 +229,18 @@
       "category": "Bilheteria",
       "language": "pt-BR",
       "key": "homem-aranha:Bilheteria:2026-12-25"
+    },
+    {
+      "url": "https://www.comboinfinito.com.br/principal/final-fantasy-vii-remake-trailer-trilogia-revelation/",
+      "title": "FINAL FANTASY VII REMAKE GANHA TRAILER COM CENAS INÉDITAS DE REVELATION",
+      "summary": "Novo trailer de Final Fantasy VII Remake recapitula os acontecimentos da trilogia e apresenta cenas inéditas de gameplay de Revelation.",
+      "publishedAt": "2026-12-29T20:43:00+00:00",
+      "imageUrl": "https://www.comboinfinito.com.br/principal/wp-content/uploads/2024/02/Final-Fantasy-VII-Rebirth-gameplay-1200x628.jpg",
+      "source": "Combo Infinito",
+      "topic": "Final Fantasy",
+      "category": "Trailer",
+      "language": "pt-BR",
+      "key": "final fantasy:Trailer:2026-12-29"
     },
     {
       "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-teaser-trailer-spot-quadrinhos",
