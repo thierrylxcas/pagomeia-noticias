@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T15:11:06.786075+00:00",
-  "availableSources": 15,
+  "updatedAt": "2026-12-30T21:17:24.646367+00:00",
+  "availableSources": 14,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 127,
+      "recent": 141,
       "selected": 5
     },
     {
@@ -16,15 +16,13 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 3
     },
     {
       "source": "O Vício",
       "url": "https://ovicio.com.br/feed/",
-      "ok": true,
-      "read": 14,
-      "recent": 14,
-      "selected": 1
+      "ok": false,
+      "error": "HTTP Error 520: <none>"
     },
     {
       "source": "Cinema com Rapadura",
@@ -69,8 +67,8 @@
       "url": "https://pipocamoderna.com.br/feed/",
       "ok": true,
       "read": 30,
-      "recent": 25,
-      "selected": 1
+      "recent": 30,
+      "selected": 0
     },
     {
       "source": "Série Maníacos",
@@ -85,7 +83,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 12,
+      "recent": 13,
       "selected": 0
     },
     {
@@ -93,7 +91,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 32,
+      "recent": 40,
       "selected": 0
     },
     {
@@ -134,7 +132,7 @@
       "ok": true,
       "read": 10,
       "recent": 10,
-      "selected": 1
+      "selected": 0
     },
     {
       "source": "Variety",
@@ -147,11 +145,23 @@
   ],
   "items": [
     {
+      "url": "https://cinepop.com.br/motoqueiro-fantasma-ator-de-rivalidade-ardente-e-confirmado-como-vilao-do-reboot-793968/",
+      "title": "‘MOTOQUEIRO FANTASMA’: ATOR DE ‘RIVALIDADE ARDENTE’ É CONFIRMADO COMO VILÃO DO REBOOT",
+      "summary": "De acordo com o Deadline, Connor Storrie ('Rivalidade Ardente') foi confirmado no elenco do aguardado reboot de 'Motoqueiro Fantasma'.",
+      "publishedAt": "2026-12-30T19:25:54+00:00",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/11/connor-storrie-ghost-rider.webp",
+      "source": "CinePOP",
+      "topic": "Heated Rivalry",
+      "category": "Elenco",
+      "language": "pt-BR",
+      "key": "heated rivalry:Elenco:2026-12-30"
+    },
+    {
       "url": "https://cinepop.com.br/brothers-comedia-com-woody-harrelson-e-matthew-mcconaughey-e-cancelada-apos-uma-temporada-780763/",
       "title": "‘BROTHERS’: COMÉDIA COM WOODY HARRELSON E MATTHEW MCCONAUGHEY É CANCELADA APÓS UMA TEMPORADA",
-      "summary": "A Apple TV+ cancelou a série ‘Brothers‘, comédia estrelada pelos astros Woody Harrelson (‘Jogos Vorazes’) e Matthew McConaughey (‘Clube de Compras Dallas’), depois de apenas…",
+      "summary": "A Apple TV+ cancelou a série 'Brothers', comédia estrelada pelos astros Woody Harrelson ('Jogos Vorazes') e Matthew McConaughey ('Clube de Compras Dallas'),",
       "publishedAt": "2026-12-29T21:09:17+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/brothers-150x84.webp",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/brothers.webp",
       "source": "CinePOP",
       "topic": "Jogos Vorazes",
       "category": "Cancelamento",
@@ -187,7 +197,7 @@
       "title": "CRIADORA DE ‘O CORPO’ REVELA PLANO DE QUATRO TEMPORADAS APÓS RENOVAÇÃO DA SÉRIE NA NETFLIX",
       "summary": "A Netflix renovou oficialmente o drama ‘O Corpo’ para a segunda temporada, mas a criadora e showrunner Quinn Shephard já tem uma visão bem mais…",
       "publishedAt": "2026-12-28T14:10:31+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body-150x91.webp",
+      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/10/o-corpo-the-body.webp",
       "source": "CinePOP",
       "topic": "O Corpo",
       "category": "Renovação",
@@ -229,18 +239,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "avenida brasil:Trailer:2026-12-30"
-    },
-    {
-      "url": "https://ovicio.com.br/ahsoka-destaca-muita-acao-e-combates-em-planeta-de-galaxia-desconhecida-em-novo-teaser-da-2a-temporada/",
-      "title": "AHSOKA DESTACA MUITA AÇÃO E COMBATES EM PLANETA DE GALÁXIA DESCONHECIDA EM NOVO TEASER DA 2ª TEMPORADA",
-      "summary": "Com novas cenas eletrizantes, Ahsoka destaca ação e aventuras em lugares desconhecidos em teaser inédito da 2ª temporada",
-      "publishedAt": "2026-12-30T11:51:41+00:00",
-      "imageUrl": "https://ovicio.com.br/wp-content/uploads/2026/12/20261230-anakin-em-flashback-das-guerras-clonicas-na-serie-ahsoka.jpg",
-      "source": "O Vício",
-      "topic": "Star Wars",
-      "category": "Trailer",
-      "language": "pt-BR",
-      "key": "star wars:Trailer:2026-12-30"
     },
     {
       "url": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
