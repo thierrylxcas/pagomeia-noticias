@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T16:43:08.843426+00:00",
-  "availableSources": 14,
+  "updatedAt": "2026-12-31T22:14:52.195805+00:00",
+  "availableSources": 13,
   "sources": [
     {
       "source": "Omelete",
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 140,
-      "selected": 5
+      "recent": 164,
+      "selected": 7
     },
     {
       "source": "CinePOP",
@@ -65,10 +65,8 @@
     {
       "source": "Pipoca Moderna",
       "url": "https://pipocamoderna.com.br/feed/",
-      "ok": true,
-      "read": 30,
-      "recent": 30,
-      "selected": 0
+      "ok": false,
+      "error": "resposta acima do limite"
     },
     {
       "source": "Série Maníacos",
@@ -91,7 +89,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 38,
+      "recent": 40,
       "selected": 0
     },
     {
@@ -144,6 +142,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/game-of-thrones-filme-a-conquista-de-aegon-inicio-selecao-elenco-2027",
+      "title": "GAME OF THRONES | FILME A CONQUISTA DE AEGON DEVE INICIAR SELEÇÃO DE ELENCO EM 2027",
+      "summary": "Longa estreia em junho de 2029 nos cinemas",
+      "publishedAt": "2026-12-31T13:37:42+00:00",
+      "imageUrl": "https://cdn.ome.lt/dgc5NbTXEhIiIOVBpgoQZdDnM1k=/1200x630/smart/filters:format(webp)/extras/conteudos/a-game-of-thrones-aegon-and-his-sisters-featured.webp",
+      "source": "Omelete",
+      "topic": "Game of Thrones",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "game of thrones:Estreia:2026-12-31"
+    },
     {
       "url": "https://cinepop.com.br/motoqueiro-fantasma-ator-de-rivalidade-ardente-e-confirmado-como-vilao-do-reboot-793968/",
       "title": "‘MOTOQUEIRO FANTASMA’: ATOR DE ‘RIVALIDADE ARDENTE’ É CONFIRMADO COMO VILÃO DO REBOOT",
@@ -227,6 +237,18 @@
       "category": "Elenco",
       "language": "pt-BR",
       "key": "harry potter:Elenco:2026-12-28|https://cinepop.com.br/kit-harington-evita-polemica-de-j-k-rowling-em-harry-potter-e-defende-compaixao-e-nuance-nao-e-algo-em-que-eu-realmente-queira-entrar-780658/"
+    },
+    {
+      "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-video-bastidores-deus-imperador-destino",
+      "title": "VINGADORES: DOUTOR DESTINO | DEUS IMPERADOR DESTINO SURGE EM VÍDEO DE BASTIDORES",
+      "summary": "Após destruir o Multiverso e fundir fragmentos de diferentes realidades para criar o Mundo Bélico, Victor Von Doom assume sua forma mais poderosa como Deus…",
+      "publishedAt": "2026-12-31T13:22:17+00:00",
+      "imageUrl": "https://cdn.ome.lt/5mfLuU_KOIAtgk_muwThavMt1EU=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-31T103548.637.webp",
+      "source": "Omelete",
+      "topic": "Vingadores",
+      "category": "Bastidores",
+      "language": "pt-BR",
+      "key": "vingadores:Bastidores:2026-12-31"
     },
     {
       "url": "https://www.omelete.com.br/series-tv/avenida-brasil-2-novela-globo-novo-trailer-carminha-divino-tufao",
