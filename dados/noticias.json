@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:17:24.646367+00:00",
+  "updatedAt": "2026-12-31T01:44:31.987214+00:00",
   "availableSources": 14,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 141,
+      "recent": 152,
       "selected": 5
     },
     {
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 3
+      "selected": 2
     },
     {
       "source": "O Vício",
@@ -159,9 +159,9 @@
     {
       "url": "https://cinepop.com.br/brothers-comedia-com-woody-harrelson-e-matthew-mcconaughey-e-cancelada-apos-uma-temporada-780763/",
       "title": "‘BROTHERS’: COMÉDIA COM WOODY HARRELSON E MATTHEW MCCONAUGHEY É CANCELADA APÓS UMA TEMPORADA",
-      "summary": "A Apple TV+ cancelou a série 'Brothers', comédia estrelada pelos astros Woody Harrelson ('Jogos Vorazes') e Matthew McConaughey ('Clube de Compras Dallas'),",
+      "summary": "A Apple TV+ cancelou a série ‘Brothers‘, comédia estrelada pelos astros Woody Harrelson (‘Jogos Vorazes’) e Matthew McConaughey (‘Clube de Compras Dallas’), depois de apenas…",
       "publishedAt": "2026-12-29T21:09:17+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2026/12/brothers.webp",
+      "imageUrl": "",
       "source": "CinePOP",
       "topic": "Jogos Vorazes",
       "category": "Cancelamento",
