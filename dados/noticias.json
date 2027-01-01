@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:44:53.219550+00:00",
+  "updatedAt": "2027-01-01T10:17:02.236544+00:00",
   "availableSources": 13,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 167,
+      "recent": 152,
       "selected": 7
     },
     {
@@ -29,7 +29,7 @@
       "url": "https://cinemacomrapadura.com.br/feed/",
       "ok": true,
       "read": 42,
-      "recent": 1,
+      "recent": 0,
       "selected": 0
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://cafecomnerd.com.br/feed/",
       "ok": true,
       "read": 50,
-      "recent": 1,
+      "recent": 0,
       "selected": 0
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 12,
+      "recent": 7,
       "selected": 0
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 40,
+      "recent": 38,
       "selected": 0
     },
     {
@@ -299,18 +299,6 @@
       "category": "Trailer",
       "language": "pt-BR",
       "key": "vingadores:Trailer:2026-12-28"
-    },
-    {
-      "url": "https://cinepop.com.br/3a-temporada-de-wandinha-e-confirmada-para-2027-confira-as-primeiras-cenas-780644/",
-      "title": "3ª TEMPORADA DE ‘WANDINHA’ É CONFIRMADA PARA 2027; CONFIRA AS PRIMEIRAS CENAS!",
-      "summary": "A Netflix divulgou um novo vídeo com cenas inéditas de seu principais lançamentos para 2027.",
-      "publishedAt": "2026-12-27T20:09:31+00:00",
-      "imageUrl": "https://cinepop.com.br/wp-content/uploads/2025/05/wandinha-02-1.jpg",
-      "source": "CinePOP",
-      "topic": "Wandinha",
-      "category": "Primeiras cenas",
-      "language": "pt-BR",
-      "key": "wandinha:Primeiras cenas:2026-12-27"
     }
   ],
   "streamingRanking": {
