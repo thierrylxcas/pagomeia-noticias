@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:14:52.195805+00:00",
+  "updatedAt": "2027-01-01T02:44:53.219550+00:00",
   "availableSources": 13,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 164,
+      "recent": 167,
       "selected": 7
     },
     {
@@ -16,7 +16,7 @@
       "ok": true,
       "read": 30,
       "recent": 30,
-      "selected": 2
+      "selected": 1
     },
     {
       "source": "O Vício",
