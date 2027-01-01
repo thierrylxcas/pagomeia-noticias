@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:16:42.720297+00:00",
+  "updatedAt": "2027-01-01T23:45:41.777002+00:00",
   "availableSources": 13,
   "sources": [
     {
@@ -7,8 +7,8 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 159,
-      "selected": 7
+      "recent": 190,
+      "selected": 8
     },
     {
       "source": "CinePOP",
@@ -142,6 +142,18 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.omelete.com.br/filmes/filmes-e-series-de-herois-2027",
+      "title": "VINGADORES, HOMEM-ARANHA, SUPERMAN E MAIS: TODOS OS FILMES E SÉRIES DE HERÓIS QUE CHEGAM EM 2027",
+      "summary": "Confira elenco, sinopse e data de estreia de cada produção",
+      "publishedAt": "2027-01-01T14:06:52+00:00",
+      "imageUrl": "https://cdn.ome.lt/FEnEpTAG6RpNjPirTDXEKSsiJ7U=/1200x630/smart/filters:format(webp)/extras/conteudos/capa-herois-2027.png",
+      "source": "Omelete",
+      "topic": "Homem-Aranha",
+      "category": "Estreia",
+      "language": "pt-BR",
+      "key": "homem-aranha:Estreia:2027-01-01"
+    },
     {
       "url": "https://www.omelete.com.br/filmes/game-of-thrones-filme-a-conquista-de-aegon-inicio-selecao-elenco-2027",
       "title": "GAME OF THRONES | FILME A CONQUISTA DE AEGON DEVE INICIAR SELEÇÃO DE ELENCO EM 2027",
