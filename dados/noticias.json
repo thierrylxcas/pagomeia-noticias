@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:17:02.236544+00:00",
+  "updatedAt": "2027-01-01T18:16:42.720297+00:00",
   "availableSources": 13,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.omelete.com.br/sitemap-news.xml",
       "ok": true,
       "read": 1000,
-      "recent": 152,
+      "recent": 159,
       "selected": 7
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/pt-BR/rss",
       "ok": true,
       "read": 50,
-      "recent": 7,
+      "recent": 10,
       "selected": 0
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.adrenaline.com.br/games/feed/",
       "ok": true,
       "read": 40,
-      "recent": 38,
+      "recent": 40,
       "selected": 0
     },
     {
